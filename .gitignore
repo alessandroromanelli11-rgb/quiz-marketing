@@ -1,0 +1,10 @@
+# Materiale del corso e strumenti locali: non pubblicare
+slides/
+render/
+esempi/
+tools/
+.claude/
+CLAUDE.md
+*.pdf
+*.pptx
+Prompt iniziale.md

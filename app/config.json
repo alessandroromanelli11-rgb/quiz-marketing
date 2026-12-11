@@ -1,0 +1,22 @@
+{
+  "numeroDomande": 40,
+  "opzioniPerDomanda": 4,
+  "punteggio": {
+    "corretta": 1,
+    "errata": -0.25,
+    "bianca": 0
+  },
+  "scalaVoto": 10,
+  "votoMinimo": 5,
+  "tempoMinuti": 60,
+  "distribuzione": "bilanciata",
+  "ripassoGiusteDiSeguito": 2,
+  "pacchetti": [
+    { "n": 1, "titolo": "Purchase decision making" },
+    { "n": 2, "titolo": "Customer centricity" },
+    { "n": 3, "titolo": "Brand Positioning" },
+    { "n": 4, "titolo": "Innovation" },
+    { "n": 5, "titolo": "Pricing & Communication" }
+  ],
+  "_note": "Esame: 35-40 domande, 4 opzioni, una sola corretta, -0.25 per errore, voto su 10 (minimo 5), vale il 20% del voto finale. Tempo non confermato: 60 minuti di default. Puoi cambiare questi valori anche dall'app (Impostazioni)."
+}

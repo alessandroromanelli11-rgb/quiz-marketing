@@ -1,0 +1,1039 @@
+[
+ {
+  "id": "p4-001",
+  "pack": 4,
+  "slide": 7,
+  "topic": "Innovation success",
+  "type": "image-based",
+  "question": "According to NIQ Innovation Intelligence 2025, what share of companies increased their innovation sales?",
+  "options": [
+   "70%",
+   "50%",
+   "7%",
+   "25%"
+  ],
+  "correct": 2,
+  "explanation": "Dati NIQ: solo il 7% delle aziende ha aumentato le vendite da innovazione, il 50% delle innovazioni è cresciuto nel 2° anno e il 25% ha ridotto le vendite totali del brand. Il messaggio è 'It is not easy to successfully innovate'.",
+  "difficulty": 2
+ },
+ {
+  "id": "p4-002",
+  "pack": 4,
+  "slide": 7,
+  "topic": "Innovation success",
+  "type": "image-based",
+  "question": "According to NIQ data on innovation, what share of innovations reduced total brand sales?",
+  "options": [
+   "25%",
+   "10%",
+   "50%",
+   "7%"
+  ],
+  "correct": 0,
+  "explanation": "Il 25% delle innovazioni ha ridotto le vendite totali del brand (cannibalizzazione o insuccesso). 7% = aziende che hanno aumentato le vendite da innovazione; 50% = innovazioni cresciute nel secondo anno.",
+  "difficulty": 3
+ },
+ {
+  "id": "p4-003",
+  "pack": 4,
+  "slide": 8,
+  "topic": "Innovation success",
+  "type": "image-based",
+  "question": "According to Kantar Innovation Radar (Spain, 2017-2020), how did the average price evolve in categories without innovation?",
+  "options": [
+   "It fell by 2.2%",
+   "It rose by 5.1%",
+   "It remained stable",
+   "It rose by 8.2%"
+  ],
+  "correct": 0,
+  "explanation": "Prezzo medio: categorie più innovative +8,2%, meno innovative +5,1%, senza innovazione -2,2%. Le categorie innovative crescono circa il doppio in valore (+15,9% contro +8,7%) e difendono meglio il prezzo.",
+  "difficulty": 3
+ },
+ {
+  "id": "p4-004",
+  "pack": 4,
+  "slide": 8,
+  "topic": "Innovation success",
+  "type": "image-based",
+  "question": "In the Kantar data, which group of categories saw the largest increase in private label (PLB) share between 2017 and 2020?",
+  "options": [
+   "Categories without innovation (+3.9 pts)",
+   "All groups equally",
+   "Less innovative categories (+3.2 pts)",
+   "More innovative categories (+2.2 pts)"
+  ],
+  "correct": 0,
+  "explanation": "La quota delle private label è cresciuta di +2,2 punti nelle categorie più innovative, +3,2 nelle meno innovative e +3,9 in quelle senza innovazione. Innovare aiuta a difendersi dalla marca del distributore.",
+  "difficulty": 3
+ },
+ {
+  "id": "p4-005",
+  "pack": 4,
+  "slide": 8,
+  "topic": "Innovation success",
+  "type": "concept",
+  "question": "What is the headline conclusion of the Kantar Innovation Radar slide?",
+  "options": [
+   "Innovation only increases private label share",
+   "Innovative categories grow x2 vs non-innovative ones",
+   "Non-innovative categories grow faster",
+   "Innovation does not affect category growth"
+  ],
+  "correct": 1,
+  "explanation": "Il titolo è 'Innovative categories grow x2 vs non-innovative': valore +15,9% per le più innovative contro +8,7% per quelle senza innovazione.",
+  "difficulty": 2
+ },
+ {
+  "id": "p4-006",
+  "pack": 4,
+  "slide": 9,
+  "topic": "Innovation success",
+  "type": "image-based",
+  "question": "In NIQ's innovation 'success formula', what drives Trial?",
+  "options": [
+   "A good activation: mental and physical availability",
+   "A good product: product performance",
+   "A good idea: target group and value proposition",
+   "Price promotions only"
+  ],
+  "correct": 2,
+  "explanation": "La formula: Good idea (target group + value proposition) → Trial; Good product (product performance) → Repeat; Good activation (mental + physical availability) → Boost T&R.",
+  "difficulty": 2
+ },
+ {
+  "id": "p4-007",
+  "pack": 4,
+  "slide": 9,
+  "topic": "Innovation success",
+  "type": "image-based",
+  "question": "In the innovation success formula, what drives Repeat purchase?",
+  "options": [
+   "A good product (product performance)",
+   "A good idea (value proposition)",
+   "A good activation (physical availability)",
+   "A good price"
+  ],
+  "correct": 0,
+  "explanation": "Il riacquisto dipende dalle performance del prodotto. L'idea guida la prova, l'attivazione (disponibilità mentale e fisica) amplifica prova e riacquisto.",
+  "difficulty": 2
+ },
+ {
+  "id": "p4-008",
+  "pack": 4,
+  "slide": 9,
+  "topic": "Innovation success",
+  "type": "concept",
+  "question": "In the success formula, 'Good activation' boosts trial and repeat through:",
+  "options": [
+   "Mental availability and physical availability",
+   "Points of parity and points of difference",
+   "Product performance and quality",
+   "Target group and value proposition"
+  ],
+  "correct": 0,
+  "explanation": "Good activation = mental availability (essere ricordati) + physical availability (essere trovati). Target group e value proposition sono la Good idea; la performance è il Good product.",
+  "difficulty": 3
+ },
+ {
+  "id": "p4-009",
+  "pack": 4,
+  "slide": 13,
+  "topic": "Innovation failure",
+  "type": "application",
+  "question": "According to the slides, what was a key strategic failure of the Humane AI Pin?",
+  "options": [
+   "It was too cheap to be credible as a premium wearable device",
+   "It launched too early, before any competitor was using AI",
+   "It had too many functions, so consumers found it too complex",
+   "A flawed value proposition: it aimed to replace the smartphone without a clear use case"
+  ],
+  "correct": 3,
+  "explanation": "Tra gli errori strategici: value proposition debole (nessun caso d'uso convincente per chi ha già uno smartphone), prezzo alto più abbonamento, timing sbagliato (i concorrenti integravano già l'AI negli smartphone), design poco centrato sull'utente, lancio maldestro.",
+  "difficulty": 2
+ },
+ {
+  "id": "p4-010",
+  "pack": 4,
+  "slide": 13,
+  "topic": "Innovation failure",
+  "type": "concept",
+  "question": "Which of the following is listed among the TECHNOLOGICAL and functional issues of the AI Pin (not the strategic ones)?",
+  "options": [
+   "Poor timing",
+   "High cost with mandatory subscription",
+   "Battery problems and overheating",
+   "Clumsy product launch"
+  ],
+  "correct": 2,
+  "explanation": "Problemi tecnici e funzionali: prestazioni scarse e lente, batteria e surriscaldamento, funzionalità limitate, esecuzione incoerente. Timing, costo e lancio sono errori strategici e di business.",
+  "difficulty": 3
+ },
+ {
+  "id": "p4-011",
+  "pack": 4,
+  "slide": 14,
+  "topic": "Innovation success",
+  "type": "image-based",
+  "question": "Which of these products appears among NIQ's 2025 Breakthrough Innovation Winners in Europe (Spain)?",
+  "options": [
+   "Jaguar rebrand",
+   "Humane AI Pin",
+   "Nocilla Cookies",
+   "Tropicana new pack"
+  ],
+  "correct": 2,
+  "explanation": "Tra i vincitori europei 2025 ci sono Nocilla Cookies, Lancôme Rénergie e Monster Maxibon (Spagna), oltre a Kinder Ice Cream, Desperados Tropical, Guinness Nitrosurge e altri. AI Pin, Tropicana e Jaguar sono esempi di insuccesso.",
+  "difficulty": 2
+ },
+ {
+  "id": "p4-012",
+  "pack": 4,
+  "slide": 15,
+  "topic": "Innovation funnel",
+  "type": "definition",
+  "question": "What is the innovation funnel?",
+  "options": [
+   "A matrix that crosses technology with consumer value perception",
+   "A ranking of the best ideas according to their sales potential",
+   "A sequential roadmap to move a product project from idea to launch, divided into stages with a gate at the end of each",
+   "A map that positions the new product against its competitors"
+  ],
+  "correct": 2,
+  "explanation": "Il funnel è una roadmap sequenziale dall'idea al lancio, divisa in stage. Alla fine di ogni stage c'è un gate e si passa allo stage successivo solo se tutti i deliverable sono stati raggiunti.",
+  "difficulty": 1
+ },
+ {
+  "id": "p4-013",
+  "pack": 4,
+  "slide": 15,
+  "topic": "Innovation funnel",
+  "type": "concept",
+  "question": "In the innovation funnel, when does a project enter a new stage?",
+  "options": [
+   "Automatically, after a fixed amount of time in each stage",
+   "When the marketing budget for the launch has been approved",
+   "Only after the product has been launched and evaluated",
+   "When all deliverables of the current stage have been achieved and it passes the gate"
+  ],
+  "correct": 3,
+  "explanation": "Alla fine di ogni stage c'è un gate: se tutti i deliverable sono stati raggiunti il progetto entra nello stage successivo.",
+  "difficulty": 2
+ },
+ {
+  "id": "p4-014",
+  "pack": 4,
+  "slide": 15,
+  "topic": "Innovation funnel",
+  "type": "image-based",
+  "question": "The innovation process is split into a 'Funnel' part and a 'Tunnel' part. What separates them?",
+  "options": [
+   "The launch of the product, when production starts",
+   "The post-launch review, when learnings are extracted",
+   "The idea generation workshop with consumers",
+   "The 'Go for development' decision, where resources are committed"
+  ],
+  "correct": 3,
+  "explanation": "Nel Funnel (idee, concept, fattibilità: 'Can we make it?') si filtrano le idee; al 'Go for development' ci si impegna con le risorse e inizia il Tunnel, dove si sviluppa come pianificato ('We make it').",
+  "difficulty": 3
+ },
+ {
+  "id": "p4-015",
+  "pack": 4,
+  "slide": 16,
+  "topic": "Innovation funnel",
+  "type": "image-based",
+  "question": "In the funnel, which phase answers 'Can we make it? Can we make money? The consumer likes it' by agreeing on a product definition and proving it can be made?",
+  "options": [
+   "Launch phase",
+   "Idea phase",
+   "Feasibility phase",
+   "Scale-up phase"
+  ],
+  "correct": 2,
+  "explanation": "La Feasibility definisce il prodotto e dimostra che si può fare. L'Idea phase genera e seleziona idee; lo Scale-up installa e valida gli impianti ('Can we make it to volume & quality?'); il Launch avvia produzione e supporto marketing.",
+  "difficulty": 3
+ },
+ {
+  "id": "p4-016",
+  "pack": 4,
+  "slide": 16,
+  "topic": "Innovation funnel",
+  "type": "image-based",
+  "question": "Which phase of the innovation funnel asks 'What did we learn? How can we improve? Did we deliver the business plan?'",
+  "options": [
+   "Feasibility phase",
+   "Concept phase",
+   "Product development phase",
+   "Launch phase"
+  ],
+  "correct": 3,
+  "explanation": "Nella Launch phase si ottimizzano produzione e rollout, si valuta il progetto e si traggono le lezioni (poi c'è la Post Launch Review). La Concept phase conferma concetto e potenziale; la Product development fornisce il design completo con l'impegno del leadership; la Feasibility dimostra che il prodotto si può fare.",
+  "difficulty": 3
+ },
+ {
+  "id": "p4-017",
+  "pack": 4,
+  "slide": 16,
+  "topic": "Innovation funnel",
+  "type": "image-based",
+  "question": "In the innovation funnel, which phase consists of 'launch production and develop and schedule marketing support' ('We make it to volume & quality')?",
+  "options": [
+   "Product development phase",
+   "Launch phase",
+   "Scale-up phase",
+   "Implementation phase"
+  ],
+  "correct": 3,
+  "explanation": "Implementation phase = avviare la produzione e pianificare il supporto marketing. Lo Scale-up installa e valida gli impianti ('Can we make it to volume & quality?'); la Launch ottimizza il rollout e trae le lezioni; la Product development fornisce il design completo.",
+  "difficulty": 3
+ },
+ {
+  "id": "p4-018",
+  "pack": 4,
+  "slide": 16,
+  "topic": "Innovation funnel",
+  "type": "image-based",
+  "question": "Which phases belong to the 'Funnel' (as opposed to the 'Tunnel')?",
+  "options": [
+   "Product development, Scale-up, Implementation and Launch phases",
+   "Feasibility, Scale-up and Implementation phases",
+   "Idea, Concept and Launch phases",
+   "Idea, Concept and Feasibility phases"
+  ],
+  "correct": 3,
+  "explanation": "Il Funnel comprende Idea, Concept e Feasibility, dove le idee vengono filtrate. Il Tunnel comprende Product development, Scale-up, Implementation e Launch, dove si sviluppa come pianificato.",
+  "difficulty": 2
+ },
+ {
+  "id": "p4-019",
+  "pack": 4,
+  "slide": 16,
+  "topic": "Innovation funnel",
+  "type": "image-based",
+  "question": "In which phase do you 'develop an understanding of the target market and consumer insights, supported by consumer research, and confirm concept and market potential'?",
+  "options": [
+   "Scale-up phase",
+   "Idea phase",
+   "Implementation phase",
+   "Concept phase"
+  ],
+  "correct": 3,
+  "explanation": "È la Concept phase. Nell'Idea phase si definiscono le aree di opportunità e si generano idee; Scale-up e Implementation riguardano la produzione.",
+  "difficulty": 2
+ },
+ {
+  "id": "p4-020",
+  "pack": 4,
+  "slide": 17,
+  "topic": "Idea generation",
+  "type": "image-based",
+  "question": "In the process 'From Idea Generation to Concept Validation', how many winning concepts come out at the end?",
+  "options": [
+   "5",
+   "10",
+   "40",
+   "3"
+  ],
+  "correct": 0,
+  "explanation": "Il flusso: 1000+ idee → idea sharing & building → 40 strong ideas → selezione 10 best ideas → concept building → concept validation → 5 winning concepts. Il '3' è il numero di idee selezionate da ciascun partecipante nei workshop.",
+  "difficulty": 3
+ },
+ {
+  "id": "p4-021",
+  "pack": 4,
+  "slide": 17,
+  "topic": "Idea generation",
+  "type": "image-based",
+  "question": "In the idea generation process, how many ideas are generated at the start?",
+  "options": [
+   "10",
+   "1000+",
+   "40",
+   "100"
+  ],
+  "correct": 1,
+  "explanation": "Si parte da oltre 1000 idee (i partecipanti propongono soluzioni ai propri problemi), poi si arriva a 40 strong ideas, 10 best ideas e 5 winning concepts.",
+  "difficulty": 2
+ },
+ {
+  "id": "p4-022",
+  "pack": 4,
+  "slide": 18,
+  "topic": "Target group",
+  "type": "image-based",
+  "question": "To choose your target group, the slides use 6 questions (Why, What, When, Where, Who, How). What does 'HOW' investigate?",
+  "options": [
+   "Where they buy and consume",
+   "How they feel when they buy the category and when they consume it",
+   "Who buys and with whom they consume",
+   "Why they consume the category: functional and emotional motivations"
+  ],
+  "correct": 1,
+  "explanation": "HOW = come si sentono quando comprano e consumano. WHY = motivazioni funzionali ed emotive; WHAT = comportamento d'acquisto (marche, quantità); WHEN = momenti; WHERE = luoghi; WHO = chi compra e con chi consuma.",
+  "difficulty": 2
+ },
+ {
+  "id": "p4-023",
+  "pack": 4,
+  "slide": 18,
+  "topic": "Target group",
+  "type": "definition",
+  "question": "In the 6 questions to choose a target group, what does 'WHAT' refer to?",
+  "options": [
+   "The functional and emotional motivations behind consumption",
+   "The people who buy the category and who they consume with",
+   "The moment of the day and part of the week they consume",
+   "Their buying behaviour in the category: brands, products, amount"
+  ],
+  "correct": 3,
+  "explanation": "WHAT riguarda il comportamento d'acquisto: quali marche e prodotti, in che quantità. Le motivazioni sono WHY, il momento è WHEN, le persone WHO.",
+  "difficulty": 2
+ },
+ {
+  "id": "p4-024",
+  "pack": 4,
+  "slide": 21,
+  "topic": "Innovation platforms",
+  "type": "definition",
+  "question": "How is an innovation platform defined?",
+  "options": [
+   "A technology owned exclusively by the company that competitors cannot copy",
+   "A digital platform where consumers propose and vote on new product ideas",
+   "A consumer-driven theme that inspires innovation with which the business can create competitive advantage and drive strategy",
+   "A list of the new products the company will launch during the next year"
+  ],
+  "correct": 2,
+  "explanation": "Una innovation platform è un tema guidato dal consumatore che ispira l'innovazione, crea vantaggio competitivo e guida la strategia. Deve essere 'focused enough' e 'broad enough'.",
+  "difficulty": 2
+ },
+ {
+  "id": "p4-025",
+  "pack": 4,
+  "slide": 21,
+  "topic": "Innovation platforms",
+  "type": "concept",
+  "question": "According to the slides, an innovation platform must be:",
+  "options": [
+   "Limited to one single product",
+   "Technology-driven, not consumer-driven",
+   "Focused enough and broad enough",
+   "As narrow as possible"
+  ],
+  "correct": 2,
+  "explanation": "La piattaforma deve essere abbastanza focalizzata da guidare le scelte e abbastanza ampia da generare più innovazioni. È guidata dal consumatore, non dalla tecnologia.",
+  "difficulty": 2
+ },
+ {
+  "id": "p4-026",
+  "pack": 4,
+  "slide": 22,
+  "topic": "Innovation platforms",
+  "type": "image-based",
+  "question": "In the 'Developing your Innovation Platforms' star (Why, Who, Where, When, What – Now vs Future), which sources are linked to 'Why'?",
+  "options": [
+   "Daily and seasonal moments, new occasions",
+   "Alternatives, indirect competitors, emerging technologies",
+   "New locations",
+   "Changing needs, segmentation, unfulfilled needs, consumer insight"
+  ],
+  "correct": 3,
+  "explanation": "WHY → changing needs, segmentation, unfulfilled needs, consumer insight. WHERE → location/new locations; WHEN → daily, seasonal, new occasions; WHAT → alternatives, indirect competitors, emerging technologies; WHO → lifestyle, demographic prediction.",
+  "difficulty": 3
+ },
+ {
+  "id": "p4-027",
+  "pack": 4,
+  "slide": 23,
+  "topic": "Innovation platforms",
+  "type": "concept",
+  "question": "Which element is NOT part of the 'Building an Innovation Platform' template?",
+  "options": [
+   "Rich description",
+   "Key consumer insights",
+   "Production cost per unit",
+   "Brand territory that it supports"
+  ],
+  "correct": 2,
+  "explanation": "Il template comprende: Platform (nome), Rich description, Which W's, Key consumer insights, Supporting trends, Brand territory that it supports. Il costo unitario non ne fa parte.",
+  "difficulty": 3
+ },
+ {
+  "id": "p4-028",
+  "pack": 4,
+  "slide": 24,
+  "topic": "Insights",
+  "type": "application",
+  "question": "In the Sheba 'Mining for insights' example, which technique is used to go from 'I often give my cat food from the table' to a deeper insight?",
+  "options": [
+   "A blind product test comparing Sheba with competing cat foods",
+   "Repeatedly asking 'Why?', 'So what?', 'What do you mean?', 'How does that make you feel?'",
+   "A quantitative survey with a 7-point scale on cat food attributes",
+   "A positioning map of cat food brands by price and quality"
+  ],
+  "correct": 1,
+  "explanation": "L'insight si 'scava' facendo continue domande (perché? e quindi? cosa intendi? come ti fa sentire?) finché emergono emozioni profonde: senso di colpa, solitudine, il gatto come membro della famiglia.",
+  "difficulty": 2
+ },
+ {
+  "id": "p4-029",
+  "pack": 4,
+  "slide": 24,
+  "topic": "Insights",
+  "type": "application",
+  "question": "In the Sheba insight mining, which emotional reason emerges behind spoiling the cat?",
+  "options": [
+   "The vet recommended table food as a healthier diet for the cat",
+   "The owner feels guilty because the cat is alone all day and wants to make up for it",
+   "The cat refuses dry food, so the owner has no other choice",
+   "The owner wants to save money by using leftovers from the table"
+  ],
+  "correct": 1,
+  "explanation": "Dalle domande emerge 'I feel guilty, my cat is all alone all day' → 'I want to make up for leaving her on her own by spoiling her rotten'. Inoltre il gatto è 'like a member of the family'.",
+  "difficulty": 3
+ },
+ {
+  "id": "p4-030",
+  "pack": 4,
+  "slide": 25,
+  "topic": "Insights",
+  "type": "definition",
+  "question": "In the insight structure, what is the 'tension'?",
+  "options": [
+   "What this means now for the brand and for the innovation (the 'so what?')",
+   "The space between what people want (ideal) and the societal reality of their everyday life, representing an uncomfortable friction",
+   "A sharp and concise statement that captures both the human truth and the tension",
+   "The aspirations or goals the tribe is striving for (not category related, but category relevant)"
+  ],
+  "correct": 1,
+  "explanation": "Tension = la distanza tra l'ideale e la realtà quotidiana, una frizione scomoda. Human truth = aspirazioni o obiettivi del tribe; Insight statement = frase che cattura human truth e tensione; So what? = cosa significa ora.",
+  "difficulty": 2
+ },
+ {
+  "id": "p4-031",
+  "pack": 4,
+  "slide": 25,
+  "topic": "Insights",
+  "type": "concept",
+  "question": "The human truth in an insight should be:",
+  "options": [
+   "Not category related, but category relevant",
+   "Strictly category related",
+   "Unrelated to the category in any way",
+   "A product feature"
+  ],
+  "correct": 0,
+  "explanation": "La human truth riguarda le aspirazioni del tribe: 'not category related, but category relevant'. Non è una caratteristica di prodotto.",
+  "difficulty": 3
+ },
+ {
+  "id": "p4-032",
+  "pack": 4,
+  "slide": 30,
+  "topic": "Innovation platforms",
+  "type": "application",
+  "question": "In the Cola Cao 'Snacking – Convenience' platform, what is the consumer insight?",
+  "options": [
+   "I love Cola Cao lumps taste, but I can only have it with a glass, milk and spoon",
+   "The Cola Cao lump taste is one of the lifetime pleasures",
+   "I miss the taste of Cola Cao lumps I enjoyed when I was a kid",
+   "Taste, cocoa, authenticity, originality"
+  ],
+  "correct": 0,
+  "explanation": "Piattaforma #2 Snacking-Convenience, insight: amo il gusto dei grumi di Cola Cao ma posso averlo solo con bicchiere, latte e cucchiaio. 'I miss the taste... as a kid' è l'insight della piattaforma #1 Pleasure-Indulgence; l'ultima opzione è il brand asset della #1.",
+  "difficulty": 2
+ },
+ {
+  "id": "p4-033",
+  "pack": 4,
+  "slide": 28,
+  "topic": "Innovation platforms",
+  "type": "application",
+  "question": "In the Cola Cao 'Pleasure – Indulgence' platform, which are the brand assets?",
+  "options": [
+   "No compromises, little treats, hedonism",
+   "Taste, cocoa, authenticity, originality",
+   "Now, quick & easy, availability, no effort",
+   "Simplicity, closeness, modernity"
+  ],
+  "correct": 1,
+  "explanation": "Brand asset della piattaforma Pleasure: Taste, Cocoa, Authenticity, Originality. Simplicity/Closeness/Modernity sono i brand asset della Snacking-Convenience; Now/Quick & Easy sono i suoi trend; No compromises/hedonism sono i trend della Pleasure.",
+  "difficulty": 3
+ },
+ {
+  "id": "p4-034",
+  "pack": 4,
+  "slide": 31,
+  "topic": "Concept writing",
+  "type": "definition",
+  "question": "According to the slides, a concept is:",
+  "options": [
+   "A promise a product makes to resolve an unmet consumer need, the reason why it will satisfy that need, and information about key elements affecting perception",
+   "The final advertising campaign that will communicate the product at launch",
+   "The technical specification of the product, written for R&D and production",
+   "The price, size and format of the product, compared with competitors"
+  ],
+  "correct": 0,
+  "explanation": "Il concept è il messaggio al consumatore: una promessa che risolve un bisogno insoddisfatto, il motivo per cui lo soddisferà e le informazioni chiave che influenzano la percezione.",
+  "difficulty": 2
+ },
+ {
+  "id": "p4-035",
+  "pack": 4,
+  "slide": 32,
+  "topic": "Concept writing",
+  "type": "definition",
+  "question": "In concept writing, what is the role of the Reason to Believe (RTB)?",
+  "options": [
+   "It gives credibility to the product promise",
+   "It expresses the most important idea of the concept",
+   "It states the unmet need",
+   "It answers 'What's in it for me?'"
+  ],
+  "correct": 0,
+  "explanation": "L'RTB rende credibile la promessa. L'headline esprime l'idea più importante; l'insight (accepted consumer belief) è il bisogno insoddisfatto; il benefit risponde a 'What's in it for me?'.",
+  "difficulty": 2
+ },
+ {
+  "id": "p4-036",
+  "pack": 4,
+  "slide": 33,
+  "topic": "Concept writing",
+  "type": "concept",
+  "question": "'I promise you will...' corresponds to which element of a concept?",
+  "options": [
+   "Headline",
+   "Benefit",
+   "Insight",
+   "Reason to believe"
+  ],
+  "correct": 1,
+  "explanation": "'I know that's important to you because...' = Insight; 'I promise you will...' = Benefit; 'You can believe and trust my promise because...' = RTB; 'To summarise, I promise...' = Headline.",
+  "difficulty": 2
+ },
+ {
+  "id": "p4-037",
+  "pack": 4,
+  "slide": 34,
+  "topic": "Concept writing",
+  "type": "application",
+  "question": "In the 'Hangover Free Beer' concept example, what is the Reason to Believe?",
+  "options": [
+   "No more feeling dodgy",
+   "I like drinking but I hate hangovers",
+   "Hangover Free Beer",
+   "It contains Alka-Seltzer"
+  ],
+  "correct": 3,
+  "explanation": "RTB = contiene Alka-Seltzer. Insight = 'I like drinking but I hate hangovers'; Benefit = 'No more feeling dodgy'; Headline = 'Hangover Free Beer'.",
+  "difficulty": 2
+ },
+ {
+  "id": "p4-038",
+  "pack": 4,
+  "slide": 34,
+  "topic": "Concept writing",
+  "type": "application",
+  "question": "In the 'Hangover Free Beer' example, 'I like drinking but I hate hangovers' is the:",
+  "options": [
+   "Accepted consumer belief (insight)",
+   "Reason to believe",
+   "Headline",
+   "Benefit"
+  ],
+  "correct": 0,
+  "explanation": "È l'accepted consumer belief, cioè l'insight: il bisogno insoddisfatto. Benefit = 'No more feeling dodgy'; RTB = Alka-Seltzer; Headline = 'Hangover Free Beer'.",
+  "difficulty": 2
+ },
+ {
+  "id": "p4-039",
+  "pack": 4,
+  "slide": 35,
+  "topic": "Concept writing",
+  "type": "image-based",
+  "question": "In the key elements table, for Pampers the end benefit is 'Happy mother'. What is the key benefit and the reason to believe?",
+  "options": [
+   "Key benefit: absorption strip; RTB: happy mother",
+   "Key benefit: a good night rest; RTB: no caffeine",
+   "Key benefit: happy mother; RTB: baby bottom more dry",
+   "Key benefit: baby bottom more dry; RTB: absorption strip"
+  ],
+  "correct": 3,
+  "explanation": "Pampers: end benefit = happy mother; key benefit = baby bottom more dry; RTB = absorption strip. Decaf coffee: end benefit = a good night rest; key benefit = it does not stimulate; RTB = it does not contain caffeine.",
+  "difficulty": 3
+ },
+ {
+  "id": "p4-040",
+  "pack": 4,
+  "slide": 35,
+  "topic": "Concept writing",
+  "type": "image-based",
+  "question": "In the key elements table, what is the 'end benefit' of decaf coffee?",
+  "options": [
+   "It does not stimulate",
+   "A good night rest",
+   "Happy mother",
+   "It does not contain caffeine"
+  ],
+  "correct": 1,
+  "explanation": "End benefit = come il prodotto migliora la vita: 'a good night rest'. Key benefit = 'it does not stimulate'; RTB = 'it does not contain caffeine'. 'Happy mother' è l'end benefit di Pampers.",
+  "difficulty": 3
+ },
+ {
+  "id": "p4-041",
+  "pack": 4,
+  "slide": 36,
+  "topic": "Concept writing",
+  "type": "concept",
+  "question": "According to the slides, a good concept should be focused on how many benefits?",
+  "options": [
+   "One benefit only (two only if needed for distinction)",
+   "At least three benefits, to cover different targets",
+   "As many benefits as possible, to maximise appeal",
+   "No benefits, only product features and ingredients"
+  ],
+  "correct": 0,
+  "explanation": "Un buon concept è semplice e focalizzato su un solo beneficio; due solo se servono a distinguersi (es. cereali sani E buoni). Deve anche essere in linguaggio del consumatore, traducibile in immagini, rilevante, diverso e credibile.",
+  "difficulty": 2
+ },
+ {
+  "id": "p4-042",
+  "pack": 4,
+  "slide": 36,
+  "topic": "Concept writing",
+  "type": "concept",
+  "question": "Which is NOT a characteristic of a good concept, according to the slides?",
+  "options": [
+   "Different from competition",
+   "Easy to (mentally) translate into pictures",
+   "Written in consumer language",
+   "Written in technical/R&D language"
+  ],
+  "correct": 3,
+  "explanation": "Il concept deve essere scritto nel linguaggio del consumatore, non in linguaggio tecnico. Le altre opzioni sono tutte caratteristiche di un buon concept.",
+  "difficulty": 2
+ },
+ {
+  "id": "p4-043",
+  "pack": 4,
+  "slide": 37,
+  "topic": "Concept writing",
+  "type": "concept",
+  "question": "Among the business criteria for a good concept, 'can be made, bought or developed' and 'assures speed to market' refer to:",
+  "options": [
+   "Offers sustainable competitive advantage",
+   "Is technically feasible",
+   "Fits with company & brand strategy",
+   "Addresses a consumer need"
+  ],
+  "correct": 1,
+  "explanation": "Fattibilità tecnica = si può produrre, comprare o sviluppare e si arriva velocemente sul mercato. Il vantaggio competitivo sostenibile = unico e difendibile; 'addresses a consumer need' include il volume potenziale.",
+  "difficulty": 3
+ },
+ {
+  "id": "p4-044",
+  "pack": 4,
+  "slide": 37,
+  "topic": "Concept writing",
+  "type": "concept",
+  "question": "In the 5 criteria of a good concept, 'is unique' and 'is defendable' describe:",
+  "options": [
+   "Fits with company & brand strategy",
+   "Offers sustainable competitive advantage",
+   "Offers profit potential",
+   "Is technically feasible"
+  ],
+  "correct": 1,
+  "explanation": "'Is unique' e 'is defendable' definiscono il vantaggio competitivo sostenibile. Gli altri criteri: coerenza con strategia aziendale e di brand, bisogno del consumatore con volume, fattibilità tecnica, potenziale di profitto.",
+  "difficulty": 3
+ },
+ {
+  "id": "p4-045",
+  "pack": 4,
+  "slide": 40,
+  "topic": "Concept writing",
+  "type": "definition",
+  "question": "In the full concept template, the 'Emotional benefit' answers:",
+  "options": [
+   "Why should the target audience believe the benefits?",
+   "What will the product do for me?",
+   "What does it boil down to in a few words?",
+   "How will I feel when using the product?"
+  ],
+  "correct": 3,
+  "explanation": "Emotional benefit = come mi sentirò usando il prodotto. Functional benefit = cosa farà per me; RTB = perché crederci; Strap line = l'idea in poche parole.",
+  "difficulty": 2
+ },
+ {
+  "id": "p4-046",
+  "pack": 4,
+  "slide": 40,
+  "topic": "Concept writing",
+  "type": "definition",
+  "question": "In the concept template, what does 'Brand fit (line extension)' describe?",
+  "options": [
+   "The consumer tension that the concept overcomes",
+   "The formats and prices of the new product",
+   "The people who experience the consumer tension",
+   "How the concept fleshes the strategy out and fits the brand"
+  ],
+  "correct": 3,
+  "explanation": "Brand fit = come il concept sviluppa la strategia ed è coerente con il brand. Size & Price = formati e prezzi; Target audience = chi vive la tensione; Consumer insight = la tensione che il concept supera.",
+  "difficulty": 3
+ },
+ {
+  "id": "p4-047",
+  "pack": 4,
+  "slide": 42,
+  "topic": "Concept writing",
+  "type": "application",
+  "question": "In the Ambi Pur 3volution concept, what consumer insight is addressed?",
+  "options": [
+   "Consumers dislike strong fragrances that fill the whole room",
+   "Plug-in fragrances create a lovely ambience, but after a while you stop smelling them",
+   "Air fresheners are too expensive for everyday use at home",
+   "Plug-ins are difficult to install and to refill correctly"
+  ],
+  "correct": 1,
+  "explanation": "L'insight: dopo un po' non si sente più il profumo. La soluzione: un sistema plug-in con tre profumi complementari che si alternano ciclicamente, per un 'fragrance journey' a cui il naso non si abitua.",
+  "difficulty": 2
+ },
+ {
+  "id": "p4-048",
+  "pack": 4,
+  "slide": 44,
+  "topic": "Concept writing",
+  "type": "application",
+  "question": "In the Innocent Smoothies concept, what is the Reason to Believe?",
+  "options": [
+   "250 ml single serve bottles at €3.79, in many flavours",
+   "100% fruit, no concentrates, no preservatives, 3 portions of fruit per smoothie",
+   "Perceived better health conveniently, wherever you are",
+   "Feeling good that you're doing the right thing to stay healthier"
+  ],
+  "correct": 1,
+  "explanation": "RTB = 100% frutta, niente concentrati né conservanti, 3 porzioni di frutta. 'Feeling good...' è l'emotional benefit, 'perceived better health conveniently' il functional benefit, la bottiglia da 250 ml a 3,79 € è size & price.",
+  "difficulty": 2
+ },
+ {
+  "id": "p4-049",
+  "pack": 4,
+  "slide": 44,
+  "topic": "Concept writing",
+  "type": "application",
+  "question": "In the Innocent Smoothies concept, the functional benefit is:",
+  "options": [
+   "100% fruit with no added sugar",
+   "Perceived better health conveniently",
+   "Shelf life of 3 days",
+   "Feeling good that you're doing the right thing to stay healthier"
+  ],
+  "correct": 1,
+  "explanation": "Functional benefit = 'perceived better health conveniently'. L'emotional benefit è sentirsi bene facendo la cosa giusta; il 100% di frutta è descrizione/RTB; la shelf life di 3 giorni fa parte della descrizione del prodotto.",
+  "difficulty": 3
+ },
+ {
+  "id": "p4-050",
+  "pack": 4,
+  "slide": 44,
+  "topic": "Concept writing",
+  "type": "application",
+  "question": "In the Innocent Smoothies concept, why are 'early adopters' in the target audience while innovators are not mentioned as target?",
+  "options": [
+   "Because innovators cannot afford €3.79",
+   "Because innovators only buy private labels",
+   "Because innovators are already making their own smoothies",
+   "Because innovators don't drink fruit"
+  ],
+  "correct": 2,
+  "explanation": "Il target include 'Early adopters (the innovators are making their own smoothies)': gli innovatori si fanno già gli smoothie in casa, quindi il target sono i primi ad adottare un prodotto pronto.",
+  "difficulty": 3
+ },
+ {
+  "id": "p4-051",
+  "pack": 4,
+  "slide": 46,
+  "topic": "Business opportunities",
+  "type": "image-based",
+  "question": "In the matrix to assess business opportunities, a need of HIGH importance that is already 'Solved' is:",
+  "options": [
+   "A category 'nice to do'",
+   "A category 'must-do', required to avoid consumer frustration and switching",
+   "A category 'should-do'",
+   "A potential source of consumer delight and true differentiation"
+  ],
+  "correct": 1,
+  "explanation": "Alta importanza + già risolto = 'must-do' per evitare frustrazione e abbandono. Alta importanza + non risolto da nessuno = fonte di delight e vera differenziazione. Media importanza + risolto = 'should-do'. Bassa importanza = 'nice to do'.",
+  "difficulty": 2
+ },
+ {
+  "id": "p4-052",
+  "pack": 4,
+  "slide": 46,
+  "topic": "Business opportunities",
+  "type": "image-based",
+  "question": "In the business opportunities matrix, where is the potential source of 'consumer delight and true differentiation'?",
+  "options": [
+   "High or medium importance needs that are 'Not solved' and no-one is delivering",
+   "Low importance needs that are 'Not solved' and no-one is delivering",
+   "High importance needs that are already 'Solved' by the category",
+   "Medium importance needs already 'Solved' by existing products"
+  ],
+  "correct": 0,
+  "explanation": "Delight e vera differenziazione nascono dai bisogni importanti (alti o medi) che nessuno soddisfa. Se esistono già soluzioni, sono fonte di soddisfazione e vantaggio competitivo. I bisogni a bassa importanza restano 'nice to do' in ogni caso.",
+  "difficulty": 3
+ },
+ {
+  "id": "p4-053",
+  "pack": 4,
+  "slide": 46,
+  "topic": "Business opportunities",
+  "type": "image-based",
+  "question": "According to the business opportunities matrix, a LOW importance need that no-one is delivering is:",
+  "options": [
+   "A category 'nice to do' that will not impact buying or usage behaviour",
+   "A category 'must-do'",
+   "A potential source of competitive advantage",
+   "A source of consumer delight and true differentiation"
+  ],
+  "correct": 0,
+  "explanation": "Con bassa importanza, risolto o no, il bisogno resta 'nice to do' e non influenza acquisto o uso. Delight e differenziazione richiedono un bisogno di importanza alta o media.",
+  "difficulty": 3
+ },
+ {
+  "id": "p4-054",
+  "pack": 4,
+  "slide": 56,
+  "topic": "Innovation matrix",
+  "type": "image-based",
+  "question": "In the consumer innovation matrix (value perception), which level corresponds to 'unknown & unsatisfied need' with NPD, new usages, new habits, new market and new brand?",
+  "options": [
+   "New main product",
+   "New benefit",
+   "Improvement",
+   "Variant"
+  ],
+  "correct": 0,
+  "explanation": "Unknown & unsatisfied need → New main product (NPD, nuovi usi, abitudini, mercati, nuovo brand). Unsatisfied need → New benefit; better satisfied need → Improvement; differentially satisfied need → Variant (parity vs competitors).",
+  "difficulty": 2
+ },
+ {
+  "id": "p4-055",
+  "pack": 4,
+  "slide": 56,
+  "topic": "Innovation matrix",
+  "type": "image-based",
+  "question": "In the consumer innovation matrix, a 'Variant' addresses which kind of need?",
+  "options": [
+   "A better satisfied need, addressed with an incremental product range",
+   "An unknown & unsatisfied need, addressed with NPD or a new market",
+   "A differentially satisfied need (parity vs competitors), often via relaunch or line extension",
+   "An unsatisfied need, addressed with a quali change or a new brand"
+  ],
+  "correct": 2,
+  "explanation": "Variant = bisogno già soddisfatto in modo diverso dai concorrenti: si punta alla parità con la concorrenza tramite relaunch o line extension. I bisogni sconosciuti/insoddisfatti richiedono un new main product o un new benefit.",
+  "difficulty": 3
+ },
+ {
+  "id": "p4-056",
+  "pack": 4,
+  "slide": 56,
+  "topic": "Innovation matrix",
+  "type": "image-based",
+  "question": "In the consumer innovation matrix, 'quali change, new unsatisfied benefits, new brand, category extension' correspond to:",
+  "options": [
+   "New benefit (unsatisfied need)",
+   "Variant",
+   "New main product",
+   "Improvement"
+  ],
+  "correct": 0,
+  "explanation": "Il livello New Benefit risponde a un bisogno insoddisfatto con quali change, nuovi benefici, nuovo brand o category extension. L'Improvement (better satisfied need) usa una gamma incrementale, il miglioramento del beneficio, relaunch o line extension.",
+  "difficulty": 3
+ },
+ {
+  "id": "p4-057",
+  "pack": 4,
+  "slide": 57,
+  "topic": "Innovation matrix",
+  "type": "image-based",
+  "question": "In the technology innovation matrix, 'Radical' technology means:",
+  "options": [
+   "Technological change that improves the performance of the product",
+   "Improvement of the basic technology already available in the market",
+   "First use of a technology in the industry, with competitive advantage based on exclusive functional benefits",
+   "Exploiting the current available technology without changing it"
+  ],
+  "correct": 2,
+  "explanation": "Radical = prima applicazione di una tecnologia nel settore con benefici funzionali esclusivi. Next Gen = cambiamento tecnologico che migliora le prestazioni; Incremental = miglioramento della tecnologia di base; Base = sfruttare la tecnologia esistente.",
+  "difficulty": 2
+ },
+ {
+  "id": "p4-058",
+  "pack": 4,
+  "slide": 57,
+  "topic": "Innovation matrix",
+  "type": "image-based",
+  "question": "In the technology innovation matrix, 'technological change that improves performance' is the level called:",
+  "options": [
+   "Incremental",
+   "Radical",
+   "Base",
+   "Next Gen"
+  ],
+  "correct": 3,
+  "explanation": "Next Gen = cambiamento tecnologico che migliora le prestazioni. Radical = prima volta nel settore; Incremental = miglioramento della tecnologia di base; Base = tecnologia attuale.",
+  "difficulty": 3
+ },
+ {
+  "id": "p4-059",
+  "pack": 4,
+  "slide": 58,
+  "topic": "Innovation matrix",
+  "type": "image-based",
+  "question": "Combining technology and consumer value perception, which innovation type combines radical technology with a new main product?",
+  "options": [
+   "T3 – Disruption",
+   "T2 – Differentiation",
+   "T4 – Breakthrough",
+   "T1 – Maintenance"
+  ],
+  "correct": 2,
+  "explanation": "T4 Breakthrough = tecnologia radicale + new main product. T3 Disruption = next gen + new benefit; T2 Differentiation = incremental + improvement; T1 Maintenance = tecnologia base + variant.",
+  "difficulty": 2
+ },
+ {
+  "id": "p4-060",
+  "pack": 4,
+  "slide": 58,
+  "topic": "Innovation matrix",
+  "type": "image-based",
+  "question": "In the technology/consumer innovation matrix, a new flavour variant using current technology is an example of:",
+  "options": [
+   "T4 – Breakthrough",
+   "T3 – Disruption",
+   "T1 – Maintenance",
+   "T2 – Differentiation"
+  ],
+  "correct": 2,
+  "explanation": "Una variante che usa la tecnologia esistente sta nel quadrante base/variant: T1 Maintenance. Differentiation richiede almeno un improvement con tecnologia incrementale; Disruption e Breakthrough richiedono tecnologie next gen o radicali.",
+  "difficulty": 3
+ },
+ {
+  "id": "p4-061",
+  "pack": 4,
+  "slide": 58,
+  "topic": "Innovation matrix",
+  "type": "image-based",
+  "question": "Which innovation type corresponds to Next Gen technology and a New Benefit in the value perception axis?",
+  "options": [
+   "T1 – Maintenance",
+   "T4 – Breakthrough",
+   "T3 – Disruption",
+   "T2 – Differentiation"
+  ],
+  "correct": 2,
+  "explanation": "T3 Disruption = tecnologia Next Gen + New Benefit. T4 = Radical + New main product; T2 = Incremental + Improvement; T1 = Base + Variant.",
+  "difficulty": 3
+ }
+]
