@@ -26,3 +26,15 @@ Lo script mescola le posizioni delle risposte (bilanciate su A/B/C/D), valida op
 | 5 | 22 | Tabella prezzi per capsula: alcune celle sono vuote (lancio non avvenuto): uso solo i brand premium e mainstream ben leggibili. |
 | 5 | 24 | Riga inferiore della MultiBrand Strategy (Heinz, Kellogg's, Danone, PepsiCo, Nestlé): l'allineamento con le colonne non è certo, nessuna domanda su questi esempi. |
 | 5 | 47-48, 63-65 | Video: nessun testo. |
+
+## Criterio: niente domande di memoria sugli esempi
+
+Le domande chiedono concetti, definizioni e framework del corso, o di applicarli a una situazione.
+Sono state tolte quelle che chiedevano solo di ricordare il dettaglio di un caso:
+- manifesti P&G e JDE
+- dati di ricerche (NIQ, Kantar, DataReportal)
+- posizioni dei brand nelle mappe
+- casi Bifidus, Snickers, Sheba, Cola Cao, Innocent, Natural Trainer, Ambi Pur
+- prezzi e partizioni di brand specifici
+
+Gli esempi che illustrano un concetto sono stati riscritti come situazioni generiche, senza il nome del caso. Per esempio: "un brand di orologi si presenta come l'orologio dei presidenti: quale archetipo?".

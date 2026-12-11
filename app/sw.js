@@ -1,5 +1,5 @@
 /* Service worker: precache di app e banco domande, poi stale-while-revalidate (offline-first). */
-const VERSION = 'quizmkt-v1';
+const VERSION = 'quizmkt-v2';
 const ASSETS = [
   './', './index.html', './styles.css', './app.js', './config.json', './manifest.json',
   './icons/icon-180.png', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png',

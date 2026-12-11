@@ -7,12 +7,12 @@
   "type": "definition",
   "question": "According to the course, what is the object of Marketing?",
   "options": [
-   "The human being",
    "The competitor",
+   "The human being",
    "The product",
    "The market share"
   ],
-  "correct": 0,
+  "correct": 1,
   "explanation": "La slide afferma che 'the object of Marketing is the human being'. Prodotto, quota di mercato e concorrenti sono elementi del marketing, ma non il suo oggetto secondo il corso.",
   "difficulty": 1
  },
@@ -26,10 +26,10 @@
   "options": [
    "Science deals with spirit (measurable); Arts deal with matter (non-measurable)",
    "Both deal with matter, but only Science is measurable",
-   "Science deals with matter (measurable); Arts/Humanities deal with spirit (non-measurable)",
-   "Science deals with beliefs; Arts deal with reasoning"
+   "Science deals with beliefs; Arts deal with reasoning",
+   "Science deals with matter (measurable); Arts/Humanities deal with spirit (non-measurable)"
   ],
-  "correct": 2,
+  "correct": 3,
   "explanation": "La slide contrappone SCIENCE = 'Matter - Measurable' e ARTS = 'Spirit - Non measurable'. Le altre opzioni invertono o confondono le due dimensioni.",
   "difficulty": 1
  },
@@ -42,11 +42,11 @@
   "question": "Which are the three sources of knowledge presented in the course?",
   "options": [
    "Reasoning, memory and habit",
+   "Experience, reasoning and belief",
    "Perception, imitation and belief",
-   "Experience, intuition and emotion",
-   "Experience, reasoning and belief"
+   "Experience, intuition and emotion"
   ],
-  "correct": 3,
+  "correct": 1,
   "explanation": "Le fonti di conoscenza sono Experience, Reasoning e Belief. Intuizione, memoria, abitudine e imitazione compaiono in altre parti del corso ma non in questa classificazione.",
   "difficulty": 1
  },
@@ -58,12 +58,12 @@
   "type": "definition",
   "question": "Which fundamental law of logic states that 'a proposition and its negation cannot both be true simultaneously'?",
   "options": [
-   "Sufficient reason",
    "Non-contradiction",
+   "Sufficient reason",
    "Excluded middle",
    "Identity"
   ],
-  "correct": 1,
+  "correct": 0,
   "explanation": "È il principio di non-contraddizione. Identity = 'things are what they are'; Sufficient reason = 'everything must have a sufficient explanation'. Il terzo escluso non è tra le tre leggi presentate.",
   "difficulty": 2
  },
@@ -75,12 +75,12 @@
   "type": "definition",
   "question": "The principle 'everything must have a sufficient explanation' corresponds to which law of logic?",
   "options": [
-   "Identity",
    "Sufficient reason",
+   "Identity",
    "Non-contradiction",
    "Causality of the will"
   ],
-  "correct": 1,
+  "correct": 0,
   "explanation": "La legge di ragion sufficiente dice che tutto deve avere una spiegazione sufficiente. Identity e Non-contradiction sono le altre due leggi; 'causality of the will' non è una legge della logica del corso.",
   "difficulty": 2
  },
@@ -126,12 +126,12 @@
   "type": "definition",
   "question": "'Liberum est quod sui causa est' (Aristotle) means:",
   "options": [
-   "Free is what is the cause of itself",
    "Free is what follows the desire of another",
    "Free is what is measurable",
+   "Free is what is the cause of itself",
    "Free is what has no needs"
   ],
-  "correct": 0,
+  "correct": 2,
   "explanation": "La citazione di Aristotele significa 'libero è ciò che è causa di sé stesso'. Le altre opzioni non corrispondono alla frase e una richiama addirittura il desiderio mimetico, che è l'opposto.",
   "difficulty": 2
  },
@@ -143,12 +143,12 @@
   "type": "concept",
   "question": "In the definition of free will ('faculty by which we choose what is for the end'), the element 'for the end' refers to:",
   "options": [
-   "Being ordained by reason (cause), deciding between goodness or evil",
    "The object of the choice: deciding between this or that good",
    "Being non-violent, i.e. the will is moved by itself and not forced",
-   "The choice capacity of the will, which is the subject of the act"
+   "The choice capacity of the will, which is the subject of the act",
+   "Being ordained by reason (cause), deciding between goodness or evil"
   ],
-  "correct": 0,
+  "correct": 3,
   "explanation": "'For the end' = 'ordained by reason (cause)' e riguarda Goodness or evil. Choice capacity → will (subject) e Non violent → moved by itself sono gli altri due elementi; 'this or that' è l'OBJECT.",
   "difficulty": 3
  },
@@ -195,11 +195,11 @@
   "question": "The slides illustrate one type of freedom with a diet (a plate tied up by a measuring tape). Which type of freedom is defined as the 'absence of unwanted ties in a specific situation'?",
   "options": [
    "Internal freedom (free will)",
-   "External freedom",
    "Situational freedom",
+   "External freedom",
    "Sensitive appetite"
   ],
-  "correct": 2,
+  "correct": 1,
   "explanation": "La slide definisce Situational freedom come 'absence of unwanted ties in a specific situation' (l'esempio visivo è la dieta col metro). Internal = scelta della volontà; External = capacità di eseguire la decisione; il sensitive appetite non è un tipo di libertà.",
   "difficulty": 3
  },
@@ -212,11 +212,11 @@
   "question": "'The will, directed toward goodness, chooses a specific good' is the definition of:",
   "options": [
    "External freedom",
-   "Situational freedom",
    "Internal freedom (free will)",
+   "Situational freedom",
    "Rational appetite"
   ],
-  "correct": 2,
+  "correct": 1,
   "explanation": "È la definizione di Internal freedom (free will). External = eseguire la decisione; Situational = assenza di legami. Il rational appetite segue la conoscenza intellettuale ma non è una forma di libertà.",
   "difficulty": 1
  },
@@ -230,15 +230,32 @@
   "options": [
    "The ability to execute the decision of the will",
    "The hierarchy of human needs",
-   "The desire according to the desire of another",
-   "Nothing other than the inclination to good"
+   "Nothing other than the inclination to good",
+   "The desire according to the desire of another"
   ],
-  "correct": 3,
+  "correct": 2,
   "explanation": "'Apetitus nihil aliud est quam inclinatio ad bonum': l'appetito è l'inclinazione al bene. La gerarchia dei bisogni è Maslow, il desiderio secondo l'altro è Girard, l'ultima è la libertà esterna.",
   "difficulty": 1
  },
  {
   "id": "p1-015",
+  "pack": 1,
+  "slide": 28,
+  "topic": "Appetite",
+  "type": "application",
+  "question": "A consumer feels an immediate inclination towards an ice cream after seeing and smelling it in a shop window. Which type of appetite is this?",
+  "options": [
+   "Natural appetite",
+   "Virtuous appetite",
+   "Sensitive appetite",
+   "Rational appetite"
+  ],
+  "correct": 2,
+  "explanation": "L'inclinazione che segue la conoscenza sensoriale è il sensitive appetite (il Magnum compare proprio su questa slide). Il rational appetite usa le informazioni intellettuali, come l'etichetta nutrizionale mostrata nella slide successiva.",
+  "difficulty": 2
+ },
+ {
+  "id": "p1-016",
   "pack": 1,
   "slide": 29,
   "topic": "Appetite",
@@ -247,15 +264,15 @@
   "options": [
    "Sensitive appetite",
    "Mimetic appetite",
-   "Natural appetite",
-   "Rational appetite"
+   "Rational appetite",
+   "Natural appetite"
   ],
-  "correct": 2,
+  "correct": 3,
   "explanation": "Natural = inclinazione inconscia al proprio bene naturale. Sensitive segue la conoscenza sensoriale; Rational segue la conoscenza intellettuale (will). 'Mimetic appetite' non è uno dei tre tipi.",
   "difficulty": 2
  },
  {
-  "id": "p1-016",
+  "id": "p1-017",
   "pack": 1,
   "slide": 29,
   "topic": "Appetite",
@@ -272,23 +289,6 @@
   "difficulty": 2
  },
  {
-  "id": "p1-017",
-  "pack": 1,
-  "slide": 28,
-  "topic": "Appetite",
-  "type": "application",
-  "question": "In the slides, a Magnum ice cream is used to illustrate an inclination that follows what we see, smell or taste. Which type of appetite is it?",
-  "options": [
-   "Natural appetite",
-   "Virtuous appetite",
-   "Sensitive appetite",
-   "Rational appetite"
-  ],
-  "correct": 2,
-  "explanation": "L'inclinazione che segue la conoscenza sensoriale è il sensitive appetite (il Magnum compare proprio su questa slide). Il rational appetite usa le informazioni intellettuali, come l'etichetta nutrizionale mostrata nella slide successiva.",
-  "difficulty": 2
- },
- {
   "id": "p1-018",
   "pack": 1,
   "slide": 30,
@@ -297,11 +297,11 @@
   "question": "Among the 3 types of good (according to desirability), which one is 'desired for its own sake'?",
   "options": [
    "Useful good",
-   "Virtuous good",
    "Pleasant good",
+   "Virtuous good",
    "Natural good"
   ],
-  "correct": 1,
+  "correct": 2,
   "explanation": "Virtuous = desiderato per sé stesso; Useful = mezzo per altro; Pleasant = ci si riposa nella cosa desiderata. 'Natural good' è legato all'appetito naturale, non a questa classificazione.",
   "difficulty": 2
  },
@@ -314,11 +314,11 @@
   "question": "The '3 types of good' diagram shows concentric circles. Which type is defined as 'means towards another'?",
   "options": [
    "Pleasant",
-   "Useful",
    "Virtuous",
-   "Rational"
+   "Rational",
+   "Useful"
   ],
-  "correct": 1,
+  "correct": 3,
   "explanation": "Nel diagramma il cerchio esterno è Useful ('means towards another'), al centro c'è Virtuous ('desired for its own sake') e Pleasant ('rest in the thing desired'). Rational non è un tipo di bene.",
   "difficulty": 3
  },
@@ -330,12 +330,12 @@
   "type": "concept",
   "question": "According to Maslow, as quoted in the slides:",
   "options": [
-   "Human needs are organized in a hierarchy, and when one is met, another emerges in its place",
    "Needs disappear once the basic physiological level has been satisfied",
    "Needs are satisfied simultaneously and all have the same priority",
+   "Human needs are organized in a hierarchy, and when one is met, another emerges in its place",
    "Man always desires according to the desire of another person he imitates"
   ],
-  "correct": 0,
+  "correct": 2,
   "explanation": "Maslow: i bisogni sono gerarchici e quando uno è soddisfatto ne emerge un altro. La frase sul desiderio dell'altro è di René Girard. Le altre due contraddicono l'idea di gerarchia.",
   "difficulty": 1
  },
@@ -365,11 +365,11 @@
   "question": "In the Maslow pyramid shown, which level is at the base?",
   "options": [
    "Love/belonging",
-   "Self-actualisation",
    "Biological & physiological (food, sleep, water)",
+   "Self-actualisation",
    "Safety (security, health, finances)"
   ],
-  "correct": 2,
+  "correct": 1,
   "explanation": "Alla base ci sono i bisogni biological & physiological. Safety è il secondo livello, love/belonging il terzo, self-actualisation il vertice.",
   "difficulty": 1
  },
@@ -379,36 +379,19 @@
   "slide": 36,
   "topic": "Need",
   "type": "application",
-  "question": "In the Glade example applied to Maslow, 'I need my home to smell nice' (fragrancing) corresponds to which level?",
+  "question": "An air freshener user says: 'I like to create a special atmosphere to feel good at home.' Applying Maslow's hierarchy as in the course, which level does this need correspond to?",
   "options": [
-   "Physiological",
+   "Self",
    "Social",
-   "Self",
-   "Safety"
-  ],
-  "correct": 1,
-  "explanation": "Nel triangolo Glade: Physiological = 'I don't want my home to smell bad' (bad smell); Safety = 'I want my home to smell clean' (cleaning); Social = 'I need my home to smell nice' (fragrancing); Self = 'creating atmosphere'.",
-  "difficulty": 3
- },
- {
-  "id": "p1-024",
-  "pack": 1,
-  "slide": 36,
-  "topic": "Need",
-  "type": "application",
-  "question": "In the Glade/Maslow example, which need corresponds to 'I like to create a special atmosphere to feel good at home'?",
-  "options": [
-   "Self",
-   "Safety",
    "Physiological",
-   "Social"
+   "Safety"
   ],
   "correct": 0,
   "explanation": "'Creating atmosphere' è il livello Self, il più alto. Fragrancing = Social, Cleaning = Safety, Bad smell = Physiological.",
   "difficulty": 2
  },
  {
-  "id": "p1-025",
+  "id": "p1-024",
   "pack": 1,
   "slide": 39,
   "topic": "Desire",
@@ -417,15 +400,15 @@
   "options": [
    "TRUE, but only for luxury goods",
    "FALSE: desire depends only on physiological needs",
-   "TRUE: desire goes directly from subject to object",
-   "FALSE: desire is not spontaneous but mediated by a model"
+   "FALSE: desire is not spontaneous but mediated by a model",
+   "TRUE: desire goes directly from subject to object"
   ],
-  "correct": 3,
+  "correct": 2,
   "explanation": "Il romantic desire (soggetto → oggetto, libero e originale) viene timbrato 'FALSE'. Secondo Girard il desiderio passa sempre attraverso un mediatore/modello; non dipende solo da bisogni fisiologici.",
   "difficulty": 2
  },
  {
-  "id": "p1-026",
+  "id": "p1-025",
   "pack": 1,
   "slide": 40,
   "topic": "Desire",
@@ -434,49 +417,49 @@
   "options": [
    "Daniel Kahneman",
    "Thomas Aquinas",
-   "René Girard",
-   "Abraham Maslow"
+   "Abraham Maslow",
+   "René Girard"
   ],
-  "correct": 2,
+  "correct": 3,
   "explanation": "La frase è di René Girard, teorico del desiderio mimetico. Maslow parla di gerarchia dei bisogni, Kahneman di errori sistematici del pensiero, Tommaso d'Aquino dell'appetito come inclinazione al bene.",
   "difficulty": 1
  },
  {
-  "id": "p1-027",
+  "id": "p1-026",
   "pack": 1,
   "slide": 41,
   "topic": "Desire",
   "type": "image-based",
   "question": "The mimetic desire diagram connects three elements. What is the path of desire?",
   "options": [
+   "Subject → Mediator/Model → Object",
    "Object → Subject → Mediator",
-   "Subject → Object directly",
    "Mediator → Subject → Object",
-   "Subject → Mediator/Model → Object"
+   "Subject → Object directly"
   ],
-  "correct": 3,
+  "correct": 0,
   "explanation": "Nel desiderio mimetico il soggetto desidera l'oggetto passando dal mediatore/modello. Soggetto → oggetto diretto è il romantic desire, dichiarato falso. Le altre sequenze non rispecchiano il diagramma.",
   "difficulty": 2
  },
  {
-  "id": "p1-028",
+  "id": "p1-027",
   "pack": 1,
   "slide": 41,
   "topic": "Desire",
   "type": "definition",
   "question": "Which three adjectives describe mimetic desire in the slides?",
   "options": [
-   "Virtuous, useful, pleasant",
    "Natural, sensitive, rational",
-   "Imitated, suggested, borrowed",
-   "Free, spontaneous, original"
+   "Free, spontaneous, original",
+   "Virtuous, useful, pleasant",
+   "Imitated, suggested, borrowed"
   ],
-  "correct": 2,
+  "correct": 3,
   "explanation": "Il desiderio mimetico è 'imitated, suggested, borrowed'. 'Free, spontaneous, own, original' descrivono il romantic desire; le altre due terne sono i tipi di appetito e di bene.",
   "difficulty": 2
  },
  {
-  "id": "p1-029",
+  "id": "p1-028",
   "pack": 1,
   "slide": 45,
   "topic": "Desire",
@@ -485,66 +468,66 @@
   "options": [
    "Desire is generated by the object's intrinsic value",
    "The desire to have is a desire to be",
-   "The desire to have is a desire to save",
-   "The desire to be is a desire to have more"
+   "The desire to be is a desire to have more",
+   "The desire to have is a desire to save"
   ],
   "correct": 1,
   "explanation": "La slide dice: 'The desire to have is a desire to be'. Nasce da un senso di insufficienza dell'essere: vogliamo essere come il modello. Il desiderio non nasce dal valore intrinseco dell'oggetto.",
   "difficulty": 3
  },
  {
-  "id": "p1-030",
+  "id": "p1-029",
   "pack": 1,
   "slide": 46,
   "topic": "Desire",
   "type": "concept",
   "question": "In 'mimetic displacement', what is the subject's final goal?",
   "options": [
-   "To appropriate the model's identity",
    "To satisfy a physiological need",
+   "To appropriate the model's identity",
    "To obtain the object at the lowest price",
    "To become independent from any model"
   ],
-  "correct": 0,
+  "correct": 1,
   "explanation": "Nel mimetic displacement il mediatore stesso diventa l'oggetto: il fine ultimo è 'appropriate the model's identity'. Le altre opzioni non c'entrano con lo schema di Girard.",
   "difficulty": 3
  },
  {
-  "id": "p1-031",
+  "id": "p1-030",
   "pack": 1,
   "slide": 51,
   "topic": "Desire",
   "type": "application",
-  "question": "Nesquik packaging featuring Lamine Yamal, or Filipinos 'by Dulceida', are examples used to illustrate:",
+  "question": "A cereal brand puts a famous young footballer on its pack, so that children want what their idol seems to choose. Which concept explains this?",
   "options": [
-   "Physiological needs, because both products satisfy hunger",
    "Mimetic desire, with a famous person acting as mediator/model",
-   "Loss aversion, because consumers fear missing the promotion",
-   "Scarcity heuristic, because the products are limited editions"
+   "Physiological needs, because the product satisfies hunger",
+   "Scarcity heuristic, because the product is a limited edition",
+   "Loss aversion, because consumers fear missing the promotion"
   ],
-  "correct": 1,
+  "correct": 0,
   "explanation": "Sono esempi di desiderio mimetico: personaggi famosi o influencer fanno da modello e spingono a desiderare il prodotto. Non c'è scarsità né paura di perdere qualcosa, e non si tratta di bisogni fisiologici.",
   "difficulty": 2
  },
  {
-  "id": "p1-032",
+  "id": "p1-031",
   "pack": 1,
   "slide": 55,
   "topic": "Fundamentals",
   "type": "concept",
   "question": "Which of the following is NOT among the 'Fundamentals of the human being' listed in the course?",
   "options": [
-   "Intelligent and free",
-   "Not only matter",
+   "Bound for goodness and happiness",
    "Driven exclusively by instinct",
-   "Bound for goodness and happiness"
+   "Intelligent and free",
+   "Not only matter"
   ],
-  "correct": 2,
+  "correct": 1,
   "explanation": "Il corso elenca: not only matter, intelligent and free, bound for goodness and happiness, knowledge oriented, uses reason. 'Guidato solo dall'istinto' contraddice questa visione.",
   "difficulty": 2
  },
  {
-  "id": "p1-033",
+  "id": "p1-032",
   "pack": 1,
   "slide": 56,
   "topic": "Decision",
@@ -561,72 +544,89 @@
   "difficulty": 3
  },
  {
-  "id": "p1-034",
+  "id": "p1-033",
   "pack": 1,
   "slide": 56,
   "topic": "Decision",
   "type": "compare",
   "question": "In the purchase moment distance scheme, 'Want' is defined as:",
   "options": [
-   "Inclination to good — the furthest from the purchase",
-   "Good's choice — the closest point to the decision/purchase moment",
    "Good's concretion — halfway between appetite and need",
-   "Good's clusters — the closest point to the standby moment"
+   "Good's choice — the closest point to the decision/purchase moment",
+   "Good's clusters — the closest point to the standby moment",
+   "Inclination to good — the furthest from the purchase"
   ],
   "correct": 1,
   "explanation": "Want = good's choice, cerchiato e collegato a 'decision'. Good's clusters è Need, good's concretion è Desire, inclination to good è Appetite.",
   "difficulty": 3
  },
  {
-  "id": "p1-035",
+  "id": "p1-034",
   "pack": 1,
   "slide": 58,
   "topic": "Decision",
   "type": "definition",
   "question": "According to Shakian & Labuzetta (Oxford University), how many decisions do we make per day?",
   "options": [
-   "About 350 (roughly 20 per hour, one every three minutes)",
-   "About 35,000 (roughly 2,000 per hour, one every two seconds)",
    "About 11,000,000 (one for every bit of information received)",
-   "About 3,500 (roughly 200 per hour, one every twenty seconds)"
+   "About 350 (roughly 20 per hour, one every three minutes)",
+   "About 3,500 (roughly 200 per hour, one every twenty seconds)",
+   "About 35,000 (roughly 2,000 per hour, one every two seconds)"
   ],
-  "correct": 1,
+  "correct": 3,
   "explanation": "La slide indica 35.000 decisioni al giorno, 2.000 all'ora, una ogni due secondi. 11.000.000 è il numero di bit ricevuti al secondo, un distrattore preso da un'altra slide.",
   "difficulty": 1
  },
  {
-  "id": "p1-036",
+  "id": "p1-035",
   "pack": 1,
   "slide": 60,
   "topic": "Decision",
   "type": "concept",
   "question": "Which statement summarises the course's view on decision making?",
   "options": [
-   "Humans are purely rational decision makers who weigh all options",
    "Decisions cannot be influenced by marketing or by the context",
    "Emotions intervene only after a complete rational analysis",
-   "It is easier to be a-rational decision makers, not rational decision makers"
+   "It is easier to be a-rational decision makers, not rational decision makers",
+   "Humans are purely rational decision makers who weigh all options"
   ],
-  "correct": 3,
+  "correct": 2,
   "explanation": "Il messaggio chiave: 'It is easier to be a-rational decision makers'. Il corso mostra anche che le decisioni si possono influenzare e che le emozioni arrivano prima della ragione.",
   "difficulty": 1
  },
  {
-  "id": "p1-037",
+  "id": "p1-036",
   "pack": 1,
   "slide": 61,
   "topic": "Decision",
   "type": "compare",
   "question": "Which layer of the brain governs heart beat, breathing, body temperature, reflexes, hunger/thirst and sleeping?",
   "options": [
-   "Thinking brain (neocortex)",
-   "System 2",
    "Instinct brain (brain stem and cerebellum)",
-   "Emotional brain (limbic system)"
+   "Emotional brain (limbic system)",
+   "Thinking brain (neocortex)",
+   "System 2"
   ],
-  "correct": 2,
+  "correct": 0,
   "explanation": "Le funzioni vitali sono gestite dall'instinct brain (brain stem e cerebellum). Il limbic system gestisce emozioni e memoria semplice; il neocortex ragionamento, linguaggio e movimento volontario.",
   "difficulty": 2
+ },
+ {
+  "id": "p1-037",
+  "pack": 1,
+  "slide": 62,
+  "topic": "Decision",
+  "type": "definition",
+  "question": "According to the slides, which function belongs to the emotional brain (limbic system)?",
+  "options": [
+   "Voluntary movement",
+   "Body temperature",
+   "Language",
+   "Simple memory formation"
+  ],
+  "correct": 3,
+  "explanation": "Il limbic system include i centri primari dell'emozione, la formazione di memorie semplici e la coordinazione/affinamento del movimento. Linguaggio e movimento volontario sono neocortex; la temperatura corporea è instinct brain.",
+  "difficulty": 3
  },
  {
   "id": "p1-038",
@@ -648,18 +648,18 @@
  {
   "id": "p1-039",
   "pack": 1,
-  "slide": 62,
+  "slide": 64,
   "topic": "Decision",
-  "type": "definition",
-  "question": "According to the slides, which function belongs to the emotional brain (limbic system)?",
+  "type": "image-based",
+  "question": "The slide shows sensory experience reaching the thalamus and then two brain areas. What does it show about timing?",
   "options": [
-   "Language",
-   "Simple memory formation",
-   "Body temperature",
-   "Voluntary movement"
+   "The neocortex reacts in 12 ms; the limbic system takes 3x as long",
+   "The thalamus delays emotions until reasoning is complete",
+   "The limbic system reacts in about 12 milliseconds; the neocortex takes 3x as long or longer",
+   "Both react at the same time"
   ],
-  "correct": 1,
-  "explanation": "Il limbic system include i centri primari dell'emozione, la formazione di memorie semplici e la coordinazione/affinamento del movimento. Linguaggio e movimento volontario sono neocortex; la temperatura corporea è instinct brain.",
+  "correct": 2,
+  "explanation": "Il segnale arriva al limbic system in circa 12 millisecondi e al neocortex in un tempo 3 volte più lungo o più. Da qui la conclusione: le emozioni hanno un 'first-mover advantage' in ogni decisione.",
   "difficulty": 3
  },
  {
@@ -667,33 +667,33 @@
   "pack": 1,
   "slide": 64,
   "topic": "Decision",
-  "type": "image-based",
-  "question": "The slide shows sensory experience reaching the thalamus and then two brain areas. What does it show about timing?",
-  "options": [
-   "The neocortex reacts in 12 ms; the limbic system takes 3x as long",
-   "Both react at the same time",
-   "The thalamus delays emotions until reasoning is complete",
-   "The limbic system reacts in about 12 milliseconds; the neocortex takes 3x as long or longer"
-  ],
-  "correct": 3,
-  "explanation": "Il segnale arriva al limbic system in circa 12 millisecondi e al neocortex in un tempo 3 volte più lungo o più. Da qui la conclusione: le emozioni hanno un 'first-mover advantage' in ogni decisione.",
-  "difficulty": 3
- },
- {
-  "id": "p1-041",
-  "pack": 1,
-  "slide": 64,
-  "topic": "Decision",
   "type": "concept",
   "question": "What 'advantage' do emotions enjoy in every decision process, according to the slides?",
   "options": [
    "A pre-emptive, first-mover advantage",
-   "An advantage only in high-involvement purchases",
    "A veto power exercised after rational evaluation",
-   "No advantage: reason always comes first"
+   "No advantage: reason always comes first",
+   "An advantage only in high-involvement purchases"
   ],
   "correct": 0,
   "explanation": "Le emozioni hanno un vantaggio pre-emptive, da first-mover, in OGNI processo decisionale, perché il limbic system si attiva prima del neocortex. Non solo per gli acquisti ad alto coinvolgimento.",
+  "difficulty": 2
+ },
+ {
+  "id": "p1-041",
+  "pack": 1,
+  "slide": 66,
+  "topic": "Decision",
+  "type": "compare",
+  "question": "According to 'How the brain works', what share of our thinking is attributed to System 1?",
+  "options": [
+   "75%",
+   "5%",
+   "95%",
+   "50%"
+  ],
+  "correct": 2,
+  "explanation": "System 1 (intuition & instinct) pesa il 95%, System 2 (rational thinking) il 5%.",
   "difficulty": 2
  },
  {
@@ -702,28 +702,11 @@
   "slide": 66,
   "topic": "Decision",
   "type": "compare",
-  "question": "According to 'How the brain works', what share of our thinking is attributed to System 1?",
-  "options": [
-   "75%",
-   "95%",
-   "5%",
-   "50%"
-  ],
-  "correct": 1,
-  "explanation": "System 1 (intuition & instinct) pesa il 95%, System 2 (rational thinking) il 5%.",
-  "difficulty": 2
- },
- {
-  "id": "p1-043",
-  "pack": 1,
-  "slide": 66,
-  "topic": "Decision",
-  "type": "compare",
   "question": "Which set of features describes System 2?",
   "options": [
    "Reflective, conscious, slow, controlled, effortful, deliberative",
-   "Intuitive, unconscious, fast, automatic, associative",
    "Unconscious, slow, emotional, automatic",
+   "Intuitive, unconscious, fast, automatic, associative",
    "Instinctive, easy, emotional, fast, associative"
   ],
   "correct": 0,
@@ -731,7 +714,7 @@
   "difficulty": 2
  },
  {
-  "id": "p1-044",
+  "id": "p1-043",
   "pack": 1,
   "slide": 68,
   "topic": "Decision",
@@ -748,7 +731,7 @@
   "difficulty": 3
  },
  {
-  "id": "p1-045",
+  "id": "p1-044",
   "pack": 1,
   "slide": 76,
   "topic": "Decision",
@@ -756,161 +739,144 @@
   "question": "Which is the last step in how the brain handles a purchase decision, according to the slides?",
   "options": [
    "Rationalizing the final decision afterwards",
-   "Ignoring most information selectively",
+   "Sifting through lots of data quickly",
    "Consciously comparing all alternatives first",
-   "Sifting through lots of data quickly"
+   "Ignoring most information selectively"
   ],
   "correct": 0,
   "explanation": "La sequenza è: sift through data QUICKLY → ignore information SELECTIVELY → come to conclusions SUBCONSCIOUSLY → RATIONALIZING final decision afterwards. Confrontare consciamente tutte le alternative non fa parte dello schema.",
   "difficulty": 2
  },
  {
-  "id": "p1-046",
+  "id": "p1-045",
   "pack": 1,
   "slide": 77,
   "topic": "Decision",
   "type": "application",
   "question": "After buying a new iPhone, a consumer says: 'It will last many years, it's an investment' and 'my other phone will soon start to malfunction'. This illustrates:",
   "options": [
-   "Rationalizing a decision already taken subconsciously",
+   "Loss aversion triggered by a countdown",
    "Choice overload",
    "System 2 deliberation before the purchase",
-   "Loss aversion triggered by a countdown"
+   "Rationalizing a decision already taken subconsciously"
   ],
-  "correct": 0,
+  "correct": 3,
   "explanation": "Sono giustificazioni razionali costruite dopo una decisione presa in modo subconscio (System 1). Non c'è deliberazione prima, né countdown, né troppa scelta.",
   "difficulty": 2
  },
  {
-  "id": "p1-047",
+  "id": "p1-046",
   "pack": 1,
   "slide": 79,
   "topic": "Decision",
   "type": "concept",
   "question": "According to the slides, when can decisions be influenced most easily?",
   "options": [
+   "Only when the consumer has high expertise",
    "Especially when using System 1",
    "Only when using System 2",
-   "Only when the consumer has high expertise",
    "Never: decisions are fully rational"
   ],
-  "correct": 0,
+  "correct": 1,
   "explanation": "'Decisions can be influenced, especially when using System 1'. Le illusioni ottiche che seguono mostrano come la percezione veloce e automatica possa essere ingannata.",
   "difficulty": 1
  },
  {
-  "id": "p1-048",
+  "id": "p1-047",
   "pack": 1,
   "slide": 88,
   "topic": "Decision",
   "type": "concept",
   "question": "Vision is an easy and fast way to process information, BUT, according to the slides:",
   "options": [
-   "It is processed only by System 2, so it is slow but very reliable",
    "We see in context, based on our life's experiences, depending on what we look for, and it can be manipulated",
    "It is always objective and accurate, because the eye records reality",
-   "It ignores context in order to be faster and avoid any manipulation"
+   "It ignores context in order to be faster and avoid any manipulation",
+   "It is processed only by System 2, so it is slow but very reliable"
   ],
-  "correct": 1,
+  "correct": 0,
   "explanation": "La visione è facile e veloce, ma vediamo nel contesto, in base all'esperienza, a ciò che cerchiamo, e può essere manipolata (vedi le illusioni ottiche). Non è oggettiva e non ignora il contesto.",
   "difficulty": 2
  },
  {
-  "id": "p1-049",
+  "id": "p1-048",
   "pack": 1,
   "slide": 89,
   "topic": "Decision",
   "type": "application",
   "question": "'A bat and ball cost €1.10. The bat costs €1 more than the ball. How much does the ball cost?' The correct answer, which System 1 usually gets wrong, is:",
   "options": [
-   "€1.00",
-   "€0.05",
    "€0.01",
-   "€0.10"
+   "€0.10",
+   "€0.05",
+   "€1.00"
   ],
-  "correct": 1,
+  "correct": 2,
   "explanation": "Se la pallina costa x, la mazza costa x+1, quindi 2x+1 = 1,10 e x = 0,05 €. La risposta intuitiva di System 1 è 0,10 €, ma darebbe un totale di 1,20 €.",
   "difficulty": 2
  },
  {
-  "id": "p1-050",
+  "id": "p1-049",
   "pack": 1,
   "slide": 91,
   "topic": "Decision",
   "type": "concept",
   "question": "Memories and habits are an easy and fast way to process information, but they repeat past responses and can be triggered by:",
   "options": [
-   "Context, colours and competition",
-   "Scarcity, social proof and priming",
    "Consequences, cues and convenience",
-   "Price, product and place"
+   "Price, product and place",
+   "Scarcity, social proof and priming",
+   "Context, colours and competition"
   ],
-  "correct": 2,
+  "correct": 0,
   "explanation": "La slide dice: 'Can be triggered by Consequences, Cues and Convenience' (le 3 C). Scarcity, social proof e priming sono euristiche; price/product/place sono leve del marketing mix.",
   "difficulty": 2
  },
  {
-  "id": "p1-051",
+  "id": "p1-050",
   "pack": 1,
   "slide": 93,
   "topic": "Decision",
   "type": "image-based",
-  "question": "The slides contrast a crowded toothpaste shelf with a detailed online comparison table of washing machines. What do they illustrate?",
+  "question": "A shopper picks a toothpaste in a few seconds from a crowded shelf, while the same person spends an evening comparing washing machines in a detailed table. Which statement is correct?",
   "options": [
-   "Both illustrate choice overload, which blocks any type of decision",
-   "Both are System 1 decisions, because both are everyday purchases",
    "Toothpaste shelf = System 1 decision; washing machine comparison = System 2 decision",
-   "Toothpaste = System 2 decision; washing machine = System 1 decision"
+   "Both are System 1 decisions, because both are everyday purchases",
+   "Toothpaste = System 2 decision; washing machine = System 1 decision",
+   "Both illustrate choice overload, which blocks any type of decision"
   ],
-  "correct": 2,
+  "correct": 0,
   "explanation": "Il dentifricio è una scelta rapida e automatica (System 1), la lavatrice richiede un confronto ragionato delle caratteristiche (System 2). La slide etichetta esplicitamente 'SYSTEM 1' e 'SYSTEM 2'.",
   "difficulty": 2
  },
  {
-  "id": "p1-052",
-  "pack": 1,
-  "slide": 95,
-  "topic": "Decision",
-  "type": "image-based",
-  "question": "Campbell's redesigned its soup label using biometrics. Which change is reported?",
-  "options": [
-   "The spoon was removed because it was seen as unnecessary and drew little emotional response",
-   "The steam was removed because it distracted consumers from the brand",
-   "A spoon was added because it increased the emotional engagement",
-   "The logo was enlarged and moved to the top centre of the label"
-  ],
-  "correct": 0,
-  "explanation": "Dagli studi biometrici: è stato aggiunto il vapore (più coinvolgimento emotivo), tolto il cucchiaio (inutile, poca risposta emotiva), aggiornata la ciotola e il logo spostato in basso perché in alto attirava troppa attenzione. Le altre opzioni invertono questi risultati.",
-  "difficulty": 3
- },
- {
-  "id": "p1-053",
+  "id": "p1-051",
   "pack": 1,
   "slide": 102,
   "topic": "Biases",
   "type": "definition",
   "question": "How is a heuristic (mental shortcut) defined in the slides?",
   "options": [
-   "When faced with a difficult question, we answer an easy one instead",
-   "A rational rule that helps decision makers eliminate their biases",
    "A long-term memory of past purchases that we always repeat",
-   "A systematic method we use to evaluate all the available options"
+   "When faced with a difficult question, we answer an easy one instead",
+   "A systematic method we use to evaluate all the available options",
+   "A rational rule that helps decision makers eliminate their biases"
   ],
-  "correct": 0,
+  "correct": 1,
   "explanation": "Euristica: davanti a una domanda difficile rispondiamo a una più facile. È una scorciatoia mentale che genera bias, non un metodo sistematico per eliminarli.",
   "difficulty": 1
  },
  {
-  "id": "p1-054",
+  "id": "p1-052",
   "pack": 1,
   "slide": 105,
   "topic": "Biases",
   "type": "definition",
   "question": "The availability heuristic states that the relative importance of issues equals:",
   "options": [
-   "The number of people who choose them (fuelled by reviews)",
-   "Their objective statistical frequency in the real world",
    "The price anchor set by the seller in the communication",
+   "Their objective statistical frequency in the real world",
+   "The number of people who choose them (fuelled by reviews)",
    "The ease with which they are retrieved from memory (fuelled by media)"
   ],
   "correct": 3,
@@ -918,75 +884,75 @@
   "difficulty": 2
  },
  {
-  "id": "p1-055",
+  "id": "p1-053",
   "pack": 1,
   "slide": 106,
   "topic": "Biases",
   "type": "definition",
   "question": "'People prefer avoiding losses to acquiring gains' defines which heuristic?",
   "options": [
-   "Scarcity",
-   "Fluency",
    "Anchoring",
-   "Loss aversion"
+   "Loss aversion",
+   "Fluency",
+   "Scarcity"
   ],
-  "correct": 3,
+  "correct": 1,
   "explanation": "È la Loss Aversion, e la leva di marketing è 'inspire fear of losing'. Scarcity = gli oggetti rari valgono di più; Anchoring = giudizio relativo a una base; Fluency = ciò che si elabora più velocemente vale di più.",
   "difficulty": 1
  },
  {
-  "id": "p1-056",
+  "id": "p1-054",
   "pack": 1,
   "slide": 109,
   "topic": "Biases",
   "type": "application",
   "question": "An Amazon 'Deal of the Day' showing 'Ends in 10h 34m', or a 'last-minute deals' banner, mainly leverages:",
   "options": [
-   "Social proof — be popular",
    "Loss aversion — inspire fear of losing",
+   "Priming — influence memories",
    "Fluency — inspire easiness to purchase",
-   "Priming — influence memories"
+   "Social proof — be popular"
   ],
-  "correct": 1,
+  "correct": 0,
   "explanation": "Il countdown e le offerte last-minute fanno leva sulla paura di perdere l'occasione (loss aversion). Fluency, social proof e priming usano altri meccanismi.",
   "difficulty": 2
  },
  {
-  "id": "p1-057",
+  "id": "p1-055",
   "pack": 1,
   "slide": 110,
   "topic": "Biases",
   "type": "definition",
   "question": "What is the marketing lever associated with the scarcity heuristic?",
   "options": [
+   "Inspire fear of losing",
    "Inspire greed for rareness",
    "Be popular",
-   "Set the right framing",
-   "Inspire fear of losing"
+   "Set the right framing"
   ],
-  "correct": 0,
+  "correct": 1,
   "explanation": "Scarcity: 'Rare items have a higher value' → 'Inspire greed for rareness'. Fear of losing = loss aversion; right framing = anchoring; be popular = social proof.",
   "difficulty": 1
  },
  {
-  "id": "p1-058",
+  "id": "p1-056",
   "pack": 1,
   "slide": 114,
   "topic": "Biases",
-  "type": "image-based",
-  "question": "In the soup-can experiment on scarcity, how many cans were purchased on average with a 'limit of 12 per customer'?",
+  "type": "application",
+  "question": "A supermarket adds the sign 'Limit of 12 per customer' to a soup promotion, and the average number of cans bought per customer increases. Which heuristic explains this?",
   "options": [
-   "3.3",
-   "7.0",
-   "12.0",
-   "3.5"
+   "Fluency",
+   "Social proof",
+   "Priming",
+   "Scarcity"
   ],
-  "correct": 1,
-  "explanation": "Senza limite: 3,3 lattine; limite di 4: 3,5; limite di 12: 7,0. Un limite alto fa percepire scarsità e fa da àncora, aumentando gli acquisti.",
+  "correct": 3,
+  "explanation": "Il limite per cliente segnala che il prodotto è raro o conteso: è l'euristica della scarsità (inspire greed for rareness), e nell'esperimento delle slide il limite fa aumentare gli acquisti medi. Social proof è 'facciamo ciò che fanno gli altri', fluency riguarda la facilità di elaborazione e il priming l'effetto di uno stimolo precedente.",
   "difficulty": 3
  },
  {
-  "id": "p1-059",
+  "id": "p1-057",
   "pack": 1,
   "slide": 116,
   "topic": "Biases",
@@ -994,42 +960,42 @@
   "question": "'Faster processed objects have a higher perceived value' defines:",
   "options": [
    "Availability heuristic",
-   "Priming",
    "Anchoring",
-   "Fluency"
+   "Fluency",
+   "Priming"
   ],
-  "correct": 3,
+  "correct": 2,
   "explanation": "È la Fluency, con la leva 'foster availability and inspire easiness to purchase'. Priming = uno stimolo influenza la risposta a quello successivo; Anchoring = giudizio relativo; Availability = facilità di recupero dalla memoria.",
   "difficulty": 2
  },
  {
-  "id": "p1-060",
+  "id": "p1-058",
   "pack": 1,
   "slide": 117,
   "topic": "Biases",
   "type": "application",
   "question": "A 'Buy One Get One Free' sign and a huge, easily accessible display of Ferrero Rocher in a supermarket are examples of which heuristic, according to the slides?",
   "options": [
-   "Social proof: be popular by showing what other customers buy",
    "Scarcity: inspire greed for rareness with limited availability",
    "Fluency: foster availability and inspire easiness to purchase",
-   "Loss aversion: inspire fear of losing the time-limited offer"
+   "Loss aversion: inspire fear of losing the time-limited offer",
+   "Social proof: be popular by showing what other customers buy"
   ],
-  "correct": 2,
+  "correct": 1,
   "explanation": "Questi esempi compaiono nella sezione Fluency: rendono l'acquisto facile e immediato. La scarsità limiterebbe la disponibilità; non ci sono recensioni (social proof) né scadenze (loss aversion).",
   "difficulty": 3
  },
  {
-  "id": "p1-061",
+  "id": "p1-059",
   "pack": 1,
   "slide": 119,
   "topic": "Biases",
   "type": "definition",
   "question": "Anchoring is described as judging things relatively, relying on baseline information. What term in brackets accompanies this definition?",
   "options": [
-   "Insufficiency of being",
-   "Arbitrary coherence",
    "Adequatio rei et intellectus",
+   "Arbitrary coherence",
+   "Insufficiency of being",
    "Mimetic displacement"
   ],
   "correct": 1,
@@ -1037,32 +1003,32 @@
   "difficulty": 2
  },
  {
-  "id": "p1-062",
+  "id": "p1-060",
   "pack": 1,
   "slide": 122,
   "topic": "Biases",
   "type": "application",
   "question": "A frozen yogurt labelled '80% fat-free' sells better than an identical one labelled '20% fat'. This illustrates:",
   "options": [
-   "The framing effect (anchoring)",
-   "Choice overload",
    "Social proof",
-   "Scarcity"
+   "The framing effect (anchoring)",
+   "Scarcity",
+   "Choice overload"
   ],
-  "correct": 0,
+  "correct": 1,
   "explanation": "È il framing effect, mostrato nella sezione Anchoring: la stessa informazione presentata in modo diverso cambia la percezione. Non ci sono rarità, popolarità o troppa scelta.",
   "difficulty": 2
  },
  {
-  "id": "p1-063",
+  "id": "p1-061",
   "pack": 1,
   "slide": 124,
   "topic": "Biases",
   "type": "image-based",
   "question": "Popcorn is offered as Small $3.50 and Medium $6. A Large at $6.50 is then added. What is the role of the Large size?",
   "options": [
-   "It primes consumers to buy a drink together with the popcorn",
    "It is a scarcity signal that makes the small size look rare",
+   "It primes consumers to buy a drink together with the popcorn",
    "It creates choice overload, which lowers the total popcorn sales",
    "It is a decoy that makes the bigger option look like a better deal"
   ],
@@ -1071,58 +1037,58 @@
   "difficulty": 3
  },
  {
-  "id": "p1-064",
+  "id": "p1-062",
   "pack": 1,
   "slide": 126,
   "topic": "Biases",
   "type": "image-based",
   "question": "In the 'Co-creating winning ideas' table, Scenario 1 offers products at €10, €40 and €150 (total category value €3,900); Scenario 2 offers only €10 and €40 (total €2,050). What does the presence of the €150 product show?",
   "options": [
-   "Removing the expensive product increases total value",
+   "A high-priced anchor shifts sales towards the €40 product and raises total value",
    "Prices have no effect on units sold",
-   "The €150 product generates most of the revenue in Scenario 1",
-   "A high-priced anchor shifts sales towards the €40 product and raises total value"
+   "Removing the expensive product increases total value",
+   "The €150 product generates most of the revenue in Scenario 1"
   ],
-  "correct": 3,
+  "correct": 0,
   "explanation": "Con il prodotto da 150 € il prodotto da 40 € vende 50 unità invece di 35 e il valore totale sale da 2.050 a 3.900 €. Il prodotto costoso fa da àncora: vende solo 10 unità (1.500 €), non la maggior parte del fatturato.",
   "difficulty": 3
  },
  {
-  "id": "p1-065",
+  "id": "p1-063",
   "pack": 1,
   "slide": 127,
   "topic": "Biases",
   "type": "definition",
   "question": "'We do what others do' defines which heuristic?",
   "options": [
+   "Availability",
    "Mimetic displacement",
-   "Priming",
    "Social proof",
-   "Availability"
+   "Priming"
   ],
   "correct": 2,
   "explanation": "Social proof: 'We do what others do' → 'Be popular'. Il mimetic displacement è un concetto di Girard; priming e availability sono altre euristiche.",
   "difficulty": 1
  },
  {
-  "id": "p1-066",
+  "id": "p1-064",
   "pack": 1,
   "slide": 131,
   "topic": "Biases",
   "type": "application",
   "question": "'No. 1 toothpaste brand used by dentists' (Colgate) or 'In tests 8 out of 10 owners said their cats preferred it' (Whiskas) leverage:",
   "options": [
-   "Loss aversion",
-   "Social proof",
    "Fluency",
-   "Scarcity"
+   "Scarcity",
+   "Social proof",
+   "Loss aversion"
   ],
-  "correct": 1,
+  "correct": 2,
   "explanation": "Sono esempi di social proof: si mostra che altri (dentisti, proprietari) scelgono quel prodotto. Nessuna paura di perdere, facilità d'acquisto o rarità.",
   "difficulty": 2
  },
  {
-  "id": "p1-067",
+  "id": "p1-065",
   "pack": 1,
   "slide": 134,
   "topic": "Biases",
@@ -1130,8 +1096,8 @@
   "question": "Priming is defined as:",
   "options": [
    "Relying on baseline information to judge relatively",
-   "Preferring to avoid losses rather than acquire gains",
    "Doing what others do",
+   "Preferring to avoid losses rather than acquire gains",
    "Exposure to a stimulus influences response to a subsequent stimulus"
   ],
   "correct": 3,
@@ -1139,135 +1105,118 @@
   "difficulty": 2
  },
  {
-  "id": "p1-068",
+  "id": "p1-066",
   "pack": 1,
   "slide": 136,
   "topic": "Biases",
-  "type": "image-based",
-  "question": "In the 'priming with music' experiment, what happened to wine sales when German music was played?",
+  "type": "application",
+  "question": "In a wine shop, German music is played in the background and German wine outsells French wine. Which heuristic does this illustrate?",
   "options": [
-   "Sales of both wines were equal",
-   "Only French wine was sold",
-   "French wine outsold German wine (40 vs 8)",
-   "German wine outsold French wine (22 vs 12)"
+   "Anchoring",
+   "Social proof",
+   "Scarcity",
+   "Priming"
   ],
   "correct": 3,
-  "explanation": "Con musica tedesca: vino tedesco 22, francese 12. Con musica francese: vino francese 40, tedesco 8. La musica ha 'preparato' la scelta del vino.",
+  "explanation": "Il priming è l'esposizione a uno stimolo (la musica tedesca) che influenza la risposta a uno stimolo successivo (la scelta del vino). Anchoring riguarda il giudizio relativo a un valore di riferimento, social proof l'imitazione degli altri, scarcity la rarità.",
+  "difficulty": 3
+ },
+ {
+  "id": "p1-067",
+  "pack": 1,
+  "slide": 137,
+  "topic": "Biases",
+  "type": "application",
+  "question": "Waiters who give customers a genuine smile receive much higher tips. According to the course, which mechanism is at work?",
+  "options": [
+   "Priming: the mood created by a stimulus influences the following response",
+   "Anchoring: the tip is judged relative to the price of the meal",
+   "Choice overload: customers are confused and leave more money",
+   "Loss aversion: customers fear losing the waiter's attention"
+  ],
+  "correct": 0,
+  "explanation": "Le slide sul 'priming mood in restaurants' mostrano che stimoli come un sorriso sincero creano uno stato d'animo che influenza il comportamento successivo (la mancia). È priming, non ancoraggio né avversione alla perdita.",
+  "difficulty": 3
+ },
+ {
+  "id": "p1-068",
+  "pack": 1,
+  "slide": 142,
+  "topic": "Choice",
+  "type": "application",
+  "question": "A store displays 24 flavours of jam instead of 6. According to the choice overload experiment in the course, what is the most likely outcome?",
+  "options": [
+   "More shoppers stop at the display, but far fewer actually buy",
+   "Both the number of visitors and purchases increase",
+   "Nothing changes, because consumers ignore the size of the assortment",
+   "Fewer shoppers stop, but those who stop buy much more"
+  ],
+  "correct": 0,
+  "explanation": "Nell'esperimento di Iyengar il display con 24 marmellate attirava più persone (60% contro 40%) ma le vendite crollavano (3% contro 30%): troppa scelta attira ma blocca la decisione. È l'effetto choice overload.",
   "difficulty": 3
  },
  {
   "id": "p1-069",
-  "pack": 1,
-  "slide": 137,
-  "topic": "Biases",
-  "type": "image-based",
-  "question": "According to the 'Priming mood in restaurants' table, which behaviour produced the largest tip increase?",
-  "options": [
-   "Genuine smile (+140%)",
-   "Repeating the order back to the customer (+100%)",
-   "Introducing self by name (+53%)",
-   "Drawing a smiley face on the bill (+33%)"
-  ],
-  "correct": 0,
-  "explanation": "La classifica: sorriso genuino +140%, ripetere l'ordine +100%, presentarsi per nome +53%, faccina sul conto +33%, accovacciarsi al tavolo +25%, intrattenere +23%, chiamare il cliente per nome +15%.",
-  "difficulty": 3
- },
- {
-  "id": "p1-070",
-  "pack": 1,
-  "slide": 137,
-  "topic": "Biases",
-  "type": "image-based",
-  "question": "In the restaurant tipping table, which behaviour had the smallest effect?",
-  "options": [
-   "Calling the customer by name (+15%)",
-   "Squatting down next to the customer (+25%)",
-   "Entertaining the customer (+23%)",
-   "Introducing self by name (+53%)"
-  ],
-  "correct": 0,
-  "explanation": "Chiamare il cliente per nome dà il minimo, +15%. Attenzione a non confonderlo con 'presentarsi per nome' (+53%). Intrattenere dà +23%, accovacciarsi +25%.",
-  "difficulty": 3
- },
- {
-  "id": "p1-071",
-  "pack": 1,
-  "slide": 142,
-  "topic": "Choice",
-  "type": "image-based",
-  "question": "In Sheena Iyengar's jam experiment, what were the results for the 24-jam display compared with the 6-jam display?",
-  "options": [
-   "More people stopped (60% vs 40%) but far fewer bought (3% vs 30%)",
-   "Equal stopping rates but more purchases",
-   "Fewer people stopped (40% vs 60%) and fewer bought",
-   "More people stopped and more bought"
-  ],
-  "correct": 0,
-  "explanation": "Con 24 marmellate si fermava il 60% delle persone (contro il 40%), ma comprava solo il 3% (contro il 30%). Più scelta attira attenzione ma blocca l'acquisto.",
-  "difficulty": 3
- },
- {
-  "id": "p1-072",
   "pack": 1,
   "slide": 143,
   "topic": "Choice",
   "type": "concept",
   "question": "According to the slides, what is the effect of choice overload compared with offering 4-6 choices?",
   "options": [
+   "Lower engagement, decision quality and satisfaction",
    "Higher engagement, decision quality and satisfaction",
    "Higher engagement but lower price sensitivity",
-   "No effect on satisfaction",
-   "Lower engagement, decision quality and satisfaction"
+   "No effect on satisfaction"
   ],
-  "correct": 3,
+  "correct": 0,
   "explanation": "Con troppa scelta engagement, qualità della decisione e soddisfazione calano. Con 4-6 opzioni aumentano tutti e tre. A questo si aggiunge il 'regret over lost options'.",
   "difficulty": 2
  },
  {
-  "id": "p1-073",
+  "id": "p1-070",
   "pack": 1,
   "slide": 145,
   "topic": "Choice",
   "type": "application",
-  "question": "Head & Shoulders reduced its range from 26 to 15 products. What was the result shown?",
+  "question": "A shampoo brand reduces its range from 26 to 15 products. Based on the choice overload concept in the course, what happens to sales?",
   "options": [
-   "No change",
-   "+26%",
-   "-10% (sales)",
-   "+10% (sales)"
+   "They fall in the short term because the decoy effect disappears",
+   "They stay unchanged, because loyal consumers ignore the range",
+   "They fall, because consumers always want more variety",
+   "They increase, because a simpler choice reduces choice overload"
   ],
   "correct": 3,
-  "explanation": "Riducendo le referenze da 26 a 15 Head & Shoulders ha ottenuto +10%. È la prima soluzione al choice overload: 'reduce the number of choices'.",
+  "explanation": "Ridurre le opzioni è una delle soluzioni al choice overload: nell'esempio delle slide la riduzione della gamma ha fatto crescere le vendite (+10%). Più varianti non significano più vendite, perché troppa scelta abbassa coinvolgimento e soddisfazione.",
   "difficulty": 2
  },
  {
-  "id": "p1-074",
+  "id": "p1-071",
   "pack": 1,
   "slide": 147,
   "topic": "Choice",
   "type": "compare",
   "question": "Which three solutions to choice overload are proposed in the course?",
   "options": [
-   "Increase prices, reduce promotions and always add a decoy option",
-   "Reduce the number of choices, categorize choices, develop or rely on expertise",
    "Use scarcity, loss aversion and priming to speed up the decision",
-   "Add more variants, lower prices and rely on social proof reviews"
+   "Reduce the number of choices, categorize choices, develop or rely on expertise",
+   "Add more variants, lower prices and rely on social proof reviews",
+   "Increase prices, reduce promotions and always add a decoy option"
   ],
   "correct": 1,
   "explanation": "Le soluzioni sono: 1) ridurre le scelte (Head & Shoulders), 2) categorizzarle (Campbell's), 3) sviluppare o affidarsi all'expertise (TripAdvisor, Netflix). Le altre opzioni elencano euristiche o leve non collegate.",
   "difficulty": 2
  },
  {
-  "id": "p1-075",
+  "id": "p1-072",
   "pack": 1,
   "slide": 147,
   "topic": "Choice",
   "type": "application",
-  "question": "TripAdvisor and Netflix recommendations are used as examples of which solution to choice overload?",
+  "question": "An online platform suggests options based on ratings and on what experts or similar users chose. Which solution to choice overload does this represent?",
   "options": [
+   "Reduce the number of choices",
    "Categorize choices",
    "Use a decoy option",
-   "Reduce the number of choices",
    "Develop or rely on expertise"
   ],
   "correct": 3,
