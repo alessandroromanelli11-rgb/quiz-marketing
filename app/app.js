@@ -88,6 +88,12 @@ $home.addEventListener('click', goHome);
 function view(html) { $app.innerHTML = html; window.scrollTo(0, 0); }
 
 /* ---------- HOME ---------- */
+const HELLOS = [
+  'Marketing sotto torchio 🎯', 'Meno errori, più 10 🔥', 'System 2 acceso, brain on 🧠',
+  'Il 30 e lode passa da qui 🚀', 'Allenati ora, festeggia dopo 🍻', 'Positioning: diventa il prof 😎',
+  'Evita le penalità, vinci l\'esame 💪', 'Un quiz al giorno toglie il 5 di torno ✌️',
+  'Scarta i distrattori, trova la risposta 🕵️', 'Tu + marketing = 10/10 ✨',
+];
 function renderHome() {
   setTop('Quiz Marketing', false);
   const r = rules();
@@ -96,7 +102,7 @@ function renderHome() {
   const last = DB.sims[DB.sims.length - 1];
   view(`
     <div class="card">
-      <h2>Ciao Ale 👋</h2>
+      <h2>${esc(HELLOS[Math.floor(Math.random() * HELLOS.length)])}</h2>
       <div class="muted small">${BANK.length} domande · ${seen} già viste (${pct(seen, BANK.length)}%)
       ${last ? ` · ultima simulazione: <b>${fmtNum(last.grade)}</b>/${r.scalaVoto}` : ''}</div>
     </div>
