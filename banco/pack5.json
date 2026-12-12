@@ -7,34 +7,17 @@
   "type": "application",
   "question": "A brand's yoghurt costs €2.29, while the private label equivalent costs €0.75. Taking the private label as 100, what is the brand's price index?",
   "options": [
-   "205",
    "305",
+   "205",
    "33",
    "153"
   ],
-  "correct": 1,
+  "correct": 0,
   "explanation": "Indice = prezzo del brand / prezzo della marca privata × 100 = 2,29 / 0,75 × 100 ≈ 305. Il brand costa circa tre volte la marca privata: nelle slide è l'esempio di Activia contro il bifidus a marchio del distributore.",
   "difficulty": 3
  },
  {
   "id": "p5-002",
-  "pack": 5,
-  "slide": 14,
-  "topic": "Pricing",
-  "type": "definition",
-  "question": "How is price defined in the slides?",
-  "options": [
-   "The cost of producing a good plus a fixed margin",
-   "The emotional benefit of a product",
-   "The monetary value assigned to a good or service",
-   "The amount consumers are willing to wait for a product"
-  ],
-  "correct": 2,
-  "explanation": "Prezzo = 'the monetary value assigned to a good or service'. Il corso precisa poi che il prezzo comprende Product + Service + Profit + Image, quindi non solo il costo.",
-  "difficulty": 1
- },
- {
-  "id": "p5-003",
   "pack": 5,
   "slide": 15,
   "topic": "Pricing",
@@ -51,20 +34,37 @@
   "difficulty": 2
  },
  {
-  "id": "p5-004",
+  "id": "p5-003",
   "pack": 5,
   "slide": 15,
   "topic": "Price components",
   "type": "application",
   "question": "A watch brand invests in prestige advertising and exclusive stores so it can charge a much higher price. According to the course, which component of price is it building?",
   "options": [
-   "Image",
    "Service",
+   "Profit",
    "Product",
-   "Profit"
+   "Image"
   ],
-  "correct": 0,
+  "correct": 3,
   "explanation": "Per il corso il prezzo è composto da Product + Service + Profit + Image. Pubblicità di prestigio e negozi esclusivi costruiscono la componente Image.",
+  "difficulty": 2
+ },
+ {
+  "id": "p5-004",
+  "pack": 5,
+  "slide": 16,
+  "topic": "Pricing",
+  "type": "concept",
+  "question": "According to the 'Price vs Value' formula, VALUE equals:",
+  "options": [
+   "(Price + Cost) / (Emotional benefit + Functional benefit)",
+   "Product + Service + Profit + Image",
+   "(Emotional benefit + Functional benefit) / (Price + Cost)",
+   "Price − Cost"
+  ],
+  "correct": 2,
+  "explanation": "VALUE = (Emotional Benefit + Functional Benefit) / (Price + Cost). La formula invertita è il distrattore; Product + Service + Profit + Image è la definizione di prezzo.",
   "difficulty": 2
  },
  {
@@ -72,17 +72,17 @@
   "pack": 5,
   "slide": 16,
   "topic": "Pricing",
-  "type": "concept",
-  "question": "According to the 'Price vs Value' formula, VALUE equals:",
+  "type": "application",
+  "question": "Using the course's value formula, which action increases the perceived VALUE of a product, all else equal?",
   "options": [
-   "Price − Cost",
-   "(Price + Cost) / (Emotional benefit + Functional benefit)",
-   "(Emotional benefit + Functional benefit) / (Price + Cost)",
-   "Product + Service + Profit + Image"
+   "Raising the price without changing benefits",
+   "Removing a functional benefit to cut price slightly",
+   "Adding an emotional benefit without changing price or cost",
+   "Increasing the consumer's cost (effort) to buy it"
   ],
   "correct": 2,
-  "explanation": "VALUE = (Emotional Benefit + Functional Benefit) / (Price + Cost). La formula invertita è il distrattore; Product + Service + Profit + Image è la definizione di prezzo.",
-  "difficulty": 2
+  "explanation": "Il valore cresce se aumentano i benefici (numeratore) o se diminuiscono prezzo e costo (denominatore). Aggiungere un beneficio emotivo a parità di prezzo aumenta il valore; le altre azioni lo riducono o non lo migliorano.",
+  "difficulty": 3
  },
  {
   "id": "p5-006",
@@ -90,28 +90,11 @@
   "slide": 16,
   "topic": "Pricing",
   "type": "application",
-  "question": "Using the course's value formula, which action increases the perceived VALUE of a product, all else equal?",
-  "options": [
-   "Removing a functional benefit to cut price slightly",
-   "Increasing the consumer's cost (effort) to buy it",
-   "Raising the price without changing benefits",
-   "Adding an emotional benefit without changing price or cost"
-  ],
-  "correct": 3,
-  "explanation": "Il valore cresce se aumentano i benefici (numeratore) o se diminuiscono prezzo e costo (denominatore). Aggiungere un beneficio emotivo a parità di prezzo aumenta il valore; le altre azioni lo riducono o non lo migliorano.",
-  "difficulty": 3
- },
- {
-  "id": "p5-007",
-  "pack": 5,
-  "slide": 16,
-  "topic": "Pricing",
-  "type": "application",
   "question": "Using the course's value formula, what happens to perceived VALUE if a brand raises its price while its benefits stay the same?",
   "options": [
-   "It increases, because a higher price always signals quality",
-   "It decreases",
    "It stays the same, because value depends only on benefits",
+   "It decreases",
+   "It increases, because a higher price always signals quality",
    "It increases, because the emotional benefit grows"
   ],
   "correct": 1,
@@ -119,41 +102,24 @@
   "difficulty": 2
  },
  {
-  "id": "p5-008",
+  "id": "p5-007",
   "pack": 5,
   "slide": 17,
   "topic": "Pricing",
   "type": "concept",
   "question": "Which statement about price as a marketing tool is correct according to the slides?",
   "options": [
-   "It is a long-term instrument",
    "It is the only marketing tool that provides income",
    "It is useless for positioning",
-   "It has no psychological impact on the consumer"
+   "It has no psychological impact on the consumer",
+   "It is a long-term instrument"
   ],
-  "correct": 1,
+  "correct": 0,
   "explanation": "Il prezzo è uno strumento di breve periodo, potente per la competizione e il posizionamento, l'unico che genera ricavi e con un forte impatto psicologico sul consumatore.",
   "difficulty": 2
  },
  {
-  "id": "p5-009",
-  "pack": 5,
-  "slide": 17,
-  "topic": "Pricing",
-  "type": "concept",
-  "question": "According to the slides, price is a:",
-  "options": [
-   "Tool with no competitive impact",
-   "Short-term instrument",
-   "Long-term instrument",
-   "Cost item, not a marketing tool"
-  ],
-  "correct": 1,
-  "explanation": "La slide lo definisce 'Short-term instrument'. È anche un potente strumento competitivo e di posizionamento, l'unico che genera ricavi, con forte impatto psicologico.",
-  "difficulty": 3
- },
- {
-  "id": "p5-010",
+  "id": "p5-008",
   "pack": 5,
   "slide": 18,
   "topic": "Brand Portfolio",
@@ -161,16 +127,16 @@
   "question": "According to Al Ries' 'Concept Positioning theory', how are brand portfolios built?",
   "options": [
    "Through pricing and communication: to each price partition (+/-30%) a different brand",
-   "Through concepts and PR (USP-RTB, word of mouth, loyalty): to each different concept belongs a different brand",
    "Through one master brand for all concepts",
+   "Through concepts and PR (USP-RTB, word of mouth, loyalty): to each different concept belongs a different brand",
    "Through private labels"
   ],
-  "correct": 1,
+  "correct": 2,
   "explanation": "Al Ries: portafoglio costruito con concetti e PR, un brand per ogni concetto diverso. Byron Sharp (Price Positioning theory): portafoglio costruito con prezzo e comunicazione, un brand per ogni fascia di prezzo (+/-30%).",
   "difficulty": 2
  },
  {
-  "id": "p5-011",
+  "id": "p5-009",
   "pack": 5,
   "slide": 18,
   "topic": "Brand portfolio",
@@ -178,16 +144,16 @@
   "question": "A company launches a new brand only when it has a genuinely different concept (a new USP with its RTB), relying on PR and word of mouth. Which theory is it following?",
   "options": [
    "Concept positioning theory (Al Ries)",
-   "Superior portfolio theory",
    "Price positioning theory (Byron Sharp)",
-   "Endorser multibrand strategy"
+   "Endorser multibrand strategy",
+   "Superior portfolio theory"
   ],
   "correct": 0,
   "explanation": "Per Al Ries i portafogli si costruiscono con concetti e PR: a ogni concetto diverso corrisponde un brand diverso. Byron Sharp invece lega un brand diverso a ogni fascia di prezzo (+/-30%).",
   "difficulty": 2
  },
  {
-  "id": "p5-012",
+  "id": "p5-010",
   "pack": 5,
   "slide": 19,
   "topic": "Brand Portfolio",
@@ -196,49 +162,49 @@
   "options": [
    "For each different price partition (+/-30%)",
    "For each country where it is sold",
-   "For each distribution channel used",
-   "For each different concept (USP-RTB)"
+   "For each different concept (USP-RTB)",
+   "For each distribution channel used"
   ],
   "correct": 0,
   "explanation": "Byron Sharp: 'To each different price partition (+/-30%) belongs a different brand'. I portafogli si costruiscono con pricing e comunicazione (DMS, salience, penetration). Un brand per concetto è la teoria di Al Ries.",
   "difficulty": 2
  },
  {
-  "id": "p5-013",
+  "id": "p5-011",
   "pack": 5,
   "slide": 19,
   "topic": "Brand Portfolio",
   "type": "compare",
   "question": "Which levers does Byron Sharp's price positioning theory rely on to build brand portfolios?",
   "options": [
-   "DMS, salience and penetration",
-   "Trade terms and sales force",
    "USP-RTB, word of mouth and loyalty",
-   "Archetypes and borrowed memory structures"
+   "DMS, salience and penetration",
+   "Archetypes and borrowed memory structures",
+   "Trade terms and sales force"
   ],
-  "correct": 0,
+  "correct": 1,
   "explanation": "La teoria di Sharp si basa su pricing e comunicazione: DMS, salience, penetration. USP-RTB, passaparola e fedeltà sono le leve della Concept Positioning theory di Al Ries.",
   "difficulty": 3
  },
  {
-  "id": "p5-014",
+  "id": "p5-012",
   "pack": 5,
   "slide": 19,
   "topic": "Brand Portfolio",
   "type": "application",
   "question": "A car group arranges its brands vertically by price, from entry-level to luxury, each brand covering a different price level. Which brand portfolio theory does this illustrate?",
   "options": [
-   "Price positioning theory (Byron Sharp)",
    "Mimetic desire (Girard)",
-   "Choice overload (Iyengar)",
-   "Concept positioning theory (Al Ries)"
+   "Price positioning theory (Byron Sharp)",
+   "Concept positioning theory (Al Ries)",
+   "Choice overload (Iyengar)"
   ],
-  "correct": 0,
+  "correct": 1,
   "explanation": "I brand VW ordinati per fascia di prezzo illustrano la teoria di Byron Sharp: una marca per ogni price partition. Al Ries è illustrato con concetti diversi (es. moto per stili di vita diversi).",
   "difficulty": 2
  },
  {
-  "id": "p5-015",
+  "id": "p5-013",
   "pack": 5,
   "slide": 19,
   "topic": "Brand portfolio",
@@ -246,8 +212,8 @@
   "question": "A brand sells at €10/kg. Following Byron Sharp's price positioning theory, which price would clearly fall into a different price partition, justifying a different brand?",
   "options": [
    "€14/kg (+40%)",
-   "€9/kg (-10%)",
    "€12/kg (+20%)",
+   "€9/kg (-10%)",
    "€11/kg (+10%)"
   ],
   "correct": 0,
@@ -255,58 +221,58 @@
   "difficulty": 3
  },
  {
-  "id": "p5-016",
+  "id": "p5-014",
   "pack": 5,
   "slide": 19,
   "topic": "Price partitions",
   "type": "application",
   "question": "A company sells two products at €10/kg and €11/kg. According to Byron Sharp's price positioning theory, do they need different brands?",
   "options": [
-   "Yes, because they have different prices per kilo",
-   "Only if they have different packaging",
    "No: they are in the same price partition (+/-30%)",
-   "Yes, because every price gap requires a new brand"
+   "Only if they have different packaging",
+   "Yes, because every price gap requires a new brand",
+   "Yes, because they have different prices per kilo"
   ],
-  "correct": 2,
+  "correct": 0,
   "explanation": "Per Byron Sharp serve un brand diverso per ogni partizione di prezzo (+/-30%). Una differenza del 10% sta nella stessa partizione, quindi lo stesso brand.",
   "difficulty": 2
  },
  {
-  "id": "p5-017",
+  "id": "p5-015",
   "pack": 5,
   "slide": 23,
   "topic": "Brand Portfolio",
   "type": "image-based",
   "question": "In the 'Superior Portfolio' pyramid, what is at the base?",
   "options": [
-   "Point of differentiation: key benefits driving uniqueness",
-   "Must-have: benefits necessary to survive on the market",
+   "Category drivers: benefits creating preference",
    "Price partitions",
-   "Category drivers: benefits creating preference"
+   "Point of differentiation: key benefits driving uniqueness",
+   "Must-have: benefits necessary to survive on the market"
   ],
-  "correct": 1,
+  "correct": 3,
   "explanation": "Base = Must-have (benefici necessari per sopravvivere); in mezzo = Category drivers (preferenza, drivers of liking); vertice = Point of differentiation (unicità, dove vogliamo fare meglio del mercato).",
   "difficulty": 2
  },
  {
-  "id": "p5-018",
+  "id": "p5-016",
   "pack": 5,
   "slide": 23,
   "topic": "Brand Portfolio",
   "type": "image-based",
   "question": "In the Superior Portfolio pyramid, on which level do we 'want to over-perform vs market'?",
   "options": [
-   "Point of differentiation",
    "All levels equally",
    "Category drivers",
-   "Must-have"
+   "Must-have",
+   "Point of differentiation"
   ],
-  "correct": 0,
+  "correct": 3,
   "explanation": "Sul Point of differentiation (key benefits, fattori di differenziazione, unicità del progetto) vogliamo battere il mercato. I must-have servono a sopravvivere, i category drivers creano preferenza.",
   "difficulty": 3
  },
  {
-  "id": "p5-019",
+  "id": "p5-017",
   "pack": 5,
   "slide": 24,
   "topic": "Brand Portfolio",
@@ -323,143 +289,109 @@
   "difficulty": 2
  },
  {
-  "id": "p5-020",
+  "id": "p5-018",
   "pack": 5,
   "slide": 24,
   "topic": "Brand Portfolio",
   "type": "image-based",
   "question": "A hotel group runs several chains whose names all carry the line 'by [Group name]'. Which multibrand strategy is this?",
   "options": [
-   "Hybrid brands",
-   "House of brands",
    "Master brand",
-   "Endorser"
+   "Endorser",
+   "Hybrid brands",
+   "House of brands"
   ],
-  "correct": 3,
+  "correct": 1,
   "explanation": "Marriott fa da endorser: ogni hotel ha un proprio nome ma è 'garantito' dalla firma Marriott. FedEx è un master brand, Unilever una house of brands, Coca-Cola (Coca-Cola, Sprite, Fanta) è indicata come hybrid.",
   "difficulty": 3
  },
  {
-  "id": "p5-021",
+  "id": "p5-019",
   "pack": 5,
   "slide": 24,
   "topic": "Brand Portfolio",
   "type": "image-based",
   "question": "A logistics company uses its single corporate name for all divisions, adding only a descriptor ('X Freight', 'X Ground', 'X Office'). Which multibrand strategy is this?",
   "options": [
-   "Endorser",
-   "Sub brands",
    "Master brand",
-   "House of brands"
+   "House of brands",
+   "Sub brands",
+   "Endorser"
   ],
-  "correct": 2,
+  "correct": 0,
   "explanation": "Master brand: un unico marchio declinato con descrittori (Freight, Ground, Office). Apple Watch/TV+/Music sono sub brands; Marriott è endorser; Unilever è house of brands.",
   "difficulty": 2
  },
  {
-  "id": "p5-022",
+  "id": "p5-020",
   "pack": 5,
   "slide": 24,
   "topic": "Brand portfolio",
   "type": "application",
   "question": "A company sells some products under its master brand and others under completely separate brands. Which multibrand strategy is this?",
   "options": [
-   "Master brand",
    "Hybrid brands",
    "Endorser",
-   "House of brands"
+   "House of brands",
+   "Master brand"
   ],
-  "correct": 1,
+  "correct": 0,
   "explanation": "Combinare prodotti sotto il brand principale e brand indipendenti è la strategia ibrida (hybrid). Master brand usa un solo nome, endorser aggiunge 'by [gruppo]', house of brands usa solo brand separati.",
   "difficulty": 2
  },
  {
-  "id": "p5-023",
-  "pack": 5,
-  "slide": 27,
-  "topic": "Communication",
-  "type": "image-based",
-  "question": "In the general communication process, what are the steps between the speaker/emitter and the receiver?",
-  "options": [
-   "Decoding → Media → Message → Coding",
-   "Coding → Message → Media → Decoding",
-   "Message → Answer → Coding",
-   "Brief → Creative work → Evaluation"
-  ],
-  "correct": 1,
-  "explanation": "L'emittente codifica (coding) un messaggio, che passa attraverso un media e viene decodificato (decoding) dal ricevente, che poi dà una risposta (answer) all'emittente.",
-  "difficulty": 2
- },
- {
-  "id": "p5-024",
-  "pack": 5,
-  "slide": 27,
-  "topic": "Communication",
-  "type": "image-based",
-  "question": "In the communication process diagram, what closes the loop from the receiver back to the speaker?",
-  "options": [
-   "The coding",
-   "The media",
-   "The brief",
-   "The answer"
-  ],
-  "correct": 3,
-  "explanation": "Il ricevente risponde all'emittente con un 'Answer' (feedback), chiudendo il ciclo. Media e coding sono fasi della trasmissione del messaggio.",
-  "difficulty": 2
- },
- {
-  "id": "p5-025",
+  "id": "p5-021",
   "pack": 5,
   "slide": 30,
   "topic": "Communication",
   "type": "application",
   "question": "A global ice cream company uses the same logo everywhere but a different brand name in each country. Which influence on communication does this illustrate?",
   "options": [
-   "Legal aspects",
    "Social situation",
    "Language differences",
-   "Economic environment"
+   "Economic environment",
+   "Legal aspects"
   ],
-  "correct": 2,
+  "correct": 1,
   "explanation": "Il logo a cuore di Unilever Ice Cream è uguale ovunque, ma il nome cambia da paese a paese (Algida in Italia, Frigo in Spagna, Wall's nel Regno Unito...): è un esempio di differenze linguistiche.",
   "difficulty": 2
  },
  {
-  "id": "p5-026",
+  "id": "p5-022",
   "pack": 5,
   "slide": 30,
   "topic": "Influences on communication",
   "type": "application",
   "question": "A slogan translated literally into another language sounds funny or has the wrong meaning. Which influence on communication is this?",
   "options": [
-   "Language",
-   "Legal aspects",
    "Economic environment",
+   "Legal aspects",
+   "Language",
    "Social situation"
   ],
-  "correct": 0,
+  "correct": 2,
   "explanation": "Le quattro influenze sono lingua, ambiente economico, situazione sociale (cultura) e aspetti legali. Un errore di traduzione è un problema di lingua.",
   "difficulty": 1
  },
  {
-  "id": "p5-027",
+  "id": "p5-023",
   "pack": 5,
   "slide": 32,
   "topic": "Communication",
   "type": "concept",
   "question": "How does the economic environment influence communication, according to the slides?",
   "options": [
-   "Developing countries have higher TV and press penetration than developed ones",
-   "More developed consumers/countries have higher TV and press penetration, which determines the media to be chosen",
+   "Richer countries forbid comparative advertising, which limits the creative options",
    "The economic level only affects the language used in the advertising message",
-   "Richer countries forbid comparative advertising, which limits the creative options"
+   "More developed consumers/countries have higher TV and press penetration, which determines the media to be chosen",
+   "Developing countries have higher TV and press penetration than developed ones"
   ],
-  "correct": 1,
+  "correct": 2,
   "explanation": "I paesi più sviluppati hanno una maggiore penetrazione di TV e stampa, e questo determina la scelta dei media. La pubblicità comparativa è un tema legale.",
   "difficulty": 2
  },
  {
-  "id": "p5-028",
+  "id": "p5-024",
   "pack": 5,
   "slide": 32,
   "topic": "Communication",
@@ -467,16 +399,16 @@
   "question": "In a country where TV and press penetration is low, a brand changes its media mix. Which influence on communication is this?",
   "options": [
    "Legal aspects",
-   "Economic environment",
    "Social situation",
+   "Economic environment",
    "Language"
   ],
-  "correct": 1,
+  "correct": 2,
   "explanation": "Il livello di sviluppo economico determina la penetrazione di TV e stampa e quindi i media da scegliere: è l'influenza dell'ambiente economico.",
   "difficulty": 2
  },
  {
-  "id": "p5-029",
+  "id": "p5-025",
   "pack": 5,
   "slide": 41,
   "topic": "Communication",
@@ -484,33 +416,16 @@
   "question": "A fashion brand runs a more covered version of its ad in the Middle East and a different version in Western countries. Which influence on communication is this?",
   "options": [
    "Economic environment (media penetration)",
-   "Language (different brand names)",
    "Legal aspects (advertising regulation)",
-   "Social situation (cultural differences)"
+   "Social situation (cultural differences)",
+   "Language (different brand names)"
   ],
-  "correct": 3,
+  "correct": 2,
   "explanation": "La stessa campagna viene adattata ai codici sociali e culturali di ogni area (Medio Oriente contro paesi occidentali): è un'influenza della situazione sociale.",
   "difficulty": 2
  },
  {
-  "id": "p5-030",
-  "pack": 5,
-  "slide": 45,
-  "topic": "Communication",
-  "type": "concept",
-  "question": "Which four influences in the communication process are presented in the course?",
-  "options": [
-   "Insight, benefit, reason to believe and headline",
-   "Price, product, place and promotion",
-   "Language, economic environment, social situation, legal aspects",
-   "Coding, message, media and decoding"
-  ],
-  "correct": 2,
-  "explanation": "Le influenze sono lingua, ambiente economico, situazione sociale e aspetti legali. Le 4P sono il marketing mix; coding/message/media/decoding il processo di comunicazione; l'ultima è la struttura di un concept.",
-  "difficulty": 1
- },
- {
-  "id": "p5-031",
+  "id": "p5-026",
   "pack": 5,
   "slide": 46,
   "topic": "Communication",
@@ -518,25 +433,25 @@
   "question": "According to the slides, which statement about legal aspects of advertising is correct?",
   "options": [
    "Comparative advertising is forbidden in the USA and UK but allowed in Europe",
+   "Germany and Sweden allow TV ads for alcoholic drinks of less than 20º",
    "Alcohol adverts are forbidden on Spanish TV for all drinks, whatever their strength",
-   "Comparative advertising is forbidden in many European countries but allowed in the USA or UK",
-   "Germany and Sweden allow TV ads for alcoholic drinks of less than 20º"
+   "Comparative advertising is forbidden in many European countries but allowed in the USA or UK"
   ],
-  "correct": 2,
+  "correct": 3,
   "explanation": "La pubblicità comparativa è vietata in molti paesi europei e permessa in USA e UK. In Spagna si possono pubblicizzare in TV gli alcolici sotto i 20°, mentre in Germania e Svezia è vietato.",
   "difficulty": 2
  },
  {
-  "id": "p5-032",
+  "id": "p5-027",
   "pack": 5,
   "slide": 46,
   "topic": "Communication",
   "type": "application",
   "question": "A brand wants to run a TV ad directly comparing its product with a named competitor in several European countries, but has to change the idea. Which influence on communication is at work?",
   "options": [
-   "Social situation",
    "Economic environment",
    "Language",
+   "Social situation",
    "Legal aspects"
   ],
   "correct": 3,
@@ -544,143 +459,75 @@
   "difficulty": 2
  },
  {
-  "id": "p5-033",
-  "pack": 5,
-  "slide": 51,
-  "topic": "Creative Brief",
-  "type": "definition",
-  "question": "How is the Creative Brief described in the slides?",
-  "options": [
-   "The critical bridge between strategic choices and effective advertising",
-   "The media plan with GRPs, channels and budget allocation",
-   "The final TV commercial that has been approved by the client",
-   "The agency's estimate of the cost of the creative work"
-  ],
-  "correct": 0,
-  "explanation": "Il creative brief è il ponte tra le scelte strategiche e una pubblicità efficace: dà focus, direzione creativa e ispirazione all'agenzia, in un processo collaborativo tra agenzia e cliente.",
-  "difficulty": 2
- },
- {
-  "id": "p5-034",
-  "pack": 5,
-  "slide": 51,
-  "topic": "Creative Brief",
-  "type": "concept",
-  "question": "According to the slides, great communication comes from:",
-  "options": [
-   "The agency working alone, without interference from the client",
-   "A large media budget that guarantees reach and frequency",
-   "Copying the campaigns of the most successful competitors",
-   "Great processes: a collaborative process between agency and client"
-  ],
-  "correct": 3,
-  "explanation": "'Great communication comes from great processes: it is a collaborative process between agency & client'.",
-  "difficulty": 2
- },
- {
-  "id": "p5-035",
-  "pack": 5,
-  "slide": 53,
-  "topic": "Creative Brief",
-  "type": "image-based",
-  "question": "The creative brief template is organised in three blocks. Which?",
-  "options": [
-   "Who, What, How",
-   "Insight, Benefit, Reason to believe",
-   "Objectives, Budget, Evaluation",
-   "Challenge, Solution, Tactics"
-  ],
-  "correct": 3,
-  "explanation": "Il template ha CHALLENGE (Background, Purpose, Objective & KPIs), SOLUTION (Archetype, Universal story, Tonality + I-B-R) e TACTICS (key learnings, distinctive assets, deliverables, production budget, timing, approvals).",
-  "difficulty": 2
- },
- {
-  "id": "p5-036",
-  "pack": 5,
-  "slide": 53,
-  "topic": "Creative Brief",
-  "type": "image-based",
-  "question": "In the creative brief template, what does 'I-B-R' stand for?",
-  "options": [
-   "Idea – Brand – Reach",
-   "Image – Budget – Results",
-   "Innovation – Benefit – Rollout",
-   "Insight – Benefit – Reason to believe"
-  ],
-  "correct": 3,
-  "explanation": "I-B-R = Insight, Benefit, Reason to Believe, nel blocco SOLUTION accanto ad Archetype, Universal story e Tonality.",
-  "difficulty": 3
- },
- {
-  "id": "p5-037",
+  "id": "p5-028",
   "pack": 5,
   "slide": 53,
   "topic": "Creative brief",
   "type": "concept",
   "question": "In the creative brief template, which block contains Background, Purpose and Objective & KPIs?",
   "options": [
-   "Tactics",
    "Archetype",
-   "Solution",
-   "Challenge"
+   "Challenge",
+   "Tactics",
+   "Solution"
   ],
-  "correct": 3,
+  "correct": 1,
   "explanation": "Il brief ha tre blocchi: Challenge (background, purpose, obiettivi e KPI), Solution (archetipo, universal story, tonality e I-B-R) e Tactics (key learnings, deliverables, timing, distinctive assets, budget di produzione).",
   "difficulty": 2
  },
  {
-  "id": "p5-038",
+  "id": "p5-029",
   "pack": 5,
   "slide": 53,
   "topic": "Creative brief",
   "type": "concept",
   "question": "In the creative brief template, which block contains the archetype, the universal story, the tonality and the I-B-R?",
   "options": [
-   "Tactics",
-   "Background",
+   "Challenge",
    "Solution",
-   "Challenge"
+   "Background",
+   "Tactics"
   ],
-  "correct": 2,
+  "correct": 1,
   "explanation": "La Solution contiene archetipo, universal story e tonality, più l'I-B-R (insight, benefit, reason to believe). Challenge e Tactics hanno altri contenuti.",
   "difficulty": 2
  },
  {
-  "id": "p5-039",
+  "id": "p5-030",
   "pack": 5,
   "slide": 55,
   "topic": "Creative Brief",
   "type": "concept",
   "question": "In the creative brief, what should the 'Purpose' section articulate?",
   "options": [
-   "That communication will solve every element of the business problem",
-   "The KPIs to measure success",
    "The production budget",
-   "A clear role for communication in helping to solve the business challenge"
+   "A clear role for communication in helping to solve the business challenge",
+   "The KPIs to measure success",
+   "That communication will solve every element of the business problem"
   ],
-  "correct": 3,
+  "correct": 1,
   "explanation": "Il Purpose spiega come la comunicazione aiuterà a risolvere la sfida di business. Raramente la comunicazione risolve tutto, quindi va definito un ruolo chiaro. I KPI sono una sezione separata.",
   "difficulty": 3
  },
  {
-  "id": "p5-040",
+  "id": "p5-031",
   "pack": 5,
   "slide": 61,
   "topic": "Creative Brief",
   "type": "definition",
   "question": "In the creative brief, the consumer insight is defined as:",
   "options": [
-   "The unexpected but generally accepted thought, feeling or fact that makes the consumer need your benefit",
-   "The key benefit that the product offers to consumers and how it feels",
    "The metrics that will be used to judge the success of the campaign",
-   "The product features that make the benefit credible and understandable"
+   "The product features that make the benefit credible and understandable",
+   "The key benefit that the product offers to consumers and how it feels",
+   "The unexpected but generally accepted thought, feeling or fact that makes the consumer need your benefit"
   ],
-  "correct": 0,
+  "correct": 3,
   "explanation": "Consumer insight = un pensiero, sentimento o fatto inatteso ma generalmente accettato che fa nascere il bisogno del beneficio. Le caratteristiche che rendono credibile il beneficio sono l'RTB.",
   "difficulty": 2
  },
  {
-  "id": "p5-041",
+  "id": "p5-032",
   "pack": 5,
   "slide": 61,
   "topic": "Insights",
@@ -688,42 +535,42 @@
   "question": "For a snack bar, which of the following is the INSIGHT of the brief (rather than the benefit, the RTB or an objective)?",
   "options": [
    "It satisfies your hunger in a few minutes, wherever you are",
+   "Made with peanuts, nougat and caramel for a rich taste",
    "Increase penetration in the key markets by two points",
-   "When I'm hungry I can't concentrate and I feel less capable than usual",
-   "Made with peanuts, nougat and caramel for a rich taste"
+   "When I'm hungry I can't concentrate and I feel less capable than usual"
   ],
-  "correct": 2,
+  "correct": 3,
   "explanation": "L'insight è il pensiero o sentimento del consumatore che gli fa avere bisogno del beneficio. 'Sazia la fame' è il beneficio, gli ingredienti sono la reason to believe e l'aumento di penetrazione è un obiettivo/KPI.",
   "difficulty": 3
  },
  {
-  "id": "p5-042",
+  "id": "p5-033",
   "pack": 5,
   "slide": 66,
   "topic": "Creative Brief",
   "type": "definition",
   "question": "In the creative brief, the Reason to Believe consists of:",
   "options": [
-   "The unexpected but generally accepted thought or feeling of the consumer",
    "The archetype of the brand and the universal story it tells",
+   "The key benefit the product offers and how it makes you feel",
    "Product features and/or elements related to how the product works that make the benefit understandable and credible",
-   "The key benefit the product offers and how it makes you feel"
+   "The unexpected but generally accepted thought or feeling of the consumer"
   ],
   "correct": 2,
   "explanation": "L'RTB sono caratteristiche del prodotto o elementi del suo funzionamento che rendono il beneficio comprensibile e credibile. Il pensiero inatteso è l'insight; come ti fa sentire fa parte del benefit.",
   "difficulty": 2
  },
  {
-  "id": "p5-043",
+  "id": "p5-034",
   "pack": 5,
   "slide": 67,
   "topic": "Creative Brief",
   "type": "application",
   "question": "In a chocolate bar brief, 'nougat, peanuts and caramel' is which element of the I-B-R?",
   "options": [
-   "Insight",
-   "Reason to believe",
    "Benefit",
+   "Reason to believe",
+   "Insight",
    "Distinctive asset"
   ],
   "correct": 1,
@@ -731,17 +578,17 @@
   "difficulty": 2
  },
  {
-  "id": "p5-044",
+  "id": "p5-035",
   "pack": 5,
   "slide": 68,
   "topic": "Creative Brief",
   "type": "concept",
   "question": "In the Tactics section of the brief, 'Distinctive assets' includes:",
   "options": [
-   "The consumer insight and the reason to believe",
+   "The agency's previous award-winning work for the brand",
    "The production budget for each format of the campaign",
    "Existing assets to leverage (colour, symbol, music, slogan) and new ones to build",
-   "The agency's previous award-winning work for the brand"
+   "The consumer insight and the reason to believe"
   ],
   "correct": 2,
   "explanation": "Distinctive assets: quelli esistenti da sfruttare (colore, simbolo, musica, slogan, in base alla ricerca sulla distintività) e quelli nuovi da costruire (anche tonalità o modo di esprimere il brand).",

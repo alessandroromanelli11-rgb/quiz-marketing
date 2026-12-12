@@ -5,28 +5,11 @@
   "slide": 3,
   "topic": "Strategic Marketing Framework",
   "type": "image-based",
-  "question": "In the Strategic Marketing Framework (house diagram), which three blocks form the upper part under the Objective?",
-  "options": [
-   "Go to market, Turnover assets, How to win",
-   "Vision, Mission, Values",
-   "Mental assets, Innovation assets, Portfolio assets",
-   "Who we are, Where to play, What to sell"
-  ],
-  "correct": 3,
-  "explanation": "Sotto l'Objective la casa ha tre fasce: Who we are, Where to play, What to sell. Gli 'assets' sono i blocchi interni e Go to market/Turnover assets stanno sotto 'How to win'. Vision, Mission e Values fanno parte del Company Manifesto.",
-  "difficulty": 2
- },
- {
-  "id": "p2-002",
-  "pack": 2,
-  "slide": 3,
-  "topic": "Strategic Marketing Framework",
-  "type": "image-based",
   "question": "In the Strategic Marketing Framework, 'Innovation platforms' and the 'NPD Funnel' belong to:",
   "options": [
    "Portfolio Assets",
-   "Go to Market",
    "Mental Assets",
+   "Go to Market",
    "Innovation Assets"
   ],
   "correct": 3,
@@ -34,24 +17,24 @@
   "difficulty": 3
  },
  {
-  "id": "p2-003",
+  "id": "p2-002",
   "pack": 2,
   "slide": 3,
   "topic": "Strategic Marketing Framework",
   "type": "image-based",
   "question": "In the Strategic Marketing Framework, 'Brand Proposition & DMS' and 'Comms & Media' belong to:",
   "options": [
-   "Innovation Assets",
+   "Portfolio Assets",
    "Turnover Assets",
-   "Mental Assets",
-   "Portfolio Assets"
+   "Innovation Assets",
+   "Mental Assets"
   ],
-  "correct": 2,
+  "correct": 3,
   "explanation": "Nel framework, proposta di marca, asset distintivi (DMS) e comunicazione/media costruiscono la memoria del brand: sono i Mental Assets. Promo, prezzo e condizioni commerciali sono Turnover Assets; piattaforme e funnel sono Innovation Assets.",
   "difficulty": 2
  },
  {
-  "id": "p2-004",
+  "id": "p2-003",
   "pack": 2,
   "slide": 3,
   "topic": "Strategic Marketing Framework",
@@ -68,21 +51,38 @@
   "difficulty": 2
  },
  {
-  "id": "p2-005",
+  "id": "p2-004",
   "pack": 2,
   "slide": 3,
   "topic": "Strategic Marketing Framework",
   "type": "application",
   "question": "A company decides through which channels to sell and how large its sales force should be. Which part of the Strategic Marketing Framework is this?",
   "options": [
-   "Mental Assets",
+   "Go to Market",
    "Portfolio Assets",
-   "Turnover Assets",
-   "Go to Market"
+   "Mental Assets",
+   "Turnover Assets"
   ],
-  "correct": 3,
+  "correct": 0,
   "explanation": "Channel strategy e Sales force formano il blocco Go to Market del framework, cioè il 'how to win' sul mercato.",
   "difficulty": 2
+ },
+ {
+  "id": "p2-005",
+  "pack": 2,
+  "slide": 4,
+  "topic": "Company Manifesto",
+  "type": "definition",
+  "question": "In the 'Who We Are – Company Manifesto', the Vision is defined as:",
+  "options": [
+   "The company's heart",
+   "The company's spark",
+   "The company's view of the future",
+   "The company's driving purpose"
+  ],
+  "correct": 2,
+  "explanation": "Vision = la visione del futuro dell'azienda. Mission = driving purpose, Essence = heart, Inspiration = spark.",
+  "difficulty": 1
  },
  {
   "id": "p2-006",
@@ -90,16 +90,16 @@
   "slide": 4,
   "topic": "Company Manifesto",
   "type": "definition",
-  "question": "In the 'Who We Are – Company Manifesto', the Vision is defined as:",
+  "question": "In the Company Manifesto, which element is defined as 'the company's driving purpose'?",
   "options": [
-   "The company's spark",
-   "The company's driving purpose",
-   "The company's heart",
-   "The company's view of the future"
+   "Inspiration",
+   "Objective",
+   "Vision",
+   "Mission"
   ],
   "correct": 3,
-  "explanation": "Vision = la visione del futuro dell'azienda. Mission = driving purpose, Essence = heart, Inspiration = spark.",
-  "difficulty": 1
+  "explanation": "Mission = 'the company's driving purpose'. Vision = view of the future, Objective = target, Inspiration = spark.",
+  "difficulty": 2
  },
  {
   "id": "p2-007",
@@ -107,15 +107,15 @@
   "slide": 4,
   "topic": "Company Manifesto",
   "type": "definition",
-  "question": "In the Company Manifesto, which element is defined as 'the company's driving purpose'?",
+  "question": "In the Company Manifesto, 'Values' are defined as:",
   "options": [
-   "Objective",
-   "Mission",
-   "Inspiration",
-   "Vision"
+   "The company's behaviour",
+   "The company's competitive advantages",
+   "The company's target",
+   "The company's heart"
   ],
-  "correct": 1,
-  "explanation": "Mission = 'the company's driving purpose'. Vision = view of the future, Objective = target, Inspiration = spark.",
+  "correct": 0,
+  "explanation": "Values = il comportamento dell'azienda. Heart = Essence, Target = Objective; i vantaggi competitivi compongono il Focus.",
   "difficulty": 2
  },
  {
@@ -123,71 +123,37 @@
   "pack": 2,
   "slide": 4,
   "topic": "Company Manifesto",
-  "type": "definition",
-  "question": "In the Company Manifesto, 'Values' are defined as:",
+  "type": "concept",
+  "question": "In the Company Manifesto template, what does the 'Focus' level contain?",
   "options": [
-   "The company's target",
-   "The company's competitive advantages",
-   "The company's behaviour",
-   "The company's heart"
+   "The company's competitive advantages (typically three)",
+   "The company's view of the future and its ambitions",
+   "The list of the company's brands and key products",
+   "The company's financial targets for the next three years"
   ],
-  "correct": 2,
-  "explanation": "Values = il comportamento dell'azienda. Heart = Essence, Target = Objective; i vantaggi competitivi compongono il Focus.",
-  "difficulty": 2
+  "correct": 0,
+  "explanation": "Nel template il Focus è composto da tre box 'Competitive Advantage'. I target sono l'Objective, la visione del futuro è la Vision; l'elenco dei brand non fa parte del manifesto.",
+  "difficulty": 3
  },
  {
   "id": "p2-009",
   "pack": 2,
   "slide": 4,
   "topic": "Company Manifesto",
-  "type": "concept",
-  "question": "In the Company Manifesto template, what does the 'Focus' level contain?",
-  "options": [
-   "The list of the company's brands and key products",
-   "The company's financial targets for the next three years",
-   "The company's competitive advantages (typically three)",
-   "The company's view of the future and its ambitions"
-  ],
-  "correct": 2,
-  "explanation": "Nel template il Focus è composto da tre box 'Competitive Advantage'. I target sono l'Objective, la visione del futuro è la Vision; l'elenco dei brand non fa parte del manifesto.",
-  "difficulty": 3
- },
- {
-  "id": "p2-010",
-  "pack": 2,
-  "slide": 4,
-  "topic": "Company Manifesto",
   "type": "definition",
   "question": "In the Company Manifesto, the Objective is defined as:",
   "options": [
-   "The company's target",
-   "The company's driving purpose",
    "The company's behaviour",
-   "The company's spark"
+   "The company's spark",
+   "The company's target",
+   "The company's driving purpose"
   ],
-  "correct": 0,
+  "correct": 2,
   "explanation": "L'Objective è 'the company's target', il traguardo. La spark è l'Inspiration, il driving purpose è la Mission e il behaviour sono i Values.",
   "difficulty": 2
  },
  {
-  "id": "p2-011",
-  "pack": 2,
-  "slide": 22,
-  "topic": "Segmentation",
-  "type": "image-based",
-  "question": "According to the 'Segmentation Benefits' diagram, market segmentation leads to which four benefits?",
-  "options": [
-   "Brand awareness, customer loyalty, product trial and repurchase",
-   "Clear mission, inspiring vision, shared values and objective",
-   "Target market selection, tailored marketing mix, opportunities and threats, differentiation",
-   "Lower prices, higher volume, less competition and more brands"
-  ],
-  "correct": 2,
-  "explanation": "Dalla segmentazione derivano: selezione del target, marketing mix su misura, individuazione di opportunità e minacce, differenziazione. Le altre opzioni non sono nel diagramma.",
-  "difficulty": 2
- },
- {
-  "id": "p2-012",
+  "id": "p2-010",
   "pack": 2,
   "slide": 22,
   "topic": "Segmentation benefits",
@@ -204,24 +170,24 @@
   "difficulty": 1
  },
  {
-  "id": "p2-013",
+  "id": "p2-011",
   "pack": 2,
   "slide": 25,
   "topic": "Segmentation",
   "type": "definition",
   "question": "How is the segmentation process defined in the slides?",
   "options": [
-   "The company chooses one single segment and ignores the rest of the market to save resources",
-   "The company defines the market in which it wants to compete by 'breaking' it into homogeneous subgroups in terms of needs and motivations",
+   "The company groups consumers randomly in order to test different prices and promotions",
    "The company divides the market only by country, following the existing trade agreements",
-   "The company groups consumers randomly in order to test different prices and promotions"
+   "The company defines the market in which it wants to compete by 'breaking' it into homogeneous subgroups in terms of needs and motivations",
+   "The company chooses one single segment and ignores the rest of the market to save resources"
   ],
-  "correct": 1,
+  "correct": 2,
   "explanation": "La segmentazione 'rompe' il mercato in sottogruppi omogenei per bisogni e motivazioni, raggruppando i consumatori in base a caratteristiche comuni. Scegliere il segmento è il targeting; la sola divisione per paese è un tipo di segmentazione geografica.",
   "difficulty": 1
  },
  {
-  "id": "p2-014",
+  "id": "p2-012",
   "pack": 2,
   "slide": 26,
   "topic": "Segmentation",
@@ -229,8 +195,8 @@
   "question": "Which principle is a key concept of a good segmentation?",
   "options": [
    "Minimum differences within every group, maximum differences between groups",
-   "Maximum differences within every group, minimum between groups",
    "Segments should be as similar as possible to each other",
+   "Maximum differences within every group, minimum between groups",
    "A market can be segmented before being defined"
   ],
   "correct": 0,
@@ -238,126 +204,109 @@
   "difficulty": 2
  },
  {
-  "id": "p2-015",
+  "id": "p2-013",
   "pack": 2,
   "slide": 26,
   "topic": "Segmentation",
   "type": "concept",
   "question": "Why must the groups obtained in segmentation be different in their needs and behaviours?",
   "options": [
-   "To avoid defining the market first",
-   "To reduce the company's market research costs",
+   "To justify a differentiated marketing mix",
    "To guarantee that all segments are profitable",
-   "To justify a differentiated marketing mix"
+   "To avoid defining the market first",
+   "To reduce the company's market research costs"
   ],
-  "correct": 3,
+  "correct": 0,
   "explanation": "La slide dice che i gruppi devono essere diversi 'to justify a differentiated marketing mix'. La differenza non garantisce la redditività, che va valutata a parte; e il mercato va sempre definito prima.",
   "difficulty": 2
  },
  {
-  "id": "p2-016",
+  "id": "p2-014",
   "pack": 2,
   "slide": 27,
   "topic": "Segmentation",
   "type": "concept",
   "question": "In the 6-step segmentation process, what comes immediately after 'conduct the market research to obtain the segmentation'?",
   "options": [
-   "Decide which segment or segments the company will target",
-   "Decide the market to be segmented and its boundaries",
    "Identify the segments, their size, characteristics and market potential",
-   "SWOT analysis for every segment and its competing brands"
+   "SWOT analysis for every segment and its competing brands",
+   "Decide which segment or segments the company will target",
+   "Decide the market to be segmented and its boundaries"
   ],
-  "correct": 2,
+  "correct": 0,
   "explanation": "L'ordine è: 1) decidere il mercato; 2) determinare le variabili; 3) ricerca di mercato; 4) identificare segmenti, dimensione, caratteristiche e potenziale; 5) SWOT per segmento con i concorrenti; 6) scegliere il target.",
   "difficulty": 3
  },
  {
-  "id": "p2-017",
-  "pack": 2,
-  "slide": 27,
-  "topic": "Segmentation",
-  "type": "concept",
-  "question": "What is the final step of the segmentation process?",
-  "options": [
-   "Decide the market to be segmented",
-   "Determine the segmentation variables",
-   "Conduct the market research",
-   "Decide which segment/s to target"
-  ],
-  "correct": 3,
-  "explanation": "Il sesto e ultimo passo è decidere quali segmenti targettizzare, dopo la SWOT di ogni segmento. Le variabili si definiscono al passo 2, la ricerca al passo 3, il mercato al passo 1.",
-  "difficulty": 2
- },
- {
-  "id": "p2-018",
+  "id": "p2-015",
   "pack": 2,
   "slide": 28,
   "topic": "Segmentation",
   "type": "image-based",
   "question": "In the table of segmentation criteria for consumer markets, 'Benefits sought', 'Use rate' and 'Price sensitivity' belong to:",
   "options": [
-   "Behavioural segmentation (loyalty to a product)",
-   "Lifestyle segmentation (attitudes and values)",
    "Demographic segmentation",
-   "Geographic segmentation"
+   "Geographic segmentation",
+   "Lifestyle segmentation (attitudes and values)",
+   "Behavioural segmentation (loyalty to a product)"
   ],
-  "correct": 0,
+  "correct": 3,
   "explanation": "Behavioural: purchase occasion, benefits sought, loyalty, use rate, price sensitivity. Lifestyle: opinions e interessi, gruppo socioeconomico, motivazioni, personalità, aspirazioni. Demographic: età, genere, istruzione...",
   "difficulty": 2
  },
  {
-  "id": "p2-019",
+  "id": "p2-016",
   "pack": 2,
   "slide": 28,
   "topic": "Segmentation",
   "type": "image-based",
   "question": "In the segmentation criteria table, 'Personality', 'Motives' and 'Aspirations' are listed under:",
   "options": [
-   "Lifestyle — people's attitudes and values",
-   "Demographic — population characteristics",
+   "Behavioural — loyalty to a product",
    "Geographic — where people live",
-   "Behavioural — loyalty to a product"
+   "Lifestyle — people's attitudes and values",
+   "Demographic — population characteristics"
   ],
-  "correct": 0,
+  "correct": 2,
   "explanation": "Nella tabella Personality, Motives e Aspirations (con opinions/interests e socioeconomic group) sono criteri Lifestyle. Attenzione: 'social class' è invece nella colonna Demographic.",
   "difficulty": 3
  },
  {
-  "id": "p2-020",
+  "id": "p2-017",
   "pack": 2,
   "slide": 28,
   "topic": "Segmentation",
   "type": "image-based",
   "question": "In the segmentation criteria table, which of these is a Demographic criterion?",
   "options": [
-   "Aspirations",
-   "Family life cycle",
+   "Climate",
    "Use rate",
-   "Climate"
+   "Family life cycle",
+   "Aspirations"
   ],
-  "correct": 1,
+  "correct": 2,
   "explanation": "Family life cycle è demografico (insieme a età, genere, istruzione, dimensione della famiglia, occupazione, classe sociale, religione, etnia). Climate è geografico, Use rate comportamentale, Aspirations lifestyle.",
   "difficulty": 3
  },
  {
-  "id": "p2-021",
+  "id": "p2-018",
   "pack": 2,
   "slide": 28,
   "topic": "Segmentation criteria",
   "type": "application",
   "question": "A telecom operator segments customers by monthly data usage, loyalty and price sensitivity. Which type of segmentation is this?",
   "options": [
-   "Behavioural segmentation",
+   "Geographic segmentation",
    "Demographic segmentation",
    "Lifestyle segmentation",
-   "Geographic segmentation"
+   "Behavioural segmentation"
   ],
-  "correct": 0,
+  "correct": 3,
   "explanation": "Uso, fedeltà, benefici cercati e sensibilità al prezzo sono criteri comportamentali (behavioural): descrivono come i clienti si comportano verso il prodotto.",
   "difficulty": 1
  },
  {
-  "id": "p2-022",
+  "id": "p2-019",
   "pack": 2,
   "slide": 28,
   "topic": "Segmentation criteria",
@@ -374,24 +323,24 @@
   "difficulty": 1
  },
  {
-  "id": "p2-023",
+  "id": "p2-020",
   "pack": 2,
   "slide": 28,
   "topic": "Segmentation criteria",
   "type": "application",
   "question": "A bank divides its customers by age, income and family life cycle. Which type of segmentation is this?",
   "options": [
+   "Needstates segmentation",
    "Behavioural segmentation",
    "Demographic segmentation",
-   "Lifestyle segmentation",
-   "Needstates segmentation"
+   "Lifestyle segmentation"
   ],
-  "correct": 1,
+  "correct": 2,
   "explanation": "Età, reddito e ciclo di vita familiare sono variabili demografiche. Non descrivono atteggiamenti (lifestyle) né comportamenti d'uso (behavioural).",
   "difficulty": 1
  },
  {
-  "id": "p2-024",
+  "id": "p2-021",
   "pack": 2,
   "slide": 29,
   "topic": "Segmentation",
@@ -399,33 +348,16 @@
   "question": "What is the main problem of geographic segmentation in international markets?",
   "options": [
    "The result could be meaningless and does not explain differences in behaviour of specific consumer segments in different countries",
-   "It is incoherent with the need to consolidate company results at international level",
    "It is expensive and difficult to use, because data are hard to find for each country",
-   "Countries are not grouped in areas, so economic and statistical information is missing"
+   "Countries are not grouped in areas, so economic and statistical information is missing",
+   "It is incoherent with the need to consolidate company results at international level"
   ],
   "correct": 0,
   "explanation": "La segmentazione geografica è economica, facile, coerente con il consolidamento dei risultati, e i paesi sono già raggruppati in aree. Il suo problema è che può risultare poco significativa sul comportamento dei consumatori.",
   "difficulty": 2
  },
  {
-  "id": "p2-025",
-  "pack": 2,
-  "slide": 29,
-  "topic": "Segmentation",
-  "type": "concept",
-  "question": "Geographic segmentation is described as the most traditional and widely used way of segmenting international markets because it is:",
-  "options": [
-   "Independent of trade agreements",
-   "Cheap and easy to use",
-   "Based on lifestyle data",
-   "The most precise in explaining consumer behaviour"
-  ],
-  "correct": 1,
-  "explanation": "È 'cheap and easy to use'. Non è la più precisa sul comportamento (anzi, è proprio questo il suo limite) e si appoggia ad aree economiche e accordi commerciali già esistenti.",
-  "difficulty": 1
- },
- {
-  "id": "p2-026",
+  "id": "p2-022",
   "pack": 2,
   "slide": 31,
   "topic": "Segmentation",
@@ -433,118 +365,118 @@
   "question": "Which statement about cross-national segments is correct?",
   "options": [
    "Consumer 'country-of-origin' is not relevant; consumers seek to satisfy their needs in the same way, with the same 'satisfier'",
-   "They are defined exclusively by geographic criteria, such as climate or region",
    "Consumers from different countries are always heterogeneous, so no universal product works",
-   "They require a different product in each country, adapted to the local 'satisfier'"
+   "They require a different product in each country, adapted to the local 'satisfier'",
+   "They are defined exclusively by geographic criteria, such as climate or region"
   ],
   "correct": 0,
   "explanation": "I segmenti cross-national (demografici, lifestyle, comportamentali) riuniscono consumatori di paesi diversi che soddisfano i bisogni nello stesso modo con un prodotto universale: il paese d'origine non conta. Esempio: Kellogg's Frosties.",
   "difficulty": 2
  },
  {
-  "id": "p2-027",
+  "id": "p2-023",
   "pack": 2,
   "slide": 33,
   "topic": "Segmentation",
   "type": "application",
   "question": "A streaming company groups viewers by attitudes such as 'TV is a leisure habit for us' or 'we always have the latest technology'. Which type of segmentation is this?",
   "options": [
-   "Lifestyle segmentation",
    "Geographic segmentation",
+   "Lifestyle segmentation",
    "Demographic segmentation",
    "Behavioural segmentation (use rate)"
   ],
-  "correct": 0,
+  "correct": 1,
   "explanation": "Atteggiamenti, valori e abitudini di vita definiscono la segmentazione per lifestyle (nelle slide: lo streaming TV). La segmentazione comportamentale guarda a uso e fedeltà, quella demografica a età e famiglia, quella geografica al luogo.",
   "difficulty": 2
  },
  {
-  "id": "p2-028",
+  "id": "p2-024",
   "pack": 2,
   "slide": 35,
   "topic": "Segmentation",
   "type": "application",
   "question": "A tea company groups consumers according to the need they want to satisfy at a given moment (flavour, indulgence, health). Which type of segmentation is this?",
   "options": [
-   "Demographic segmentation",
    "Needstates segmentation",
-   "Euro-clusters segmentation",
-   "Geographic segmentation"
+   "Geographic segmentation",
+   "Demographic segmentation",
+   "Euro-clusters segmentation"
   ],
-  "correct": 1,
+  "correct": 0,
   "explanation": "Raggruppare i consumatori per il bisogno che vogliono soddisfare in un certo momento è la segmentazione per needstates (nelle slide: tè e infusi, deodoranti per ambienti). Geografica, demografica ed Euro-clusters si basano su luogo o caratteristiche socio-economiche.",
   "difficulty": 2
  },
  {
-  "id": "p2-029",
+  "id": "p2-025",
   "pack": 2,
   "slide": 43,
   "topic": "Segmentation",
   "type": "application",
   "question": "A jeans company serves price shoppers, traditionalists and trendy consumers with different lines that all carry the main brand name (e.g. 'Brand X Red', 'Brand X Signature'). Which segmentation strategy is this?",
   "options": [
-   "One brand for each segment",
-   "One single brand and product for all segments",
    "Geographic segmentation",
-   "One sub-brand for each segment"
+   "One brand for each segment",
+   "One sub-brand for each segment",
+   "One single brand and product for all segments"
   ],
-  "correct": 3,
+  "correct": 2,
   "explanation": "Levi's usa un sub-brand per ogni segmento, sotto lo stesso marchio, con prezzi che vanno da meno di 30 $ a 220 $. Whirlpool e il gruppo Volkswagen usano invece un brand diverso per ogni segmento.",
   "difficulty": 2
  },
  {
-  "id": "p2-030",
+  "id": "p2-026",
   "pack": 2,
   "slide": 45,
   "topic": "Segmentation",
   "type": "application",
   "question": "An automotive group owns separate brands, each with its own name, to cover segments from economy cars to luxury sports cars. Which strategy is this?",
   "options": [
-   "Mimetic displacement",
-   "A single global brand",
    "One brand for each segment",
-   "One sub-brand for each segment"
+   "One sub-brand for each segment",
+   "Mimetic displacement",
+   "A single global brand"
   ],
-  "correct": 2,
+  "correct": 0,
   "explanation": "Il gruppo Volkswagen copre segmenti diversi con brand distinti, come Whirlpool. Levi's usa invece sub-brand dello stesso marchio.",
   "difficulty": 1
  },
  {
-  "id": "p2-031",
+  "id": "p2-027",
   "pack": 2,
   "slide": 47,
   "topic": "Global segments",
   "type": "concept",
   "question": "Why do some authors consider high-end elites the only real global segment?",
   "options": [
-   "The need for status is shown in the same way almost everywhere and is satisfied by the same brands worldwide",
    "Their purchases are explained only by lifestyle and personality variables",
-   "They buy mainly local brands that express their national identity",
-   "They are the largest segment in every country and buy in the same channels"
+   "The need for status is shown in the same way almost everywhere and is satisfied by the same brands worldwide",
+   "They are the largest segment in every country and buy in the same channels",
+   "They buy mainly local brands that express their national identity"
   ],
-  "correct": 0,
+  "correct": 1,
   "explanation": "Il bisogno di status si esprime ovunque allo stesso modo ed è soddisfatto dagli stessi brand (Rolex, Ferrari, Armani, Chanel). Non sono il segmento più numeroso e non comprano marchi locali.",
   "difficulty": 2
  },
  {
-  "id": "p2-032",
+  "id": "p2-028",
   "pack": 2,
   "slide": 47,
   "topic": "Global segments",
   "type": "application",
   "question": "Wealthy buyers in Milan, Tokyo and Dubai buy the same luxury watch brands mainly to express status. What does this illustrate?",
   "options": [
-   "A geographic segment defined by similar climate and city size",
    "A Euro-cluster of regions with similar economic characteristics",
+   "A cross-national (global) segment: the same need, satisfied in the same way, regardless of country",
    "A local segment with country-specific needs and brands",
-   "A cross-national (global) segment: the same need, satisfied in the same way, regardless of country"
+   "A geographic segment defined by similar climate and city size"
   ],
-  "correct": 3,
+  "correct": 1,
   "explanation": "Le élite high-end sono considerate l'unico vero segmento globale perché il bisogno di status si manifesta e si soddisfa quasi allo stesso modo ovunque, con gli stessi brand. Il paese di origine non è rilevante.",
   "difficulty": 2
  },
  {
-  "id": "p2-033",
+  "id": "p2-029",
   "pack": 2,
   "slide": 48,
   "topic": "Global segments",
@@ -552,42 +484,42 @@
   "question": "For high-end elites, which variables are considered a sufficient basis for segmentation?",
   "options": [
    "Lifestyle variables (personality, motives, aspirations)",
-   "Geographic variables (climate, city size, region)",
    "Socio-demographic variables (income, education, professional position)",
+   "Geographic variables (climate, city size, region)",
    "Behavioural variables (use rate, loyalty, price sensitivity)"
   ],
-  "correct": 2,
+  "correct": 1,
   "explanation": "Per le élite i comportamenti d'acquisto si spiegano con reddito, istruzione e posizione professionale: le variabili socio-demografiche bastano. Le altre categorie non sono indicate come sufficienti.",
   "difficulty": 3
  },
  {
-  "id": "p2-034",
+  "id": "p2-030",
   "pack": 2,
   "slide": 49,
   "topic": "Global segments",
   "type": "concept",
   "question": "Which characteristic describes middle class teens as a global segment?",
   "options": [
-   "Purchases explained only by income and professional position",
+   "They are the only real global segment",
    "Low sensitivity to fashion and novelty",
-   "They respond to behavioural models imposed by their opinion leaders",
-   "They are the only real global segment"
+   "Purchases explained only by income and professional position",
+   "They respond to behavioural models imposed by their opinion leaders"
   ],
-  "correct": 2,
+  "correct": 3,
   "explanation": "I teenager di classe media hanno alta sensibilità agli ideali, sono guidati da moda e novità, imitano e seguono i modelli dei loro opinion leader. Reddito e posizione professionale spiegano invece le élite, indicate come 'unico vero segmento globale'.",
   "difficulty": 2
  },
  {
-  "id": "p2-035",
+  "id": "p2-031",
   "pack": 2,
   "slide": 51,
   "topic": "Targeting",
   "type": "concept",
   "question": "When the same product targets different segments in different countries, what happens to positioning?",
   "options": [
-   "It stays identical in every country, so the same mix can be used everywhere",
    "It is determined only by price, so only the price must be adapted",
    "It no longer matters, because segments are defined by country anyway",
+   "It stays identical in every country, so the same mix can be used everywhere",
    "It becomes heterogeneous: the marketing mix must be adapted to each market"
   ],
   "correct": 3,
@@ -595,50 +527,33 @@
   "difficulty": 2
  },
  {
-  "id": "p2-036",
-  "pack": 2,
-  "slide": 52,
-  "topic": "Targeting",
-  "type": "concept",
-  "question": "According to the slides, the segmentation and marketing strategy in each country usually depends on:",
-  "options": [
-   "The exchange rate",
-   "The company's headquarters location",
-   "The number of competitors worldwide",
-   "The product adoption stage in each country"
-  ],
-  "correct": 3,
-  "explanation": "La strategia di segmentazione dipende dallo stadio di adozione del prodotto in ciascun paese (curva di diffusione e ciclo di vita). Lo stesso prodotto può essere in crescita in un paese e in maturità in un altro.",
-  "difficulty": 2
- },
- {
-  "id": "p2-037",
+  "id": "p2-032",
   "pack": 2,
   "slide": 53,
   "topic": "Targeting",
   "type": "image-based",
   "question": "In the 'Product Life Cycle & Adoption' chart, which adopter group corresponds to the Decline stage (Stage 5)?",
   "options": [
-   "Laggards",
-   "Early majority",
    "Innovators",
-   "Late majority"
+   "Early majority",
+   "Late majority",
+   "Laggards"
   ],
-  "correct": 0,
+  "correct": 3,
   "explanation": "Il grafico collega le fasi: Stage 1 Research & Development – Innovators, Stage 2 Introduction – Early adopters, Stage 3 Growth – Early majority, Stage 4 Maturity – Late majority, Stage 5 Decline – Laggards.",
   "difficulty": 3
  },
  {
-  "id": "p2-038",
+  "id": "p2-033",
   "pack": 2,
   "slide": 53,
   "topic": "Adoption and life cycle",
   "type": "application",
   "question": "A new product category is in the growth stage of its life cycle. According to the 'Product Life Cycle & Adoption' chart, which consumer group is mainly buying?",
   "options": [
+   "The late majority",
    "The laggards",
    "The innovators",
-   "The late majority",
    "The early majority"
   ],
   "correct": 3,
@@ -646,7 +561,7 @@
   "difficulty": 2
  },
  {
-  "id": "p2-039",
+  "id": "p2-034",
   "pack": 2,
   "slide": 53,
   "topic": "Adoption and life cycle",
@@ -663,7 +578,7 @@
   "difficulty": 2
  },
  {
-  "id": "p2-040",
+  "id": "p2-035",
   "pack": 2,
   "slide": 55,
   "topic": "Targeting",
@@ -672,117 +587,100 @@
   "options": [
    "Is it manageable?",
    "Is it profitable?",
-   "Will my company understand them?",
-   "Do they deserve a differentiated mix?"
+   "Do they deserve a differentiated mix?",
+   "Will my company understand them?"
   ],
   "correct": 1,
   "explanation": "Number of segments → manageable?; Size (numero di consumatori e valore) → profitable?; Characteristics → will my company understand them?; Differences → deserve a differentiated mix?",
   "difficulty": 2
  },
  {
-  "id": "p2-041",
+  "id": "p2-036",
   "pack": 2,
   "slide": 55,
   "topic": "Targeting",
   "type": "concept",
   "question": "In validating a segmentation, the question 'Do they deserve a differentiated mix?' refers to:",
   "options": [
-   "Differences among segments",
-   "Segments characteristics",
+   "Number of segments",
    "Size of the segments",
-   "Number of segments"
+   "Differences among segments",
+   "Segments characteristics"
   ],
-  "correct": 0,
+  "correct": 2,
   "explanation": "Le differenze tra segmenti devono giustificare un mix differenziato. Il numero riguarda la gestibilità, la dimensione la redditività, le caratteristiche la capacità dell'azienda di capirli.",
   "difficulty": 3
  },
  {
-  "id": "p2-042",
+  "id": "p2-037",
   "pack": 2,
   "slide": 55,
   "topic": "Segmentation validity",
   "type": "application",
   "question": "A segmentation produces two groups that react in exactly the same way to every element of the marketing mix. Which validity question does it fail?",
   "options": [
-   "Do they deserve a differentiated mix? (differences among segments)",
    "Is it profitable? (size of the segments)",
+   "Do they deserve a differentiated mix? (differences among segments)",
    "Can the segments be reached through any channel?",
    "Is it stable over many years?"
   ],
-  "correct": 0,
+  "correct": 1,
   "explanation": "Segmenti che reagiscono allo stesso modo non giustificano un marketing mix differenziato: la segmentazione non coglie differenze reali tra i gruppi.",
   "difficulty": 2
  },
  {
-  "id": "p2-043",
-  "pack": 2,
-  "slide": 56,
-  "topic": "Targeting",
-  "type": "concept",
-  "question": "According to the criteria for selecting the right segments, which segments are usually more profitable?",
-  "options": [
-   "Segments with low entry barriers",
-   "Segments with no growth potential",
-   "Segments with high entry barriers",
-   "Segments where all competitors are present"
-  ],
-  "correct": 2,
-  "explanation": "'The segments with high entry barriers are usually more profitable'. Gli altri criteri sono benefit potential, growth potential, competitors (cercare spazi vuoti) e company's resources.",
-  "difficulty": 2
- },
- {
-  "id": "p2-044",
+  "id": "p2-038",
   "pack": 2,
   "slide": 56,
   "topic": "Targeting",
   "type": "application",
   "question": "A company finds an attractive segment, but realises its skills and resources cannot satisfy that segment's needs. Which selection criterion is failing?",
   "options": [
-   "Entry barriers",
    "Company's resources",
    "Benefit potential",
+   "Entry barriers",
    "Growth potential"
   ],
-  "correct": 1,
+  "correct": 0,
   "explanation": "Il criterio 'Company's resources' valuta se risorse e competenze dell'azienda possono soddisfare i bisogni del segmento. Benefit potential riguarda dimensione e domanda, Growth potential la crescita, Entry barriers la difficoltà d'ingresso.",
   "difficulty": 3
  },
  {
-  "id": "p2-045",
+  "id": "p2-039",
   "pack": 2,
   "slide": 59,
   "topic": "Special markets",
   "type": "concept",
   "question": "Compared with goods, traditional services are:",
   "options": [
+   "Unaffected by local regulations, expectations and differences in uses",
    "More sensitive to cultural factors, so it is hard to find a unique segmentation across countries",
    "Less sensitive to cultural factors, so they are easy to standardise across countries",
-   "Unaffected by local regulations, expectations and differences in uses",
    "Easier to internationalise over long distances than physical goods"
   ],
-  "correct": 0,
+  "correct": 1,
   "explanation": "I servizi tradizionali sono più sensibili ai fattori culturali, con differenze di uso, aspettative e regolamentazione, e la distanza è spesso un problema. Per questo è difficile una segmentazione unica tra paesi.",
   "difficulty": 2
  },
  {
-  "id": "p2-046",
+  "id": "p2-040",
   "pack": 2,
   "slide": 62,
   "topic": "Special markets",
   "type": "compare",
   "question": "How do industrial markets differ from consumer goods markets internationally?",
   "options": [
-   "Product uses vary much more between countries than in consumer goods markets",
-   "Purchasing motivations are more homogeneous and predictable, driven more by economic and rational criteria",
+   "Purchasing and negotiation processes are never influenced by cultural differences",
    "Purchasing motivations are more emotional and driven by psychological and cultural factors",
-   "Purchasing and negotiation processes are never influenced by cultural differences"
+   "Purchasing motivations are more homogeneous and predictable, driven more by economic and rational criteria",
+   "Product uses vary much more between countries than in consumer goods markets"
   ],
-  "correct": 1,
+  "correct": 2,
   "explanation": "Nei mercati industriali le motivazioni sono più omogenee e prevedibili, e gli usi più universali, con criteri economici e razionali. Però i processi d'acquisto e di negoziazione restano molto influenzati dalle differenze culturali.",
   "difficulty": 2
  },
  {
-  "id": "p2-047",
+  "id": "p2-041",
   "pack": 2,
   "slide": 62,
   "topic": "Special markets",
@@ -799,7 +697,7 @@
   "difficulty": 3
  },
  {
-  "id": "p2-048",
+  "id": "p2-042",
   "pack": 2,
   "slide": 63,
   "topic": "Special markets",
@@ -807,42 +705,25 @@
   "question": "Which feature characterises purchasing processes in government markets?",
   "options": [
    "Short payment terms, with no political or economic priorities",
-   "Fast and informal, mainly based on personal relationships with officials",
+   "Driven mainly by emotional factors and by brand image",
    "Long, bureaucratic and very formal, normally through tenders or bids, with long payment terms",
-   "Driven mainly by emotional factors and by brand image"
+   "Fast and informal, mainly based on personal relationships with officials"
   ],
   "correct": 2,
   "explanation": "Gli acquisti pubblici sono lunghi, burocratici e formali, di solito tramite gare d'appalto, con pagamenti lunghi. Le esigenze economiche e politiche dei governi possono stabilire priorità.",
   "difficulty": 2
  },
  {
-  "id": "p2-049",
-  "pack": 2,
-  "slide": 65,
-  "topic": "Targeting",
-  "type": "concept",
-  "question": "What is the final tip on targeting given in the slides?",
-  "options": [
-   "Target every segment at the same time to maximise reach and volume",
-   "Choose segments only by geography, since it is cheap and easy to use",
-   "Be realistic about your company's real possibilities to reach the targeted segments",
-   "Always target the largest segment, because it is the most profitable one"
-  ],
-  "correct": 2,
-  "explanation": "Il consiglio finale è essere REALISTI sulle reali possibilità dell'azienda di raggiungere i segmenti scelti. Le altre opzioni contraddicono i criteri di selezione visti.",
-  "difficulty": 1
- },
- {
-  "id": "p2-050",
+  "id": "p2-043",
   "pack": 2,
   "slide": 81,
   "topic": "Customer centricity",
   "type": "concept",
   "question": "Which of the following is NOT one of the key takeaways of the customer centricity session?",
   "options": [
-   "Split the market into actionable customer segments",
-   "Target every possible segment to maximise volume",
    "Companies are driven by a purpose",
+   "Target every possible segment to maximise volume",
+   "Split the market into actionable customer segments",
    "Build an unmatched customer intelligence"
   ],
   "correct": 1,
