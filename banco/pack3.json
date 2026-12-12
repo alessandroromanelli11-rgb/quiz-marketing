@@ -7,9 +7,9 @@
   "type": "definition",
   "question": "How is brand positioning defined in the course?",
   "options": [
-   "The process through which the company breaks the market into homogeneous subgroups of consumers",
-   "The process through which the company sets the price of the brand relative to its production costs",
    "The process through which the company chooses the distribution channels where the brand is sold",
+   "The process through which the company sets the price of the brand relative to its production costs",
+   "The process through which the company breaks the market into homogeneous subgroups of consumers",
    "The process through which the company establishes an image for its brand in the consumer's mind in relation to the competition"
   ],
   "correct": 3,
@@ -24,12 +24,12 @@
   "type": "definition",
   "question": "According to P. Kotler, positioning is the act of designing a company's image to:",
   "options": [
-   "Resemble the market leader's offering",
    "Minimise production costs",
    "Reach the largest possible number of consumers",
-   "Occupy a distinctive place in the minds of the target market"
+   "Occupy a distinctive place in the minds of the target market",
+   "Resemble the market leader's offering"
   ],
-  "correct": 3,
+  "correct": 2,
   "explanation": "Kotler: 'designing a company's image to occupy a distinctive place in the minds of the target market'. Somigliare al leader è il contrario: 'no company can win if its products resemble every other product offering'.",
   "difficulty": 2
  },
@@ -41,12 +41,12 @@
   "type": "concept",
   "question": "Which statement about consumers and brands is made in the course?",
   "options": [
+   "Most consumers analyse brands rationally before buying",
    "The bulk of the population thinks very little about brands",
-   "Only loyal consumers think about brands",
    "Consumers think about brands constantly",
-   "Most consumers analyse brands rationally before buying"
+   "Only loyal consumers think about brands"
   ],
-  "correct": 0,
+  "correct": 1,
   "explanation": "'The bulk of the population thinks very little about brands': per questo bisogna sfruttare scorciatoie di memoria nascoste nell'inconscio delle persone.",
   "difficulty": 1
  },
@@ -58,12 +58,12 @@
   "type": "concept",
   "question": "Since people think very little about brands, the course says marketers have to:",
   "options": [
-   "Change the logo frequently to attract attention",
-   "Tap into memory shortcuts buried deep in people's unconscious",
+   "Increase the amount of rational information on the pack",
    "Focus only on price promotions",
-   "Increase the amount of rational information on the pack"
+   "Change the logo frequently to attract attention",
+   "Tap into memory shortcuts buried deep in people's unconscious"
   ],
-  "correct": 1,
+  "correct": 3,
   "explanation": "L'iceberg dice: 'We have to tap into memory shortcuts buried deep in people's unconscious'. Cambiare spesso il logo è anzi rischioso (vedi Tropicana, Jaguar).",
   "difficulty": 2
  },
@@ -77,8 +77,8 @@
   "options": [
    "Identify target → Analyse competition → Reposition",
    "Gain access to the brain → Create memory structure → Deliver rational reassurance",
-   "Create memory structure → Gain access to the brain → Deliver rational reassurance",
-   "Deliver rational reassurance → Create memory structure → Gain access to the brain"
+   "Deliver rational reassurance → Create memory structure → Gain access to the brain",
+   "Create memory structure → Gain access to the brain → Deliver rational reassurance"
   ],
   "correct": 1,
   "explanation": "I 3 passi sono: 1) Gain ACCESS to the Brain, 2) Create MEMORY Structure, 3) Deliver RATIONAL Reassurance. L'ultima opzione è il processo di posizionamento, un altro schema.",
@@ -92,12 +92,12 @@
   "type": "image-based",
   "question": "In the brand building neuron diagram, which elements belong to step 1 'Gain access to the brain'?",
   "options": [
-   "Borrowed and distinctive memory structures",
-   "Rational reassurance and brand benefit",
    "Universal need, category context, archetypal meaning",
-   "Points of parity and points of difference"
+   "Points of parity and points of difference",
+   "Borrowed and distinctive memory structures",
+   "Rational reassurance and brand benefit"
   ],
-  "correct": 2,
+  "correct": 0,
   "explanation": "Step 1 = Universal Need, Category Context, Archetypal Meaning. Step 2 = Borrowed e Distinctive Memory Structures. Step 3 = Rational Reassurance e Brand Benefit.",
   "difficulty": 2
  },
@@ -109,47 +109,47 @@
   "type": "concept",
   "question": "Which elements form step 3 of brand building ('Deliver rational reassurance')?",
   "options": [
-   "Universal need and category context",
    "Rational reassurance and brand benefit",
+   "Borrowed memory structures",
    "Archetypal meaning",
-   "Borrowed memory structures"
+   "Universal need and category context"
   ],
-  "correct": 1,
+  "correct": 0,
   "explanation": "Il terzo passo comprende Rational Reassurance e Brand Benefit. Universal need e category context sono il passo 1, le memory structures il passo 2.",
   "difficulty": 2
  },
  {
   "id": "p3-008",
   "pack": 3,
+  "slide": 20,
+  "topic": "Brand building",
+  "type": "application",
+  "question": "A brand communicates its benefit and backs it up with ingredients and certifications. Which step of brand building is this?",
+  "options": [
+   "Gain access to the brain",
+   "Create memory structure",
+   "Build the archetype",
+   "Deliver rational reassurance"
+  ],
+  "correct": 3,
+  "explanation": "I tre passi sono: accedere al cervello (bisogno universale, contesto di categoria, significato archetipico), creare memory structure e fornire rassicurazione razionale (beneficio del brand e ragioni per crederci).",
+  "difficulty": 1
+ },
+ {
+  "id": "p3-009",
+  "pack": 3,
   "slide": 21,
   "topic": "Brand Building",
   "type": "concept",
   "question": "Which action is NOT part of step 1 'Gain access to the brain'?",
   "options": [
-   "Define the few key sensorials to be globally associated with the brand",
    "Identify the archetypal story that makes sense of this world",
+   "Define the few key sensorials to be globally associated with the brand",
    "Define in what context the need relates to our category",
    "Develop a psychological profile of our target and their most pressing needs"
   ],
-  "correct": 0,
+  "correct": 1,
   "explanation": "Il passo 1 consiste in: profilo psicologico e bisogni più pressanti, contesto in cui il bisogno si lega alla categoria, storia archetipica. I 'key sensorials' sono le Distinctive Memory Structures, cioè il passo 2.",
-  "difficulty": 2
- },
- {
-  "id": "p3-009",
-  "pack": 3,
-  "slide": 26,
-  "topic": "Brand Building",
-  "type": "concept",
-  "question": "The 'Context – the story that gives meaning' slide describes someone as 'a convicted criminal', 'accused of treason'... without saying who. What is the lesson?",
-  "options": [
-   "Archetypes don't apply to real people, only to fictional characters and brands",
-   "Brands should hide negative information, because facts are always judged out of context",
-   "Facts alone are enough to judge a brand, so a story only adds noise to the message",
-   "Context is critical: a story helps you understand the brand's values and actions and fill in the blanks"
-  ],
-  "correct": 3,
-  "explanation": "Senza contesto gli stessi fatti possono dipingere chiunque come un criminale. Il contesto è una storia che dà significato ai valori e alle azioni del brand e permette di 'riempire i vuoti'.",
   "difficulty": 2
  },
  {
@@ -161,11 +161,11 @@
   "question": "Why do archetypes 'bring brands alive for real people'?",
   "options": [
    "They are statistical segments derived from quantitative market research on the target",
-   "They embody an essential element of universal human experience and resonate across every culture (no borders, no gender, no time, no age)",
+   "They are specific to each national culture, so each country needs its own archetypes",
    "They only work for young consumers, who are more exposed to films and fairy tales",
-   "They are specific to each national culture, so each country needs its own archetypes"
+   "They embody an essential element of universal human experience and resonate across every culture (no borders, no gender, no time, no age)"
   ],
-  "correct": 1,
+  "correct": 3,
   "explanation": "Gli archetipi incarnano un elemento essenziale dell'esperienza umana universale e risuonano in ogni cultura: no borders, no gender, no time, no age. Non sono segmenti statistici né legati a una sola cultura o età.",
   "difficulty": 2
  },
@@ -177,9 +177,9 @@
   "type": "image-based",
   "question": "The archetype map is organised by two axes. Which description is correct?",
   "options": [
-   "Rational (control) vs Emotional (creation); Self (individualise) vs Household (integrate)",
-   "Expensive (prestige) vs Cheap (value); Young (modern) vs Elegant (classic)",
    "Health (functional) vs Pleasure (indulgence); Near (local) vs Distant (global)",
+   "Expensive (prestige) vs Cheap (value); Young (modern) vs Elegant (classic)",
+   "Rational (control) vs Emotional (creation); Self (individualise) vs Household (integrate)",
    "Outdoor (extroverted) vs Indoor (introverted); Masculine (dominance) vs Feminine (affiliation)"
   ],
   "correct": 3,
@@ -194,10 +194,10 @@
   "type": "image-based",
   "question": "Which archetypes appear in the archetype wheel shown in the course?",
   "options": [
+   "Hero, Villain, Mentor, Trickster, Shadow, Herald",
    "Leader, Follower, Expert, Novice, Rebel, Lover",
-   "Innocent, Explorer, Rebel, Magician, Creator, Orphan",
    "Hero, Ruler, Sage, Nurturer, Regular Guy, Lover (with Jester)",
-   "Hero, Villain, Mentor, Trickster, Shadow, Herald"
+   "Innocent, Explorer, Rebel, Magician, Creator, Orphan"
   ],
   "correct": 2,
   "explanation": "La ruota del corso include The Hero, The Ruler, The Sage, The Nurturer, The Regular Guy e The Lover (con The Jester). Le altre liste contengono archetipi che non compaiono nella ruota.",
@@ -211,12 +211,12 @@
   "type": "definition",
   "question": "The HERO archetype is summarised as:",
   "options": [
-   "Knowledge",
+   "Doing the right thing",
    "Power",
-   "Sensuality",
-   "Doing the right thing"
+   "Knowledge",
+   "Sensuality"
   ],
-  "correct": 3,
+  "correct": 0,
   "explanation": "Hero = 'Doing the right thing'. Ruler = Power, Sage = Knowledge, Lover = Sensuality.",
   "difficulty": 1
  },
@@ -228,12 +228,12 @@
   "type": "concept",
   "question": "Which of these is listed as a SHADOW of the Hero archetype?",
   "options": [
-   "Self-sacrifice and martyrdom for the sake of others",
-   "Possible paralysis by analysis before taking any action",
    "Developing rigid systems and red tape in every situation",
-   "Developing the need for there to always be an enemy"
+   "Developing the need for there to always be an enemy",
+   "Possible paralysis by analysis before taking any action",
+   "Self-sacrifice and martyrdom for the sake of others"
   ],
-  "correct": 3,
+  "correct": 1,
   "explanation": "Le ombre dell'Hero: self-righteous, arrogante e troppo aggressivo, bisogno di avere sempre un nemico. Rigid systems/red tape è un'ombra del Ruler, paralysis by analysis del Sage, martyrdom del Nurturer.",
   "difficulty": 3
  },
@@ -246,9 +246,9 @@
   "question": "A sportswear ad celebrates a champion who overcame every obstacle and closes with a call to 'just do it'. Which archetype does the brand express?",
   "options": [
    "The Hero",
+   "The Nurturer",
    "The Sage",
-   "The Lover",
-   "The Nurturer"
+   "The Lover"
   ],
   "correct": 0,
   "explanation": "Sono esempi dell'archetipo Hero (coraggio, forza, competenza, superare i limiti). Sage = conoscenza, Nurturer = cura, Lover = sensualità.",
@@ -262,12 +262,12 @@
   "type": "concept",
   "question": "Which set of strengths belongs to the RULER archetype?",
   "options": [
-   "Fearlessness, idealism, courage and competence",
+   "Organised, high achieving, responsible leadership, confident, charismatic",
    "Intelligence, natural curiosity, passion for learning",
-   "Generosity, compassion, protection and tenderness",
-   "Organised, high achieving, responsible leadership, confident, charismatic"
+   "Fearlessness, idealism, courage and competence",
+   "Generosity, compassion, protection and tenderness"
   ],
-  "correct": 3,
+  "correct": 0,
   "explanation": "Il Ruler (Power) è organizzato, orientato al risultato, leader responsabile, sicuro di sé e carismatico. Le altre terne sono di Hero, Sage e Nurturer.",
   "difficulty": 2
  },
@@ -296,12 +296,12 @@
   "type": "application",
   "question": "A luxury watch brand presents itself as 'the watch of presidents' and of leaders who are in control. Which archetype does it express?",
   "options": [
-   "The Ruler",
    "The Nurturer",
+   "The Jester",
    "The Regular Guy",
-   "The Jester"
+   "The Ruler"
   ],
-  "correct": 0,
+  "correct": 3,
   "explanation": "Rolex e Mercedes-AMG trasmettono potere, status e leadership: archetipo Ruler. Il Regular Guy è il contrario (genuino, uguaglianza), il Nurturer riguarda la cura.",
   "difficulty": 2
  },
@@ -313,12 +313,12 @@
   "type": "concept",
   "question": "The SAGE archetype is about knowledge. Which is one of its shadows?",
   "options": [
+   "Can fail to establish unique identity",
    "Possible paralysis by analysis",
-   "Arrogant and overly aggressive",
    "Self-sacrifice and martyrdom",
-   "Can fail to establish unique identity"
+   "Arrogant and overly aggressive"
   ],
-  "correct": 0,
+  "correct": 1,
   "explanation": "Ombre del Sage: possible paralysis by analysis, not very down to earth. Martyrdom è del Nurturer, l'arroganza dell'Hero, 'fail to establish unique identity' del Regular Guy.",
   "difficulty": 2
  },
@@ -330,12 +330,12 @@
   "type": "application",
   "question": "Several brands communicate through expertise and knowledge, e.g. 'progress through technology' or 'live from the source'. Which archetype do they express?",
   "options": [
-   "The Sage archetype",
-   "The Hero archetype",
+   "The Regular Guy archetype",
    "The Lover archetype",
-   "The Regular Guy archetype"
+   "The Hero archetype",
+   "The Sage archetype"
   ],
-  "correct": 0,
+  "correct": 3,
   "explanation": "Sono brand associati a conoscenza, competenza e tecnologia: archetipo Sage (forze: intelligenza, curiosità, tecnologia come strumento, educare e guidare).",
   "difficulty": 3
  },
@@ -347,10 +347,10 @@
   "type": "concept",
   "question": "Which archetype is described by 'Caregiving' with strengths such as selflessness, generosity & compassion, protection & tenderness and unconditional love?",
   "options": [
+   "The Lover",
    "The Hero",
-   "The Ruler",
    "The Nurturer",
-   "The Lover"
+   "The Ruler"
   ],
   "correct": 2,
   "explanation": "Il Nurturer (caregiving) è altruista, generoso, protettivo e ama incondizionatamente. Esempi: Pampers, Johnson's, Volvo ('for life'). Il Lover riguarda la sensualità.",
@@ -364,12 +364,12 @@
   "type": "concept",
   "question": "Which of the following is a SHADOW of the Nurturer archetype?",
   "options": [
-   "Pleasing others so much that they lose identity",
    "Domineering",
    "Can be quite intense and controlling",
-   "Possible paralysis by analysis"
+   "Possible paralysis by analysis",
+   "Pleasing others so much that they lose identity"
   ],
-  "correct": 2,
+  "correct": 1,
   "explanation": "Ombre del Nurturer: self-sacrifice/martyrdom e 'can be quite intense and controlling'. Domineering è del Ruler, paralysis by analysis del Sage, 'pleasing others' del Lover.",
   "difficulty": 3
  },
@@ -381,10 +381,10 @@
   "type": "application",
   "question": "A car ad focuses on protecting your children, comparing the care you take of them at night with leaving the car outside. Which archetype does the brand express?",
   "options": [
-   "The Lover archetype",
-   "The Nurturer archetype",
    "The Sage archetype",
-   "The Ruler archetype"
+   "The Nurturer archetype",
+   "The Ruler archetype",
+   "The Lover archetype"
   ],
   "correct": 1,
   "explanation": "Proteggere i propri cari è la cura tipica del Nurturer. Volvo, Pampers e Johnson's sono gli esempi mostrati per questo archetipo.",
@@ -399,9 +399,9 @@
   "question": "Which strengths characterise the REGULAR GUY archetype?",
   "options": [
    "Genuine, empathic, practical common sense, flexibility, values belonging & equality",
-   "Organised, confident, charismatic, high achieving, responsible leadership",
+   "Fearlessness, idealism, strength, courage and competence",
    "Passion, devotion, sensual pleasure, appreciation of aesthetics",
-   "Fearlessness, idealism, strength, courage and competence"
+   "Organised, confident, charismatic, high achieving, responsible leadership"
   ],
   "correct": 0,
   "explanation": "Il Regular Guy è genuino, empatico, pratico, flessibile, e dà valore all'appartenenza e all'uguaglianza (esempi: SEAT, Simpson, IKEA). Le altre terne sono di Ruler, Lover e Hero.",
@@ -427,18 +427,18 @@
  {
   "id": "p3-026",
   "pack": 3,
-  "slide": 52,
+  "slide": 49,
   "topic": "Archetypes",
-  "type": "concept",
-  "question": "The LOVER archetype is about sensuality. Which strengths are listed?",
+  "type": "application",
+  "question": "A brand speaks to ordinary people with a genuine, down-to-earth tone, stressing belonging and equality. Which archetype is it expressing?",
   "options": [
-   "Intelligence, natural curiosity, passion for learning, educating and guiding",
-   "Selflessness, generosity, compassion, protection and unconditional love",
-   "Passion, devotion, indulgence/hedonism, sensual pleasure, appreciation of aesthetics",
-   "Genuine, empathic, practical common sense, flexibility and equality"
+   "The Regular Guy",
+   "The Hero",
+   "The Ruler",
+   "The Lover"
   ],
-  "correct": 2,
-  "explanation": "Le forze del Lover: passione, devozione, indulgenza/edonismo, piacere sensuale, senso estetico. Esempi: Magnum ('Release the beast', 'for pleasure seekers'), Victoria's Secret, L'Oréal.",
+  "correct": 0,
+  "explanation": "Il Regular Guy è genuino, empatico, di buon senso pratico e flessibile, e valorizza appartenenza e uguaglianza. Eroe, Sovrano e Amante hanno altri valori (coraggio, controllo, passione).",
   "difficulty": 2
  },
  {
@@ -447,50 +447,50 @@
   "slide": 52,
   "topic": "Archetypes",
   "type": "concept",
+  "question": "The LOVER archetype is about sensuality. Which strengths are listed?",
+  "options": [
+   "Selflessness, generosity, compassion, protection and unconditional love",
+   "Genuine, empathic, practical common sense, flexibility and equality",
+   "Intelligence, natural curiosity, passion for learning, educating and guiding",
+   "Passion, devotion, indulgence/hedonism, sensual pleasure, appreciation of aesthetics"
+  ],
+  "correct": 3,
+  "explanation": "Le forze del Lover: passione, devozione, indulgenza/edonismo, piacere sensuale, senso estetico. Esempi: Magnum ('Release the beast', 'for pleasure seekers'), Victoria's Secret, L'Oréal.",
+  "difficulty": 2
+ },
+ {
+  "id": "p3-028",
+  "pack": 3,
+  "slide": 52,
+  "topic": "Archetypes",
+  "type": "concept",
   "question": "Which is a shadow of the Lover archetype?",
   "options": [
    "Being not very down to earth and paralysed by analysis",
+   "Pleasing others so much that they lose identity",
    "Developing the need for there to always be an enemy",
-   "Creating rigid systems and red tape that limit everyone",
-   "Pleasing others so much that they lose identity"
+   "Creating rigid systems and red tape that limit everyone"
   ],
-  "correct": 3,
+  "correct": 1,
   "explanation": "Ombre del Lover: compiacere gli altri fino a perdere la propria identità, e incoraggiare gelosia, ossessione, golosità, avidità, vergogna, promiscuità. Le altre sono di Ruler, Hero e Sage.",
   "difficulty": 3
  },
  {
-  "id": "p3-028",
+  "id": "p3-029",
   "pack": 3,
   "slide": 54,
   "topic": "Archetypes",
   "type": "application",
   "question": "A brand speaks to 'pleasure seekers' and tells consumers 'because you're worth it', focusing on sensual indulgence. Which archetype does it express?",
   "options": [
-   "The Nurturer archetype",
-   "The Lover archetype",
+   "The Regular Guy archetype",
    "The Sage archetype",
-   "The Regular Guy archetype"
+   "The Lover archetype",
+   "The Nurturer archetype"
   ],
-  "correct": 1,
+  "correct": 2,
   "explanation": "Piacere, sensualità ed estetica sono il territorio del Lover. Il Nurturer è la cura, il Sage la conoscenza, il Regular Guy l'uguaglianza.",
   "difficulty": 2
- },
- {
-  "id": "p3-029",
-  "pack": 3,
-  "slide": 58,
-  "topic": "Brand Building",
-  "type": "concept",
-  "question": "'No company can win if its products and services resemble every other product offering' is a quote by:",
-  "options": [
-   "René Girard",
-   "Philip Kotler",
-   "Daniel Kahneman",
-   "Abraham Maslow"
-  ],
-  "correct": 1,
-  "explanation": "La citazione è di Philip Kotler e introduce il tema della distintività del brand.",
-  "difficulty": 1
  },
  {
   "id": "p3-030",
@@ -501,8 +501,8 @@
   "question": "According to the slides, brand distinctiveness is:",
   "options": [
    "The same as product differentiation: offer different features",
-   "About changing the brand identity frequently to look modern",
    "About copying the category leader's codes to be recognised",
+   "About changing the brand identity frequently to look modern",
    "Not about differentiation, but about branding: look like yourself"
   ],
   "correct": 3,
@@ -517,81 +517,81 @@
   "type": "definition",
   "question": "What are borrowed memory structures?",
   "options": [
-   "Associations with past emotional memories that the brand evokes (music, personalities, etc.)",
-   "Points of parity with competitors that consumers view as essential in the category",
    "Rational reasons to believe in the product, such as ingredients or technology",
+   "Points of parity with competitors that consumers view as essential in the category",
+   "Associations with past emotional memories that the brand evokes (music, personalities, etc.)",
    "Brand-owned sensorial assets like logo, colour and shape that drive recognition"
   ],
-  "correct": 0,
+  "correct": 2,
   "explanation": "Le borrowed memory structures prendono in prestito memorie emotive passate (musica, personaggi, riti; l'esempio è la paperella di gomma). Gli asset sensoriali di proprietà del brand sono le distinctive memory structures.",
   "difficulty": 2
  },
  {
   "id": "p3-032",
   "pack": 3,
+  "slide": 60,
+  "topic": "Borrowed memory structures",
+  "type": "application",
+  "question": "A brand uses a famous song from consumers' childhood in its ad to evoke warm memories. Which type of memory structure is this?",
+  "options": [
+   "Points of difference",
+   "Distinctive memory structures",
+   "Category points of parity",
+   "Borrowed memory structures"
+  ],
+  "correct": 3,
+  "explanation": "Musica e personaggi che evocano ricordi emotivi del passato sono borrowed memory structures: associazioni emotive che il brand prende in prestito. Gli asset proprietari (logo, colore, forma) sono invece distintivi.",
+  "difficulty": 2
+ },
+ {
+  "id": "p3-033",
+  "pack": 3,
   "slide": 61,
   "topic": "Brand Building",
   "type": "application",
   "question": "The Nike swoosh, the Coca-Cola bottle shape and the Famous Grouse bird are examples of:",
   "options": [
-   "Archetypal meaning, the deeper story behind the brand",
-   "Points of parity, essential to a credible offering",
    "Distinctive memory structures, built around the brand to drive recognition",
-   "Borrowed memory structures, linked to past emotional memories"
+   "Archetypal meaning, the deeper story behind the brand",
+   "Borrowed memory structures, linked to past emotional memories",
+   "Points of parity, essential to a credible offering"
   ],
-  "correct": 2,
+  "correct": 0,
   "explanation": "Sono distinctive memory structures (DMS): elementi propri del brand che ne guidano il riconoscimento. Le borrowed memory structures sono invece memorie emotive esterne a cui il brand si associa.",
   "difficulty": 2
  },
  {
-  "id": "p3-033",
+  "id": "p3-034",
+  "pack": 3,
+  "slide": 61,
+  "topic": "Distinctive memory structures",
+  "type": "application",
+  "question": "A brand always uses the same colour, bottle shape and symbol in its packaging and ads, so consumers recognise it instantly even without the name. What is it building?",
+  "options": [
+   "Points of parity",
+   "A rational reassurance",
+   "Distinctive memory structures",
+   "Borrowed memory structures"
+  ],
+  "correct": 2,
+  "explanation": "Colori, forme e simboli proprietari del brand sono distinctive memory structures: servono a farsi riconoscere e ricordare subito. Le borrowed memory structures invece usano associazioni esterne al brand.",
+  "difficulty": 1
+ },
+ {
+  "id": "p3-035",
   "pack": 3,
   "slide": 74,
   "topic": "Brand Building",
   "type": "image-based",
   "question": "Several brands that dropped their distinctive packaging or logo later had to go back to their previous identity. What lesson does the course draw?",
   "options": [
-   "Distinctive assets are valuable: abandoning them can damage recognition and sales",
-   "Every rebrand increases sales if it makes the brand look more modern",
+   "Brands should copy competitors' packaging to be recognised faster",
    "Logos should change every year to keep consumers' attention",
-   "Brands should copy competitors' packaging to be recognised faster"
-  ],
-  "correct": 0,
-  "explanation": "I casi Tropicana, Burberry e Jaguar mostrano che abbandonare gli asset distintivi (colori, forme, logo) fa perdere riconoscibilità e vendite, tanto che alcuni brand sono tornati all'identità precedente. Il rebrand non porta automaticamente crescita.",
-  "difficulty": 2
- },
- {
-  "id": "p3-034",
-  "pack": 3,
-  "slide": 80,
-  "topic": "Brand Building",
-  "type": "image-based",
-  "question": "The slide comparing Mondelēz packs (Oreo, Nilla, Ritz...) with 'infringing Aldi trade dress' look-alikes illustrates that:",
-  "options": [
-   "Manufacturer brands copy private labels to look cheaper and more accessible",
-   "Private labels copy the leader's distinctive memory structures (colours, shapes, layout) to be recognised",
-   "Packaging colours and shapes are irrelevant to brand recognition in store",
-   "Private labels always use unique packaging to differentiate from leaders"
-  ],
-  "correct": 1,
-  "explanation": "I prodotti Aldi imitano colori, forme e layout delle confezioni Mondelēz per sfruttarne le memory structures (trade dress). È la prova di quanto valgano questi asset distintivi.",
-  "difficulty": 3
- },
- {
-  "id": "p3-035",
-  "pack": 3,
-  "slide": 82,
-  "topic": "Brand Framework",
-  "type": "definition",
-  "question": "In the 'Building a Brand' framework, 'Universal Need':",
-  "options": [
-   "Describes the few key sensorials of the brand",
-   "Lists the product attributes",
-   "Links directly to Maslow's hierarchy of needs",
-   "Describes how the brand behaves"
+   "Distinctive assets are valuable: abandoning them can damage recognition and sales",
+   "Every rebrand increases sales if it makes the brand look more modern"
   ],
   "correct": 2,
-  "explanation": "Universal Need è legato alla piramide di Maslow. Come si comporta il brand = Brand Personality; i key sensorials = Distinctive Memory Structures; il framework precisa che il benefit non riguarda gli attributi di prodotto.",
+  "explanation": "I casi Tropicana, Burberry e Jaguar mostrano che abbandonare gli asset distintivi (colori, forme, logo) fa perdere riconoscibilità e vendite, tanto che alcuni brand sono tornati all'identità precedente. Il rebrand non porta automaticamente crescita.",
   "difficulty": 2
  },
  {
@@ -600,15 +600,15 @@
   "slide": 82,
   "topic": "Brand Framework",
   "type": "definition",
-  "question": "In the brand framework, what is the 'Brand Belief'?",
+  "question": "In the 'Building a Brand' framework, 'Universal Need':",
   "options": [
-   "The way the brand behaves",
-   "The values we champion within the context of the category we compete in",
-   "The context in which the Maslow need is met by the category",
-   "The deeper archetypal meaning"
+   "Describes how the brand behaves",
+   "Lists the product attributes",
+   "Describes the few key sensorials of the brand",
+   "Links directly to Maslow's hierarchy of needs"
   ],
-  "correct": 1,
-  "explanation": "Brand Belief = i valori che il brand difende nel contesto della sua categoria. Category Context = il contesto in cui la categoria soddisfa il bisogno; Archetypal Meaning = significato profondo; Brand Personality = comportamento.",
+  "correct": 3,
+  "explanation": "Universal Need è legato alla piramide di Maslow. Come si comporta il brand = Brand Personality; i key sensorials = Distinctive Memory Structures; il framework precisa che il benefit non riguarda gli attributi di prodotto.",
   "difficulty": 2
  },
  {
@@ -616,17 +616,17 @@
   "pack": 3,
   "slide": 82,
   "topic": "Brand Framework",
-  "type": "concept",
-  "question": "According to the brand framework, the Brand Benefit & RTB should be:",
+  "type": "definition",
+  "question": "In the brand framework, what is the 'Brand Belief'?",
   "options": [
-   "The price advantage of the brand over its main competitors",
-   "The archetype of the brand, always written in brackets",
-   "A central, emotional and instrumental benefit linked to the need, not to product attributes",
-   "A list of the product's technical attributes and ingredients"
+   "The way the brand behaves",
+   "The context in which the Maslow need is met by the category",
+   "The values we champion within the context of the category we compete in",
+   "The deeper archetypal meaning"
   ],
   "correct": 2,
-  "explanation": "Il Brand Benefit deve essere centrale, emotivo e strumentale, e collegarsi alla soddisfazione del bisogno: 'This is not about the product attributes'. Le parentesi sull'archetipo riguardano l'Archetypal Meaning.",
-  "difficulty": 3
+  "explanation": "Brand Belief = i valori che il brand difende nel contesto della sua categoria. Category Context = il contesto in cui la categoria soddisfa il bisogno; Archetypal Meaning = significato profondo; Brand Personality = comportamento.",
+  "difficulty": 2
  },
  {
   "id": "p3-038",
@@ -634,15 +634,15 @@
   "slide": 82,
   "topic": "Brand Framework",
   "type": "concept",
-  "question": "In the brand framework, why is it difficult to list the borrowed memory structures?",
+  "question": "According to the brand framework, the Brand Benefit & RTB should be:",
   "options": [
-   "They may be global or local, so we should instead inspire how to look for them (e.g. male rites of passage)",
-   "Because each brand has only one, which is always its logo or colour",
-   "Because they coincide with the product attributes, already listed elsewhere",
-   "Because they are protected by copyright and cannot be used freely by the brand"
+   "A list of the product's technical attributes and ingredients",
+   "A central, emotional and instrumental benefit linked to the need, not to product attributes",
+   "The archetype of the brand, always written in brackets",
+   "The price advantage of the brand over its main competitors"
   ],
-  "correct": 0,
-  "explanation": "Le borrowed memory structures (musica, personaggi...) possono essere globali o locali, quindi invece di elencarle bisogna ispirare come cercarle (es. i riti di passaggio maschili).",
+  "correct": 1,
+  "explanation": "Il Brand Benefit deve essere centrale, emotivo e strumentale, e collegarsi alla soddisfazione del bisogno: 'This is not about the product attributes'. Le parentesi sull'archetipo riguardano l'Archetypal Meaning.",
   "difficulty": 3
  },
  {
@@ -654,9 +654,9 @@
   "question": "What is the correct order of the positioning process?",
   "options": [
    "Identify target markets → analyse competition → identify points of difference → identify points of parity → enhance positioning or reposition",
-   "Analyse competition → identify target → reposition → points of parity → points of difference",
    "Identify points of parity → points of difference → target markets → competition → reposition",
-   "Gain access to the brain → create memory structure → deliver rational reassurance"
+   "Gain access to the brain → create memory structure → deliver rational reassurance",
+   "Analyse competition → identify target → reposition → points of parity → points of difference"
   ],
   "correct": 0,
   "explanation": "I 5 passi: 1) target markets, 2) competition nel target, 3) points of difference, 4) points of parity, 5) enhance positioning o reposition. L'ultima opzione è il processo di brand building.",
@@ -665,56 +665,107 @@
  {
   "id": "p3-040",
   "pack": 3,
+  "slide": 86,
+  "topic": "Positioning process",
+  "type": "concept",
+  "question": "In the positioning process, which step comes right after analysing the competition?",
+  "options": [
+   "Identify target markets",
+   "Identify points of difference",
+   "Reposition the brand",
+   "Identify points of parity"
+  ],
+  "correct": 1,
+  "explanation": "L'ordine è: target market, analisi della concorrenza, punti di differenza, punti di parità, rafforzare o ripensare il posizionamento.",
+  "difficulty": 2
+ },
+ {
+  "id": "p3-041",
+  "pack": 3,
   "slide": 90,
   "topic": "Positioning Process",
   "type": "concept",
   "question": "Analysing competition within the target market means defining:",
   "options": [
-   "The company manifesto, with mission, vision and values",
-   "The price list of all the competitors in the world market",
    "The competitive frame of reference, closely linked to target market decisions",
+   "The price list of all the competitors in the world market",
+   "The company manifesto, with mission, vision and values",
    "Only the strategy of the market leader in the category"
   ],
-  "correct": 2,
+  "correct": 0,
   "explanation": "Il passo 2 definisce il 'competitive frame of reference', le cui decisioni sono strettamente legate a quelle sul target: con chi ci confrontiamo dipende da chi vogliamo servire.",
   "difficulty": 2
  },
  {
-  "id": "p3-041",
+  "id": "p3-042",
   "pack": 3,
   "slide": 92,
   "topic": "Positioning Process",
   "type": "concept",
   "question": "A good point of difference must be:",
   "options": [
-   "Desirable/relevant, deliverable and distinctive",
    "Cheap, fast and global",
-   "Identical to competitors' benefits",
-   "Essential to a credible offering"
+   "Essential to a credible offering",
+   "Desirable/relevant, deliverable and distinctive",
+   "Identical to competitors' benefits"
   ],
-  "correct": 0,
+  "correct": 2,
   "explanation": "I points of difference devono essere Desirable-Relevant, Deliverable e Distinctive. 'Essenziale per un'offerta credibile' descrive invece i category points of parity.",
   "difficulty": 2
  },
  {
-  "id": "p3-042",
+  "id": "p3-043",
+  "pack": 3,
+  "slide": 92,
+  "topic": "Points of difference",
+  "type": "application",
+  "question": "A benefit is loved by consumers and distinctive, but the company cannot deliver it reliably. Which criterion of a good point of difference fails?",
+  "options": [
+   "Deliverable",
+   "Category parity",
+   "Distinctive",
+   "Desirable/relevant"
+  ],
+  "correct": 0,
+  "explanation": "Un buon punto di differenza deve essere desiderabile/rilevante, realizzabile (deliverable) e distintivo. Se l'azienda non può mantenere la promessa, manca la deliverability.",
+  "difficulty": 2
+ },
+ {
+  "id": "p3-044",
+  "pack": 3,
+  "slide": 92,
+  "topic": "Points of difference",
+  "type": "application",
+  "question": "A feature is valued by consumers and easy to deliver, but every competitor offers exactly the same. Which criterion of a good point of difference fails?",
+  "options": [
+   "Category parity",
+   "Distinctive",
+   "Deliverable",
+   "Desirable/relevant"
+  ],
+  "correct": 1,
+  "explanation": "Se tutti i concorrenti offrono la stessa cosa, il beneficio non differenzia: manca la distintività. Un punto di differenza deve essere desiderabile, realizzabile e distintivo.",
+  "difficulty": 2
+ },
+ {
+  "id": "p3-045",
   "pack": 3,
   "slide": 94,
   "topic": "Positioning Process",
   "type": "definition",
   "question": "What are 'category points of parity'?",
   "options": [
-   "Associations designed to overcome perceived weaknesses of the brand",
    "Attributes that consumers view as essential to a credible offering in the category",
    "Price levels equal to the competition",
+   "Associations designed to overcome perceived weaknesses of the brand",
    "Unique benefits that only our brand offers"
   ],
-  "correct": 1,
+  "correct": 0,
   "explanation": "I category points of parity sono attributi considerati essenziali per un'offerta credibile. Gli 'competitive points of parity' servono invece a superare le debolezze percepite del brand (es. Visa vs AMEX).",
   "difficulty": 2
  },
  {
-  "id": "p3-043",
+  "id": "p3-046",
   "pack": 3,
   "slide": 94,
   "topic": "Positioning Process",
@@ -723,32 +774,49 @@
   "options": [
    "Point of difference: a desirable, deliverable and distinctive benefit",
    "Competitive point of parity: associations designed to overcome perceived weaknesses of the brand",
-   "Borrowed memory structure: associations with past emotional memories",
-   "Category point of parity: attributes essential to a credible offering"
+   "Category point of parity: attributes essential to a credible offering",
+   "Borrowed memory structure: associations with past emotional memories"
   ],
   "correct": 1,
   "explanation": "Visa vs AMEX è l'esempio del competitive point of parity: un brand costruisce associazioni per neutralizzare una debolezza percepita rispetto a un concorrente (es. il prestigio di AMEX).",
   "difficulty": 3
  },
  {
-  "id": "p3-044",
+  "id": "p3-047",
+  "pack": 3,
+  "slide": 94,
+  "topic": "Points of parity",
+  "type": "application",
+  "question": "A new airline is deciding what to communicate. Which of the following is a category point of parity?",
+  "options": [
+   "A uniform designed by a famous fashion house",
+   "Safe flights and reliable schedules",
+   "A loyalty programme no competitor has ever offered",
+   "The only airline with a signature fragrance on board"
+  ],
+  "correct": 1,
+  "explanation": "I category points of parity sono gli attributi che i consumatori considerano essenziali per un'offerta credibile nella categoria: in una compagnia aerea sicurezza e affidabilità. Le altre opzioni sono possibili punti di differenza.",
+  "difficulty": 2
+ },
+ {
+  "id": "p3-048",
   "pack": 3,
   "slide": 97,
   "topic": "Positioning & Segmentation",
   "type": "image-based",
   "question": "In the positioning vs segmentation matrix (Kotabe & Helsen), what is the strategy with SAME segment and SAME positioning across countries?",
   "options": [
+   "Localization",
    "Geo-centric",
    "Focused",
-   "Localization",
    "Optimization"
   ],
-  "correct": 1,
+  "correct": 2,
   "explanation": "Stesso segmento e stesso posizionamento = Focused (Ferrari, Chanel, Body Shop, Clearasil: lusso, teenager). Segmento diverso/stesso posizionamento = Geo-centric; stesso segmento/posizionamento diverso = Optimization; entrambi diversi = Localization.",
   "difficulty": 2
  },
  {
-  "id": "p3-045",
+  "id": "p3-049",
   "pack": 3,
   "slide": 97,
   "topic": "Positioning & Segmentation",
@@ -757,91 +825,74 @@
   "options": [
    "A smaller niche segment is always better",
    "Positioning must change in every country",
-   "Localization is mandatory",
-   "A bigger size segment increases feasibility"
+   "A bigger size segment increases feasibility",
+   "Localization is mandatory"
   ],
-  "correct": 3,
+  "correct": 2,
   "explanation": "La slide della strategia Focused dice: 'For low margin products, a bigger size segment increases feasibility'. Con margini bassi serve volume.",
   "difficulty": 3
  },
  {
-  "id": "p3-046",
+  "id": "p3-050",
   "pack": 3,
   "slide": 98,
   "topic": "Positioning & Segmentation",
   "type": "application",
   "question": "A tech company targets the high and middle class in Europe but only high-class, tech-oriented consumers in emerging markets, always with the same positioning. Which strategy is this?",
   "options": [
-   "Localization",
-   "Optimization",
    "Geo-centric",
-   "Focused"
+   "Localization",
+   "Focused",
+   "Optimization"
   ],
-  "correct": 2,
+  "correct": 0,
   "explanation": "Segmenti diversi per paese (per le diverse fasi del ciclo di vita) ma stesso posizionamento = Geo-centric. Focused avrebbe lo stesso segmento, Optimization cambierebbe il posizionamento.",
   "difficulty": 3
  },
  {
-  "id": "p3-047",
+  "id": "p3-051",
   "pack": 3,
   "slide": 99,
   "topic": "Positioning & Segmentation",
   "type": "application",
   "question": "A company targets the same segment in every country but adapts its positioning to each country's characteristics. Which strategy is this?",
   "options": [
-   "Optimization",
    "Focused",
-   "Geo-centric",
-   "Localization"
+   "Optimization",
+   "Localization",
+   "Geo-centric"
   ],
-  "correct": 0,
+  "correct": 1,
   "explanation": "Optimization = stesso segmento, posizionamento adattato al paese. Localization cambia sia il segmento sia il posizionamento (Nestlé, Renault).",
   "difficulty": 3
  },
  {
-  "id": "p3-048",
+  "id": "p3-052",
   "pack": 3,
   "slide": 100,
   "topic": "Positioning & Segmentation",
   "type": "application",
   "question": "A company targets the middle class with a functional positioning in Europe and the high class with a luxury positioning in Asia. Which strategy is this?",
   "options": [
+   "Geo-centric",
    "Focused",
    "Localization",
-   "Optimization",
-   "Geo-centric"
+   "Optimization"
   ],
-  "correct": 1,
+  "correct": 2,
   "explanation": "Segmento diverso e posizionamento diverso = Localization, comune per i brand presenti sia nei paesi sviluppati sia in quelli in via di sviluppo.",
   "difficulty": 3
  },
  {
-  "id": "p3-049",
-  "pack": 3,
-  "slide": 101,
-  "topic": "Marketing Mix",
-  "type": "application",
-  "question": "A chocolate bar brand replaces a successful, well-known local name with the name it uses in all other markets. What does this illustrate?",
-  "options": [
-   "Brands should never change a successful, well known name",
-   "Some brands adapt their names to each country to sound local",
-   "Some brands changed successful, well known names to become consistent across markets",
-   "Country-of-origin effects are always positive for global brands"
-  ],
-  "correct": 2,
-  "explanation": "Raider → Twix ('Aus Raider wird Twix – sonst ändert sich nix'): un nome di successo cambiato per avere coerenza tra i mercati. Danone/Dannon e Mr. Proper/Don Limpio fanno l'opposto.",
-  "difficulty": 2
- },
- {
-  "id": "p3-050",
+  "id": "p3-053",
   "pack": 3,
   "slide": 103,
   "topic": "Country of Origin",
   "type": "definition",
   "question": "Country-of-origin perceptions are:",
   "options": [
-   "The share of exports in a company's sales",
    "The legal rules on 'Made in' labels",
+   "The share of exports in a company's sales",
    "The mental associations and beliefs triggered by a country",
    "The location of the company's headquarters"
   ],
@@ -850,16 +901,16 @@
   "difficulty": 1
  },
  {
-  "id": "p3-051",
+  "id": "p3-054",
   "pack": 3,
   "slide": 104,
   "topic": "Country of Origin",
   "type": "concept",
   "question": "Which recommendation about country-of-origin effects is given in the slides?",
   "options": [
+   "Country-of-origin perception is the same for every product category",
    "Consumers always prefer foreign products",
    "Always emphasise the 'Made in...' label",
-   "Country-of-origin perception is the same for every product category",
    "Do not emphasise the 'Made in...' label if you are not certain it is positively perceived"
   ],
   "correct": 3,
@@ -867,15 +918,15 @@
   "difficulty": 2
  },
  {
-  "id": "p3-052",
+  "id": "p3-055",
   "pack": 3,
   "slide": 104,
   "topic": "Country of Origin",
   "type": "concept",
   "question": "According to the slides, consumers are often ethnocentric and favourably predisposed to their own country's products, unless:",
   "options": [
-   "The product is a luxury good",
    "The brand uses a foreign name",
+   "The product is a luxury good",
    "The product is industrial",
    "They come from a less developed country"
   ],
@@ -884,7 +935,7 @@
   "difficulty": 3
  },
  {
-  "id": "p3-053",
+  "id": "p3-056",
   "pack": 3,
   "slide": 106,
   "topic": "Country of Origin",

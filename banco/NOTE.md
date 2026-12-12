@@ -38,3 +38,8 @@ Sono state tolte quelle che chiedevano solo di ricordare il dettaglio di un caso
 - prezzi e partizioni di brand specifici
 
 Gli esempi che illustrano un concetto sono stati riscritti come situazioni generiche, senza il nome del caso. Per esempio: "un brand di orologi si presenta come l'orologio dei presidenti: quale archetipo?".
+
+## Criterio: domande da esame di marketing
+
+Tolte le nozioni che non servono all'esame: logica e filosofia (leggi della logica, latino, schema del libero arbitrio), anatomia e numeri del cervello (millisecondi, bit, percentuali), cifre statistiche (quote di PIL, percentuali di adopter), trivia dei template (numero di idee, "cuore" e "scintilla" del manifesto) e dettagli culturali (colori, leggi sull'alcol).
+Restano e si aggiungono definizioni dei concetti e dei framework del corso e domande di applicazione a situazioni di marketing (euristiche, segmentazione, archetipi, punti di differenza e parità, concept, prezzo, brief).
