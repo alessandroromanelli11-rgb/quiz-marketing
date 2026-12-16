@@ -7,7 +7,7 @@
     "bianca": 0
   },
   "scalaVoto": 10,
-  "votoMinimo": 5,
+  "votoMinimo": 4,
   "tempoMinuti": 60,
   "distribuzione": "bilanciata",
   "ripassoGiusteDiSeguito": 2,
@@ -18,5 +18,5 @@
     { "n": 4, "titolo": "Innovation" },
     { "n": 5, "titolo": "Pricing & Communication" }
   ],
-  "_note": "Esame: 35-40 domande, 4 opzioni, una sola corretta, -0.25 per errore, voto su 10 (minimo 5), vale il 20% del voto finale. Tempo non confermato: 60 minuti di default. Puoi cambiare questi valori anche dall'app (Impostazioni)."
+  "_note": "Esame: 35-40 domande, 4 opzioni, una sola corretta, -0.25 per errore, voto su 10 (minimo 4), vale il 20% del voto finale. Tempo non confermato: 60 minuti di default. Puoi cambiare questi valori anche dall'app (Impostazioni)."
 }

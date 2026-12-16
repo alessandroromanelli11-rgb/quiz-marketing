@@ -88,12 +88,6 @@ $home.addEventListener('click', goHome);
 function view(html) { $app.innerHTML = html; window.scrollTo(0, 0); }
 
 /* ---------- HOME ---------- */
-const HELLOS = [
-  'Marketing sotto torchio 🎯', 'Meno errori, più 10 🔥', 'System 2 acceso, brain on 🧠',
-  'Il 30 e lode passa da qui 🚀', 'Allenati ora, festeggia dopo 🍻', 'Positioning: diventa il prof 😎',
-  'Evita le penalità, vinci l\'esame 💪', 'Un quiz al giorno toglie il 5 di torno ✌️',
-  'Scarta i distrattori, trova la risposta 🕵️', 'Tu + marketing = 10/10 ✨',
-];
 function renderHome() {
   setTop('Quiz Marketing', false);
   const r = rules();
@@ -101,11 +95,17 @@ function renderHome() {
   const seen = BANK.filter(q => DB.stats[q.id]).length;
   const last = DB.sims[DB.sims.length - 1];
   view(`
-    <div class="card">
-      <h2>${esc(HELLOS[Math.floor(Math.random() * HELLOS.length)])}</h2>
-      <div class="muted small">${BANK.length} domande · ${seen} già viste (${pct(seen, BANK.length)}%)
-      ${last ? ` · ultima simulazione: <b>${fmtNum(last.grade)}</b>/${r.scalaVoto}` : ''}</div>
-    </div>
+    <section class="study-hero" aria-labelledby="study-title">
+      <div>
+        <p class="course-label">MUDESP · UIC Barcelona</p>
+        <h2 id="study-title">Marketing<span>.</span></h2>
+        <p class="study-caption">${seen} di ${BANK.length} domande già viste</p>
+        ${last ? `<p class="study-last">Ultima simulazione <strong>${fmtNum(last.grade)}/${r.scalaVoto}</strong></p>` : ''}
+      </div>
+      <div class="study-ring" style="--completion: ${pct(seen, BANK.length)}%" aria-hidden="true">
+        <span>${pct(seen, BANK.length)}<small>%</small></span>
+      </div>
+    </section>
     <div class="menu">
       <button class="menu-btn" data-go="sim-setup"><span class="ico">⏱️</span><span><b>Simulazione d'esame</b>
         <span class="sub">${r.numeroDomande} domande · ${r.tempoMinuti} min · errata ${fmtNum(r.errata)}</span></span></button>
@@ -209,8 +209,22 @@ function startPractice(mode, qs, title) {
   renderPractice();
 }
 
+function slideReference(q) {
+  const pages = q.source_pages?.length ? q.source_pages : [q.slide];
+  const ranges = [];
+  let start = pages[0], end = start;
+  for (const page of pages.slice(1)) {
+    if (page === end + 1) { end = page; continue; }
+    ranges.push(start === end ? start : start + '-' + end);
+    start = end = page;
+  }
+  ranges.push(start === end ? start : start + '-' + end);
+  return `Pack ${q.pack}, ${pages.length === 1 ? 'slide' : 'slides'} ${ranges.join(', ')}`;
+}
+
 function renderPractice() {
   const q = S.queue[S.i];
+  const level = { easy: 1, medium: 2, hard: 3 }[q.difficulty] ?? q.difficulty;
   setTop(S.title, true);
   $extra.textContent = `${S.i + 1}/${S.queue.length}`;
   S.order = shuffle(q.options.map((_, k) => k));   // ordine delle opzioni mescolato a ogni presentazione
@@ -218,7 +232,7 @@ function renderPractice() {
   view(`
     <div class="progress"><div style="width:${pct(S.i, S.queue.length)}%"></div></div>
     <div class="card">
-      <div class="qmeta"><span>Pack ${q.pack} · ${esc(q.topic)}</span><span>${'●'.repeat(q.difficulty)}${'○'.repeat(3 - q.difficulty)}</span></div>
+      <div class="qmeta"><span>Pack ${q.pack} · ${esc(q.topic)}</span><span>${'●'.repeat(level)}${'○'.repeat(3 - level)}</span></div>
       <p class="qtext">${esc(q.question)}</p>
       <div class="options">${S.order.map((k, pos) => `<button class="opt" data-k="${k}"><span class="let">${LETTERS[pos]}</span><span>${esc(q.options[k])}</span></button>`).join('')}</div>
       <div id="fb"></div>
@@ -251,7 +265,7 @@ function answerPractice(k) {
   document.getElementById('fb').innerHTML = `
     <div class="feedback ${outcome === 'c' ? 'ok' : outcome === 'w' ? 'ko' : 'skip'}">
       <b>${head}</b>${esc(q.explanation)}
-      <span class="source">📍 Pack ${q.pack}, slide ${q.slide}</span>
+      <span class="source">📍 ${esc(slideReference(q))}</span>
     </div>`;
   // nel ripasso, le domande sbagliate tornano qualche posizione più avanti
   if (S.mode === 'review' && outcome !== 'c') {
@@ -423,7 +437,7 @@ function perPackResult() {
 function reviewItemHTML(q, a, num) {
   const yours = a === null || a === undefined ? null : a;
   return `<div class="review-item">
-    <div class="qmeta"><span>${num ? `#${num} · ` : ''}Pack ${q.pack}, slide ${q.slide} · ${esc(q.topic)}</span></div>
+    <div class="qmeta"><span>${num ? `#${num} · ` : ''}${esc(slideReference(q))} · ${esc(q.topic)}</span></div>
     <div><b>${esc(q.question)}</b></div>
     ${num ? (yours === null ? `<div class="ans" style="color:var(--skip)">⏭️ Lasciata in bianco</div>` :
       yours === q.correct ? `<div class="ans ok">✅ ${esc(q.options[yours])}</div>` :
@@ -644,15 +658,38 @@ document.addEventListener('keydown', e => {
 });
 
 /* ---------- avvio ---------- */
+const localFileMode = location.protocol === 'file:';
+
+function loadLocalData() {
+  return new Promise((resolve, reject) => {
+    const script = document.createElement('script');
+    script.src = 'local-data.js';
+    script.onload = () => window.quizLocalData
+      ? resolve(window.quizLocalData)
+      : reject(new Error('local-data.js'));
+    script.onerror = () => reject(new Error('local-data.js'));
+    document.head.append(script);
+  });
+}
+
 async function boot() {
   DB = loadDB();
   try {
-    CONFIG = await fetch('config.json').then(r => { if (!r.ok) throw new Error('config'); return r.json(); });
-    const packs = await Promise.all(CONFIG.pacchetti.map(p => fetch(BANK_URL(p.n)).then(r => { if (!r.ok) throw new Error('pack' + p.n); return r.json(); })));
-    BANK = packs.flat();
+    if (localFileMode) {
+      const data = await loadLocalData();
+      CONFIG = data.config;
+      BANK = data.questions;
+    } else {
+      CONFIG = await fetch('config.json').then(r => { if (!r.ok) throw new Error('config'); return r.json(); });
+      const packs = await Promise.all(CONFIG.pacchetti.map(p => fetch(BANK_URL(p.n)).then(r => { if (!r.ok) throw new Error('pack' + p.n); return r.json(); })));
+      BANK = packs.flat();
+    }
     BY_ID = Object.fromEntries(BANK.map(q => [q.id, q]));
   } catch (e) {
-    view(`<div class="card"><h2>Impossibile caricare le domande</h2><p class="muted">Apri l'app almeno una volta con la connessione attiva, poi funzionerà anche offline. (${esc(e.message)})</p></div>`);
+    const hint = localFileMode
+      ? 'Controlla che local-data.js si trovi accanto a index.html nella cartella app.'
+      : "Controlla la connessione e ricarica. Dopo il primo caricamento l'app è disponibile anche offline.";
+    view(`<div class="card"><h2>Impossibile caricare le domande</h2><p class="muted">${esc(hint)} (${esc(e.message)})</p></div>`);
     return;
   }
   // rimuove statistiche di domande non più esistenti
@@ -660,7 +697,7 @@ async function boot() {
   renderHome();
 }
 window.addEventListener('beforeunload', e => { if (S && S.mode === 'sim' && !S.done) { e.preventDefault(); e.returnValue = ''; } });
-if ('serviceWorker' in navigator) {
+if (!localFileMode && 'serviceWorker' in navigator) {
   window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
 }
 boot();
